@@ -453,6 +453,7 @@ def scan_matches(result_bundle, total_bundle):
 # CHUONG TRINH CHINH
 # ==========================================
 
+
 def main():
 
     print("=" * 50)
@@ -481,38 +482,18 @@ def main():
     init_alert_database()
 
     try:
-        send_telegram(
-            "Football Predictor da ket noi thanh cong!\n"
-            "Bot bat dau quet tran trong 48 gio toi.\n"
-            "Nguong canh bao: 60%."
+        print("\nBat dau quet:", pd.Timestamp.now())
+
+        scan_matches(
+            result_bundle,
+            total_bundle
         )
 
-        print("Da ket noi Telegram thanh cong!")
+        print("\nDa quet xong. Ket thuc chuong trinh.")
 
     except Exception as error:
-        print("Khong gui duoc tin nhan Telegram:", error)
-        return
-
-    while True:
-
-        try:
-
-            print("\nBat dau quet:", pd.Timestamp.now())
-
-            scan_matches(
-                result_bundle,
-                total_bundle
-            )
-
-            print(
-                "\nHoan tat. Se quet lai sau 30 phut."
-            )
-
-        except Exception as error:
-
-            print("Loi chuong trinh:", error)
-
-        time.sleep(SCAN_INTERVAL)
+        print("Loi chuong trinh:", error)
+        raise
 
 
 if __name__ == "__main__":
