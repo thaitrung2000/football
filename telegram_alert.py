@@ -285,6 +285,7 @@ def get_predictions(features, result_bundle, total_bundle):
 # QUET TRAN DAU
 # ==========================================
 
+```python
 def scan_matches(result_bundle, total_bundle):
 
     conn = sqlite3.connect(DB_PATH)
@@ -333,8 +334,12 @@ def scan_matches(result_bundle, total_bundle):
         ]
 
         print(
-            f"\nDang quet {len(fixtures)} tran trong 48 gio toi..."
+            f"\nDang quet {len(fixtures)} tran trong "
+            f"{LOOK_AHEAD_HOURS} gio toi..."
         )
+
+        qualified_count = 0
+        sent_count = 0
 
         for _, match in fixtures.iterrows():
 
@@ -358,10 +363,22 @@ def scan_matches(result_bundle, total_bundle):
                     total_bundle
                 )
 
+                print(
+                    f"\nKIEM TRA: {home_team} vs {away_team}"
+                )
+
                 if not predictions:
+                    print("  Khong co du doan dat nguong 60%")
                     continue
 
-                # Kiem tra thong bao da gui
+                qualified_count += 1
+
+                for prediction in predictions:
+                    print(
+                        f"  {prediction['name']}: "
+                        f"{prediction['probability'] * 100:.2f}%"
+                    )
+
                 unsent = []
 
                 for prediction in predictions:
@@ -377,7 +394,12 @@ def scan_matches(result_bundle, total_bundle):
                         prediction["outcome"]
                     )).fetchone()
 
-                    if not exists:
+                    if exists:
+                        print(
+                            "  BO QUA DO DA GUI:",
+                            prediction["name"]
+                        )
+                    else:
                         unsent.append(prediction)
 
                 if not unsent:
@@ -397,7 +419,6 @@ def scan_matches(result_bundle, total_bundle):
                 )
 
                 for prediction in unsent:
-
                     message += (
                         f"\n{prediction['name']}: "
                         f"{prediction['probability'] * 100:.2f}%"
@@ -408,10 +429,8 @@ def scan_matches(result_bundle, total_bundle):
                     "khong dam bao ket qua."
                 )
 
-                # Gui Telegram
                 send_telegram(message)
 
-                # Chi luu khi gui thanh cong
                 for prediction in unsent:
 
                     conn.execute("""
@@ -427,8 +446,10 @@ def scan_matches(result_bundle, total_bundle):
 
                 conn.commit()
 
+                sent_count += 1
+
                 print(
-                    "DA GUI:",
+                    "  DA GUI TELEGRAM:",
                     home_team,
                     "vs",
                     away_team
@@ -445,9 +466,14 @@ def scan_matches(result_bundle, total_bundle):
                     error
                 )
 
+        print("\n========== TONG KET ==========")
+        print("So tran dat nguong:", qualified_count)
+        print("So tran da gui Telegram:", sent_count)
+        print("==============================")
+
     finally:
         conn.close()
-
+```
 
 # ==========================================
 # CHUONG TRINH CHINH
