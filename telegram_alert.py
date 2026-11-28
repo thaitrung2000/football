@@ -1,4 +1,4 @@
-<CodeBlock language="python" editable>
+
 import os
 import sqlite3
 import requests
