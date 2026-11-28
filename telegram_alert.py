@@ -8,10 +8,10 @@ import pandas as pd
 
 from pathlib import Path
 from dotenv import load_dotenv
-==========================================
-CAU HINH
-==========================================
-BASE_DIR = Path(file).resolve().parent
+# ==========================================
+# CAU HINH
+# ==========================================
+BASE_DIR = Path(__file__).resolve().parent
 
 DB_PATH = BASE_DIR / "data" / "football.db"
 RESULT_MODEL_PATH = BASE_DIR / "models" / "result_model.pkl"
