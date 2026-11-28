@@ -1,0 +1,806 @@
+﻿league,season,date,home_team,away_team,home_score,away_score,status,goal_difference,total_goals,result
+Premier League,2026,2026-08-21,Arsenal,Coventry City,3,0,final,3,3,H
+Premier League,2026,2026-08-22,Hull City,Manchester United,2,0,final,2,2,H
+Premier League,2026,2026-08-22,Everton,Crystal Palace,2,0,final,2,2,H
+Premier League,2026,2026-08-22,Nottingham Forest,Leeds United,0,1,final,-1,1,A
+Premier League,2026,2026-08-22,Ipswich Town,Sunderland,2,1,final,1,3,H
+Premier League,2026,2026-08-22,Brentford,Tottenham Hotspur,3,0,final,3,3,H
+Premier League,2026,2026-08-23,Brighton & Hove Albion,Aston Villa,4,0,final,4,4,H
+Premier League,2026,2026-08-23,Manchester City,AFC Bournemouth,2,1,final,1,3,H
+Premier League,2026,2026-08-23,Newcastle United,Liverpool,2,2,final,0,4,D
+Premier League,2026,2026-08-24,Fulham,Chelsea,2,3,final,-1,5,A
+Premier League,2026,2026-08-28,Crystal Palace,Manchester City,1,4,final,-3,5,A
+Premier League,2026,2026-08-29,Liverpool,Nottingham Forest,2,2,final,0,4,D
+Premier League,2026,2026-08-29,AFC Bournemouth,Everton,1,1,final,0,2,D
+Premier League,2026,2026-08-29,Coventry City,Hull City,0,1,final,-1,1,A
+Premier League,2026,2026-08-29,Tottenham Hotspur,Newcastle United,0,2,final,-2,2,A
+Premier League,2026,2026-08-30,Chelsea,Brighton & Hove Albion,4,3,final,1,7,H
+Premier League,2026,2026-08-30,Leeds United,Brentford,1,1,final,0,2,D
+Premier League,2026,2026-08-30,Sunderland,Fulham,1,0,final,1,1,H
+Premier League,2026,2026-08-30,Manchester United,Ipswich Town,5,2,final,3,7,H
+Premier League,2026,2026-08-31,Aston Villa,Arsenal,0,1,final,-1,1,A
+Premier League,2026,2026-09-04,Ipswich Town,Liverpool,0,2,final,-2,2,A
+Premier League,2026,2026-09-05,Newcastle United,AFC Bournemouth,2,2,final,0,4,D
+Premier League,2026,2026-09-05,Manchester City,Coventry City,1,0,final,1,1,H
+Premier League,2026,2026-09-05,Fulham,Crystal Palace,2,3,final,-1,5,A
+Premier League,2026,2026-09-05,Brighton & Hove Albion,Leeds United,1,1,final,0,2,D
+Premier League,2026,2026-09-05,Brentford,Sunderland,1,1,final,0,2,D
+Premier League,2026,2026-09-05,Nottingham Forest,Tottenham Hotspur,0,0,final,0,0,D
+Premier League,2026,2026-09-05,Hull City,Aston Villa,0,0,final,0,0,D
+Premier League,2026,2026-09-06,Everton,Manchester United,2,2,final,0,4,D
+Premier League,2026,2026-09-06,Arsenal,Chelsea,2,1,final,1,3,H
+Premier League,2026,2026-09-12,AFC Bournemouth,Brentford,2,2,final,0,4,D
+Premier League,2026,2026-09-12,Liverpool,Fulham,0,0,final,0,0,D
+Premier League,2026,2026-09-12,Chelsea,Hull City,2,2,final,0,4,D
+Premier League,2026,2026-09-12,Crystal Palace,Ipswich Town,2,3,final,-1,5,A
+Premier League,2026,2026-09-12,Aston Villa,Nottingham Forest,1,2,final,-1,3,A
+Premier League,2026,2026-09-12,Tottenham Hotspur,Everton,0,0,final,0,0,D
+Premier League,2026,2026-09-12,Sunderland,Arsenal,0,2,final,-2,2,A
+Premier League,2026,2026-09-13,Coventry City,Brighton & Hove Albion,0,5,final,-5,5,A
+Premier League,2026,2026-09-13,Manchester United,Manchester City,0,1,final,-1,1,A
+Premier League,2026,2026-09-14,Leeds United,Newcastle United,4,1,final,3,5,H
+Premier League,2026,2026-09-18,Brentford,Chelsea,3,0,final,3,3,H
+Premier League,2026,2026-09-19,Tottenham Hotspur,Aston Villa,2,3,final,-1,5,A
+Premier League,2026,2026-09-19,Brighton & Hove Albion,Arsenal,3,0,final,3,3,H
+Premier League,2026,2026-09-19,Newcastle United,Hull City,2,1,final,1,3,H
+Premier League,2026,2026-09-19,Everton,Ipswich Town,1,0,final,1,1,H
+Premier League,2026,2026-09-19,Nottingham Forest,Coventry City,0,1,final,-1,1,A
+Premier League,2026,2026-09-20,Leeds United,Crystal Palace,0,0,final,0,0,D
+Premier League,2026,2026-09-20,AFC Bournemouth,Liverpool,0,1,final,-1,1,A
+Premier League,2026,2026-09-20,Manchester City,Sunderland,5,3,final,2,8,H
+Premier League,2026,2026-09-20,Fulham,Manchester United,1,1,final,0,2,D
+Premier League,2026,2026-10-10,Arsenal,Leeds United,2,1,final,1,3,H
+Premier League,2026,2026-10-10,Sunderland,Brighton & Hove Albion,0,2,final,-2,2,A
+Premier League,2026,2026-10-10,Chelsea,AFC Bournemouth,5,1,final,4,6,H
+Premier League,2026,2026-10-10,Aston Villa,Brentford,2,2,final,0,4,D
+Premier League,2026,2026-10-10,Ipswich Town,Fulham,2,1,final,1,3,H
+Premier League,2026,2026-10-10,Manchester United,Tottenham Hotspur,1,1,final,0,2,D
+Premier League,2026,2026-10-11,Hull City,Everton,2,2,final,0,4,D
+Premier League,2026,2026-10-11,Crystal Palace,Nottingham Forest,3,1,final,2,4,H
+Premier League,2026,2026-10-11,Liverpool,Manchester City,0,3,final,-3,3,A
+Premier League,2026,2026-10-12,Coventry City,Newcastle United,4,1,final,3,5,H
+Premier League,2026,2026-10-17,Everton,Chelsea,0,2,final,-2,2,A
+Premier League,2026,2026-10-17,Fulham,Hull City,1,0,final,1,1,H
+Premier League,2026,2026-10-17,Manchester City,Ipswich Town,3,2,final,1,5,H
+Premier League,2026,2026-10-17,Brentford,Liverpool,1,2,final,-1,3,A
+Premier League,2026,2026-10-17,Newcastle United,Aston Villa,0,1,final,-1,1,A
+Premier League,2026,2026-10-18,Brighton & Hove Albion,Crystal Palace,5,0,final,5,5,H
+Premier League,2026,2026-10-18,Leeds United,Manchester United,1,1,final,0,2,D
+Premier League,2026,2026-10-18,AFC Bournemouth,Sunderland,2,0,final,2,2,H
+Premier League,2026,2026-10-18,Nottingham Forest,Arsenal,0,1,final,-1,1,A
+Premier League,2026,2026-10-19,Tottenham Hotspur,Coventry City,3,1,final,2,4,H
+Premier League,2026,2026-10-23,Ipswich Town,Nottingham Forest,1,1,final,0,2,D
+Premier League,2026,2026-10-24,Aston Villa,Manchester City,2,1,final,1,3,H
+Premier League,2026,2026-10-24,Arsenal,Everton,2,0,final,2,2,H
+Premier League,2026,2026-10-24,Coventry City,Fulham,0,1,final,-1,1,A
+Premier League,2026,2026-10-24,Chelsea,Tottenham Hotspur,0,2,final,-2,2,A
+Premier League,2026,2026-10-25,Liverpool,Brighton & Hove Albion,2,0,final,2,2,H
+Premier League,2026,2026-10-25,Manchester United,AFC Bournemouth,0,3,final,-3,3,A
+Premier League,2026,2026-10-25,Hull City,Brentford,1,1,final,0,2,D
+Premier League,2026,2026-10-25,Crystal Palace,Newcastle United,0,2,final,-2,2,A
+Premier League,2026,2026-10-25,Sunderland,Leeds United,0,0,final,0,0,D
+Premier League,2026,2026-10-31,Chelsea,Manchester United,2,0,final,2,2,H
+Premier League,2026,2026-10-31,Manchester City,Brighton & Hove Albion,0,1,final,-1,1,A
+Premier League,2026,2026-10-31,Hull City,Ipswich Town,2,2,final,0,4,D
+Premier League,2026,2026-10-31,AFC Bournemouth,Leeds United,2,0,final,2,2,H
+Premier League,2026,2026-10-31,Brentford,Nottingham Forest,2,0,final,2,2,H
+Premier League,2026,2026-10-31,Coventry City,Sunderland,3,1,final,2,4,H
+Premier League,2026,2026-10-31,Tottenham Hotspur,Crystal Palace,2,0,final,2,2,H
+Premier League,2026,2026-10-31,Aston Villa,Fulham,1,1,final,0,2,D
+Premier League,2026,2026-11-01,Liverpool,Arsenal,0,1,final,-1,1,A
+Premier League,2026,2026-11-02,Newcastle United,Everton,0,1,final,-1,1,A
+Premier League,2026,2026-11-06,Everton,Coventry City,3,1,final,2,4,H
+Premier League,2026,2026-11-07,Leeds United,Tottenham Hotspur,1,0,final,1,1,H
+Premier League,2026,2026-11-07,Arsenal,Hull City,1,0,final,1,1,H
+Premier League,2026,2026-11-07,Fulham,Newcastle United,1,1,final,0,2,D
+Premier League,2026,2026-11-07,Nottingham Forest,Manchester City,3,1,final,2,4,H
+Premier League,2026,2026-11-08,Ipswich Town,AFC Bournemouth,1,2,final,-1,3,A
+Premier League,2026,2026-11-08,Brighton & Hove Albion,Brentford,2,0,final,2,2,H
+Premier League,2026,2026-11-08,Sunderland,Chelsea,1,0,final,1,1,H
+Premier League,2026,2026-11-08,Crystal Palace,Liverpool,1,3,final,-2,4,A
+Premier League,2026,2026-11-08,Manchester United,Aston Villa,4,4,final,0,8,D
+Premier League,2026,2026-11-21,Manchester City,Fulham,1,1,final,0,2,D
+Premier League,2026,2026-11-21,Coventry City,Crystal Palace,3,2,final,1,5,H
+Premier League,2026,2026-11-21,Tottenham Hotspur,Ipswich Town,2,0,final,2,2,H
+Premier League,2026,2026-11-21,Chelsea,Leeds United,1,4,final,-3,5,A
+Premier League,2026,2026-11-21,AFC Bournemouth,Nottingham Forest,2,0,final,2,2,H
+Premier League,2026,2026-11-21,Aston Villa,Sunderland,0,0,final,0,0,D
+Premier League,2026,2026-11-21,Newcastle United,Arsenal,2,2,final,0,4,D
+Premier League,2026,2026-11-22,Hull City,Brighton & Hove Albion,2,0,final,2,2,H
+Premier League,2026,2026-11-22,Liverpool,Manchester United,4,0,final,4,4,H
+Premier League,2026,2026-11-23,Brentford,Everton,4,0,final,4,4,H
+Premier League,2026,2026-11-27,Nottingham Forest,Chelsea,3,2,final,1,5,H
+La Liga,2026,2026-08-15,Alavés,Getafe,3,0,final,3,3,H
+La Liga,2026,2026-08-15,Sevilla,Rayo Vallecano,2,1,final,1,3,H
+La Liga,2026,2026-08-16,Racing Santander,Villarreal,2,2,final,0,4,D
+La Liga,2026,2026-08-16,Espanyol,Levante,3,0,final,3,3,H
+La Liga,2026,2026-08-17,Deportivo,Elche,1,1,final,0,2,D
+La Liga,2026,2026-08-19,Atlético Madrid,Málaga,2,0,final,2,2,H
+La Liga,2026,2026-08-20,Rayo Vallecano,Alavés,1,1,final,0,2,D
+La Liga,2026,2026-08-21,Real Betis,Real Sociedad,1,0,final,1,1,H
+La Liga,2026,2026-08-22,Athletic Club,Sevilla,1,3,final,-2,4,A
+La Liga,2026,2026-08-22,Valencia,Celta Vigo,0,0,final,0,0,D
+La Liga,2026,2026-08-22,Espanyol,Real Madrid,1,2,final,-1,3,A
+La Liga,2026,2026-08-23,Atlético Madrid,Villarreal,2,2,final,0,4,D
+La Liga,2026,2026-08-23,Getafe,Racing Santander,1,0,final,1,1,H
+La Liga,2026,2026-08-23,Elche,Barcelona,0,5,final,-5,5,A
+La Liga,2026,2026-08-24,Osasuna,Levante,0,0,final,0,0,D
+La Liga,2026,2026-08-24,Málaga,Deportivo,1,1,final,0,2,D
+La Liga,2026,2026-08-25,Valencia,Real Betis,0,1,final,-1,1,A
+La Liga,2026,2026-08-26,Real Madrid,Real Sociedad,4,1,final,3,5,H
+La Liga,2026,2026-08-27,Celta Vigo,Osasuna,1,2,final,-1,3,A
+La Liga,2026,2026-08-27,Barcelona,Athletic Club,2,0,final,2,2,H
+La Liga,2026,2026-08-28,Racing Santander,Elche,3,2,final,1,5,H
+La Liga,2026,2026-08-28,Alavés,Villarreal,1,0,final,1,1,H
+La Liga,2026,2026-08-29,Levante,Real Betis,5,2,final,3,7,H
+La Liga,2026,2026-08-29,Real Sociedad,Espanyol,2,1,final,1,3,H
+La Liga,2026,2026-08-29,Sevilla,Atlético Madrid,1,3,final,-2,4,A
+La Liga,2026,2026-08-30,Real Madrid,Málaga,4,0,final,4,4,H
+La Liga,2026,2026-08-30,Deportivo,Valencia,3,1,final,2,4,H
+La Liga,2026,2026-08-30,Celta Vigo,Athletic Club,0,2,final,-2,2,A
+La Liga,2026,2026-08-31,Osasuna,Getafe,1,0,final,1,1,H
+La Liga,2026,2026-08-31,Barcelona,Rayo Vallecano,5,2,final,3,7,H
+La Liga,2026,2026-09-03,Real Sociedad,Celta Vigo,0,0,final,0,0,D
+La Liga,2026,2026-09-04,Real Betis,Real Madrid,1,0,final,1,1,H
+La Liga,2026,2026-09-05,Athletic Club,Atlético Madrid,3,0,final,3,3,H
+La Liga,2026,2026-09-05,Rayo Vallecano,Racing Santander,3,2,final,1,5,H
+La Liga,2026,2026-09-05,Villarreal,Deportivo,2,3,final,-1,5,A
+La Liga,2026,2026-09-06,Valencia,Barcelona,0,5,final,-5,5,A
+La Liga,2026,2026-09-06,Málaga,Levante,0,0,final,0,0,D
+La Liga,2026,2026-09-06,Alavés,Osasuna,5,2,final,3,7,H
+La Liga,2026,2026-09-06,Espanyol,Sevilla,1,1,final,0,2,D
+La Liga,2026,2026-09-07,Getafe,Celta Vigo,1,1,final,0,2,D
+La Liga,2026,2026-09-07,Elche,Real Sociedad,2,3,final,-1,5,A
+La Liga,2026,2026-09-11,Sevilla,Valencia,1,0,final,1,1,H
+La Liga,2026,2026-09-12,Racing Santander,Alavés,2,1,final,1,3,H
+La Liga,2026,2026-09-12,Osasuna,Espanyol,0,2,final,-2,2,A
+La Liga,2026,2026-09-12,Athletic Club,Elche,1,1,final,0,2,D
+La Liga,2026,2026-09-12,Real Madrid,Rayo Vallecano,4,1,final,3,5,H
+La Liga,2026,2026-09-13,Celta Vigo,Málaga,1,1,final,0,2,D
+La Liga,2026,2026-09-13,Levante,Barcelona,2,4,final,-2,6,A
+La Liga,2026,2026-09-13,Getafe,Deportivo,1,1,final,0,2,D
+La Liga,2026,2026-09-13,Real Sociedad,Atlético Madrid,0,3,final,-3,3,A
+La Liga,2026,2026-09-14,Villarreal,Real Betis,1,2,final,-1,3,A
+La Liga,2026,2026-09-15,Rayo Vallecano,Espanyol,2,1,final,1,3,H
+La Liga,2026,2026-09-15,Alavés,Valencia,0,1,final,-1,1,A
+La Liga,2026,2026-09-15,Elche,Real Madrid,2,3,final,-1,5,A
+La Liga,2026,2026-09-16,Atlético Madrid,Osasuna,4,0,final,4,4,H
+La Liga,2026,2026-09-16,Deportivo,Sevilla,0,1,final,-1,1,A
+La Liga,2026,2026-09-16,Barcelona,Racing Santander,7,2,final,5,9,H
+La Liga,2026,2026-09-17,Real Betis,Getafe,1,0,final,1,1,H
+La Liga,2026,2026-09-17,Málaga,Villarreal,1,3,final,-2,4,A
+La Liga,2026,2026-09-18,Espanyol,Elche,1,3,final,-2,4,A
+La Liga,2026,2026-09-19,Osasuna,Rayo Vallecano,1,1,final,0,2,D
+La Liga,2026,2026-09-19,Athletic Club,Alavés,0,0,final,0,0,D
+La Liga,2026,2026-09-19,Celta Vigo,Racing Santander,5,0,final,5,5,H
+La Liga,2026,2026-09-19,Sevilla,Barcelona,1,3,final,-2,4,A
+La Liga,2026,2026-09-20,Getafe,Málaga,1,0,final,1,1,H
+La Liga,2026,2026-09-20,Atlético Madrid,Real Madrid,2,1,final,1,3,H
+La Liga,2026,2026-09-20,Deportivo,Real Betis,1,1,final,0,2,D
+La Liga,2026,2026-09-20,Villarreal,Levante,3,1,final,2,4,H
+La Liga,2026,2026-09-20,Valencia,Real Sociedad,2,3,final,-1,5,A
+La Liga,2026,2026-10-09,Málaga,Espanyol,1,1,final,0,2,D
+La Liga,2026,2026-10-10,Alavés,Atlético Madrid,1,2,final,-1,3,A
+La Liga,2026,2026-10-10,Barcelona,Getafe,3,0,final,3,3,H
+La Liga,2026,2026-10-10,Real Madrid,Villarreal,1,0,final,1,1,H
+La Liga,2026,2026-10-11,Elche,Celta Vigo,0,0,final,0,0,D
+La Liga,2026,2026-10-11,Real Sociedad,Deportivo,3,2,final,1,5,H
+La Liga,2026,2026-10-11,Real Betis,Osasuna,5,2,final,3,7,H
+La Liga,2026,2026-10-11,Racing Santander,Valencia,2,2,final,0,4,D
+La Liga,2026,2026-10-12,Levante,Sevilla,3,3,final,0,6,D
+La Liga,2026,2026-10-16,Deportivo,Levante,1,1,final,0,2,D
+La Liga,2026,2026-10-17,Espanyol,Atlético Madrid,0,1,final,-1,1,A
+La Liga,2026,2026-10-17,Villarreal,Elche,0,0,final,0,0,D
+La Liga,2026,2026-10-17,Real Betis,Barcelona,2,5,final,-3,7,A
+La Liga,2026,2026-10-17,Valencia,Athletic Club,0,0,final,0,0,D
+La Liga,2026,2026-10-18,Osasuna,Racing Santander,2,0,final,2,2,H
+La Liga,2026,2026-10-18,Celta Vigo,Alavés,2,1,final,1,3,H
+La Liga,2026,2026-10-18,Málaga,Real Sociedad,2,5,final,-3,7,A
+La Liga,2026,2026-10-18,Real Madrid,Sevilla,4,1,final,3,5,H
+La Liga,2026,2026-10-19,Getafe,Rayo Vallecano,1,1,final,0,2,D
+La Liga,2026,2026-10-21,Levante,Athletic Club,3,1,final,2,4,H
+La Liga,2026,2026-10-23,Alavés,Málaga,1,1,final,0,2,D
+La Liga,2026,2026-10-24,Rayo Vallecano,Elche,0,3,final,-3,3,A
+La Liga,2026,2026-10-24,Racing Santander,Espanyol,2,1,final,1,3,H
+La Liga,2026,2026-10-24,Valencia,Villarreal,1,2,final,-1,3,A
+La Liga,2026,2026-10-24,Atlético Madrid,Deportivo,1,0,final,1,1,H
+La Liga,2026,2026-10-25,Athletic Club,Getafe,4,0,final,4,4,H
+La Liga,2026,2026-10-25,Celta Vigo,Real Betis,0,0,final,0,0,D
+La Liga,2026,2026-10-25,Real Sociedad,Levante,2,1,final,1,3,H
+La Liga,2026,2026-10-25,Barcelona,Real Madrid,1,2,final,-1,3,A
+La Liga,2026,2026-10-26,Sevilla,Osasuna,2,0,final,2,2,H
+La Liga,2026,2026-10-30,Villarreal,Espanyol,0,1,final,-1,1,A
+La Liga,2026,2026-10-31,Levante,Atlético Madrid,0,2,final,-2,2,A
+La Liga,2026,2026-10-31,Rayo Vallecano,Celta Vigo,3,0,final,3,3,H
+La Liga,2026,2026-10-31,Real Betis,Málaga,2,1,final,1,3,H
+La Liga,2026,2026-10-31,Barcelona,Alavés,6,1,final,5,7,H
+La Liga,2026,2026-11-01,Getafe,Sevilla,3,1,final,2,4,H
+La Liga,2026,2026-11-01,Racing Santander,Real Madrid,0,3,final,-3,3,A
+La Liga,2026,2026-11-01,Elche,Valencia,0,1,final,-1,1,A
+La Liga,2026,2026-11-01,Athletic Club,Real Sociedad,2,1,final,1,3,H
+La Liga,2026,2026-11-02,Deportivo,Osasuna,2,1,final,1,3,H
+La Liga,2026,2026-11-06,Sevilla,Alavés,0,0,final,0,0,D
+La Liga,2026,2026-11-07,Málaga,Racing Santander,1,2,final,-1,3,A
+La Liga,2026,2026-11-07,Espanyol,Deportivo,0,0,final,0,0,D
+La Liga,2026,2026-11-07,Osasuna,Athletic Club,1,1,final,0,2,D
+La Liga,2026,2026-11-07,Valencia,Real Madrid,0,3,final,-3,3,A
+La Liga,2026,2026-11-08,Elche,Real Betis,0,2,final,-2,2,A
+La Liga,2026,2026-11-08,Real Sociedad,Rayo Vallecano,1,0,final,1,1,H
+La Liga,2026,2026-11-08,Villarreal,Getafe,2,0,final,2,2,H
+La Liga,2026,2026-11-08,Celta Vigo,Levante,0,0,final,0,0,D
+La Liga,2026,2026-11-08,Atlético Madrid,Barcelona,1,2,final,-1,3,A
+La Liga,2026,2026-11-20,Athletic Club,Espanyol,0,1,final,-1,1,A
+La Liga,2026,2026-11-21,Alavés,Deportivo,3,1,final,2,4,H
+La Liga,2026,2026-11-21,Rayo Vallecano,Valencia,0,1,final,-1,1,A
+La Liga,2026,2026-11-21,Sevilla,Real Betis,1,1,final,0,2,D
+La Liga,2026,2026-11-21,Real Madrid,Celta Vigo,2,1,final,1,3,H
+La Liga,2026,2026-11-22,Barcelona,Villarreal,3,2,final,1,5,H
+La Liga,2026,2026-11-22,Racing Santander,Real Sociedad,3,2,final,1,5,H
+La Liga,2026,2026-11-22,Osasuna,Málaga,1,0,final,1,1,H
+La Liga,2026,2026-11-22,Getafe,Atlético Madrid,0,3,final,-3,3,A
+La Liga,2026,2026-11-23,Levante,Elche,1,1,final,0,2,D
+La Liga,2026,2026-11-27,Levante,Racing Santander,1,3,final,-2,4,A
+Bundesliga,2026,2026-08-28,Bayern Munich,VfB Stuttgart,5,1,final,4,6,H
+Bundesliga,2026,2026-08-29,SV Elversberg,Bayer Leverkusen,3,2,final,1,5,H
+Bundesliga,2026,2026-08-29,RB Leipzig,Borussia Mönchengladbach,3,0,final,3,3,H
+Bundesliga,2026,2026-08-29,Mainz,SC Paderborn 07,0,0,final,0,0,D
+Bundesliga,2026,2026-08-29,1. FC Union Berlin,Eintracht Frankfurt,3,3,final,0,6,D
+Bundesliga,2026,2026-08-29,FC Cologne,TSG Hoffenheim,3,2,final,1,5,H
+Bundesliga,2026,2026-08-29,Borussia Dortmund,Hamburg SV,2,0,final,2,2,H
+Bundesliga,2026,2026-08-30,SC Freiburg,Werder Bremen,4,1,final,3,5,H
+Bundesliga,2026,2026-08-30,FC Augsburg,Schalke 04,3,0,final,3,3,H
+Bundesliga,2026,2026-09-04,VfB Stuttgart,FC Cologne,4,1,final,3,5,H
+Bundesliga,2026,2026-09-05,TSG Hoffenheim,Borussia Dortmund,2,3,final,-1,5,A
+Bundesliga,2026,2026-09-05,Borussia Mönchengladbach,SV Elversberg,3,4,final,-1,7,A
+Bundesliga,2026,2026-09-05,Bayer Leverkusen,1. FC Union Berlin,4,0,final,4,4,H
+Bundesliga,2026,2026-09-05,Werder Bremen,RB Leipzig,3,1,final,2,4,H
+Bundesliga,2026,2026-09-05,SC Paderborn 07,SC Freiburg,0,1,final,-1,1,A
+Bundesliga,2026,2026-09-05,Schalke 04,Bayern Munich,0,0,final,0,0,D
+Bundesliga,2026,2026-09-06,Hamburg SV,Mainz,0,5,final,-5,5,A
+Bundesliga,2026,2026-09-06,Eintracht Frankfurt,FC Augsburg,1,4,final,-3,5,A
+Bundesliga,2026,2026-09-11,1. FC Union Berlin,Schalke 04,1,3,final,-2,4,A
+Bundesliga,2026,2026-09-12,FC Augsburg,Bayer Leverkusen,2,2,final,0,4,D
+Bundesliga,2026,2026-09-12,SC Freiburg,Borussia Mönchengladbach,5,0,final,5,5,H
+Bundesliga,2026,2026-09-12,Borussia Dortmund,SC Paderborn 07,3,0,final,3,3,H
+Bundesliga,2026,2026-09-12,Mainz,Eintracht Frankfurt,1,3,final,-2,4,A
+Bundesliga,2026,2026-09-12,TSG Hoffenheim,VfB Stuttgart,2,1,final,1,3,H
+Bundesliga,2026,2026-09-12,FC Cologne,Werder Bremen,1,1,final,0,2,D
+Bundesliga,2026,2026-09-13,RB Leipzig,Hamburg SV,5,0,final,5,5,H
+Bundesliga,2026,2026-09-13,SV Elversberg,Bayern Munich,1,2,final,-1,3,A
+Bundesliga,2026,2026-09-18,Bayern Munich,1. FC Union Berlin,7,0,final,7,7,H
+Bundesliga,2026,2026-09-19,Werder Bremen,FC Augsburg,3,2,final,1,5,H
+Bundesliga,2026,2026-09-19,Hamburg SV,FC Cologne,2,1,final,1,3,H
+Bundesliga,2026,2026-09-19,Borussia Mönchengladbach,Mainz,3,4,final,-1,7,A
+Bundesliga,2026,2026-09-19,Eintracht Frankfurt,SC Freiburg,2,2,final,0,4,D
+Bundesliga,2026,2026-09-19,VfB Stuttgart,Borussia Dortmund,0,1,final,-1,1,A
+Bundesliga,2026,2026-09-20,Bayer Leverkusen,RB Leipzig,2,0,final,2,2,H
+Bundesliga,2026,2026-09-20,Schalke 04,SV Elversberg,0,0,final,0,0,D
+Bundesliga,2026,2026-09-20,SC Paderborn 07,TSG Hoffenheim,3,1,final,2,4,H
+Bundesliga,2026,2026-10-09,Borussia Dortmund,Werder Bremen,2,2,final,0,4,D
+Bundesliga,2026,2026-10-10,Mainz,Bayer Leverkusen,3,4,final,-1,7,A
+Bundesliga,2026,2026-10-10,1. FC Union Berlin,SV Elversberg,1,0,final,1,1,H
+Bundesliga,2026,2026-10-10,TSG Hoffenheim,Hamburg SV,2,3,final,-1,5,A
+Bundesliga,2026,2026-10-10,FC Augsburg,Bayern Munich,2,2,final,0,4,D
+Bundesliga,2026,2026-10-10,SC Paderborn 07,VfB Stuttgart,0,2,final,-2,2,A
+Bundesliga,2026,2026-10-10,RB Leipzig,Eintracht Frankfurt,6,0,final,6,6,H
+Bundesliga,2026,2026-10-11,FC Cologne,Borussia Mönchengladbach,2,1,final,1,3,H
+Bundesliga,2026,2026-10-11,SC Freiburg,Schalke 04,2,1,final,1,3,H
+Bundesliga,2026,2026-10-16,Eintracht Frankfurt,FC Cologne,1,0,final,1,1,H
+Bundesliga,2026,2026-10-17,1. FC Union Berlin,Borussia Dortmund,0,0,final,0,0,D
+Bundesliga,2026,2026-10-17,SV Elversberg,FC Augsburg,4,3,final,1,7,H
+Bundesliga,2026,2026-10-17,Schalke 04,Mainz,0,1,final,-1,1,A
+Bundesliga,2026,2026-10-17,Werder Bremen,SC Paderborn 07,2,2,final,0,4,D
+Bundesliga,2026,2026-10-17,Hamburg SV,VfB Stuttgart,1,0,final,1,1,H
+Bundesliga,2026,2026-10-17,Bayern Munich,RB Leipzig,6,1,final,5,7,H
+Bundesliga,2026,2026-10-18,Bayer Leverkusen,SC Freiburg,2,1,final,1,3,H
+Bundesliga,2026,2026-10-18,Borussia Mönchengladbach,TSG Hoffenheim,1,2,final,-1,3,A
+Bundesliga,2026,2026-10-23,VfB Stuttgart,Borussia Mönchengladbach,2,3,final,-1,5,A
+Bundesliga,2026,2026-10-24,RB Leipzig,SV Elversberg,4,0,final,4,4,H
+Bundesliga,2026,2026-10-24,FC Augsburg,1. FC Union Berlin,1,1,final,0,2,D
+Bundesliga,2026,2026-10-24,SC Paderborn 07,Hamburg SV,1,0,final,1,1,H
+Bundesliga,2026,2026-10-24,FC Cologne,Schalke 04,0,0,final,0,0,D
+Bundesliga,2026,2026-10-24,Mainz,Werder Bremen,2,3,final,-1,5,A
+Bundesliga,2026,2026-10-24,Borussia Dortmund,Eintracht Frankfurt,1,0,final,1,1,H
+Bundesliga,2026,2026-10-25,TSG Hoffenheim,Bayer Leverkusen,3,0,final,3,3,H
+Bundesliga,2026,2026-10-25,SC Freiburg,Bayern Munich,1,3,final,-2,4,A
+Bundesliga,2026,2026-10-30,SV Elversberg,Mainz,4,1,final,3,5,H
+Bundesliga,2026,2026-10-31,Schalke 04,RB Leipzig,0,2,final,-2,2,A
+Bundesliga,2026,2026-10-31,FC Augsburg,SC Freiburg,1,2,final,-1,3,A
+Bundesliga,2026,2026-10-31,Borussia Mönchengladbach,SC Paderborn 07,0,0,final,0,0,D
+Bundesliga,2026,2026-10-31,Werder Bremen,TSG Hoffenheim,2,0,final,2,2,H
+Bundesliga,2026,2026-10-31,Bayer Leverkusen,VfB Stuttgart,2,4,final,-2,6,A
+Bundesliga,2026,2026-10-31,Bayern Munich,Borussia Dortmund,2,2,final,0,4,D
+Bundesliga,2026,2026-11-01,1. FC Union Berlin,FC Cologne,1,1,final,0,2,D
+Bundesliga,2026,2026-11-01,Eintracht Frankfurt,Hamburg SV,3,1,final,2,4,H
+Bundesliga,2026,2026-11-06,Hamburg SV,Borussia Mönchengladbach,3,1,final,2,4,H
+Bundesliga,2026,2026-11-07,Borussia Dortmund,SV Elversberg,2,1,final,1,3,H
+Bundesliga,2026,2026-11-07,RB Leipzig,FC Augsburg,5,2,final,3,7,H
+Bundesliga,2026,2026-11-07,Mainz,Bayern Munich,1,2,final,-1,3,A
+Bundesliga,2026,2026-11-07,SC Paderborn 07,Eintracht Frankfurt,2,2,final,0,4,D
+Bundesliga,2026,2026-11-07,VfB Stuttgart,Werder Bremen,1,0,final,1,1,H
+Bundesliga,2026,2026-11-08,FC Cologne,Bayer Leverkusen,1,2,final,-1,3,A
+Bundesliga,2026,2026-11-08,SC Freiburg,1. FC Union Berlin,2,0,final,2,2,H
+Bundesliga,2026,2026-11-08,TSG Hoffenheim,Schalke 04,2,1,final,1,3,H
+Bundesliga,2026,2026-11-20,Bayern Munich,FC Cologne,1,1,final,0,2,D
+Bundesliga,2026,2026-11-21,Borussia Mönchengladbach,Borussia Dortmund,0,1,final,-1,1,A
+Bundesliga,2026,2026-11-21,1. FC Union Berlin,RB Leipzig,1,5,final,-4,6,A
+Bundesliga,2026,2026-11-21,SV Elversberg,SC Freiburg,0,1,final,-1,1,A
+Bundesliga,2026,2026-11-21,Bayer Leverkusen,SC Paderborn 07,4,0,final,4,4,H
+Bundesliga,2026,2026-11-21,Eintracht Frankfurt,TSG Hoffenheim,1,0,final,1,1,H
+Bundesliga,2026,2026-11-21,Schalke 04,VfB Stuttgart,0,0,final,0,0,D
+Bundesliga,2026,2026-11-22,FC Augsburg,Mainz,3,1,final,2,4,H
+Bundesliga,2026,2026-11-22,Werder Bremen,Hamburg SV,4,0,final,4,4,H
+Bundesliga,2026,2026-11-27,Werder Bremen,Borussia Mönchengladbach,3,3,final,0,6,D
+Serie A,2026,2026-08-22,Udinese,Como,1,1,final,0,2,D
+Serie A,2026,2026-08-22,Internazionale,Monza,4,1,final,3,5,H
+Serie A,2026,2026-08-22,Parma,Cagliari,0,1,final,-1,1,A
+Serie A,2026,2026-08-22,Genoa,Napoli,0,2,final,-2,2,A
+Serie A,2026,2026-08-23,Frosinone,Juventus,0,1,final,-1,1,A
+Serie A,2026,2026-08-23,Venezia,Lecce,0,2,final,-2,2,A
+Serie A,2026,2026-08-23,Torino,AC Milan,1,2,final,-1,3,A
+Serie A,2026,2026-08-23,Atalanta,Sassuolo,2,1,final,1,3,H
+Serie A,2026,2026-08-24,Bologna,Lazio,0,1,final,-1,1,A
+Serie A,2026,2026-08-24,AS Roma,Fiorentina,4,0,final,4,4,H
+Serie A,2026,2026-08-28,AC Milan,Venezia,2,0,final,2,2,H
+Serie A,2026,2026-08-29,Fiorentina,Frosinone,0,3,final,-3,3,A
+Serie A,2026,2026-08-29,Sassuolo,Torino,2,1,final,1,3,H
+Serie A,2026,2026-08-29,Monza,Udinese,2,3,final,-1,5,A
+Serie A,2026,2026-08-29,Juventus,Parma,2,0,final,2,2,H
+Serie A,2026,2026-08-30,Napoli,Como,1,2,final,-1,3,A
+Serie A,2026,2026-08-30,Lazio,Genoa,1,0,final,1,1,H
+Serie A,2026,2026-08-30,Cagliari,Internazionale,0,1,final,-1,1,A
+Serie A,2026,2026-08-31,Lecce,AS Roma,0,4,final,-4,4,A
+Serie A,2026,2026-08-31,Atalanta,Bologna,1,0,final,1,1,H
+Serie A,2026,2026-09-04,Genoa,Como,1,4,final,-3,5,A
+Serie A,2026,2026-09-05,Fiorentina,Torino,1,2,final,-1,3,A
+Serie A,2026,2026-09-05,Internazionale,Napoli,3,2,final,1,5,H
+Serie A,2026,2026-09-05,AS Roma,Atalanta,2,1,final,1,3,H
+Serie A,2026,2026-09-06,Parma,Monza,1,1,final,0,2,D
+Serie A,2026,2026-09-06,Frosinone,Venezia,3,2,final,1,5,H
+Serie A,2026,2026-09-06,Bologna,Sassuolo,2,2,final,0,4,D
+Serie A,2026,2026-09-06,Juventus,AC Milan,1,1,final,0,2,D
+Serie A,2026,2026-09-07,Cagliari,Lecce,1,0,final,1,1,H
+Serie A,2026,2026-09-07,Udinese,Lazio,1,2,final,-1,3,A
+Serie A,2026,2026-09-11,Venezia,Fiorentina,2,4,final,-2,6,A
+Serie A,2026,2026-09-12,Genoa,Frosinone,1,1,final,0,2,D
+Serie A,2026,2026-09-12,Lazio,AC Milan,2,2,final,0,4,D
+Serie A,2026,2026-09-12,Atalanta,Cagliari,1,2,final,-1,3,A
+Serie A,2026,2026-09-13,Lecce,Monza,3,2,final,1,5,H
+Serie A,2026,2026-09-13,Napoli,Bologna,1,0,final,1,1,H
+Serie A,2026,2026-09-13,Sassuolo,Juventus,3,2,final,1,5,H
+Serie A,2026,2026-09-14,Como,Parma,2,1,final,1,3,H
+Serie A,2026,2026-09-14,Torino,AS Roma,0,2,final,-2,2,A
+Serie A,2026,2026-09-14,Internazionale,Udinese,5,3,final,2,8,H
+Serie A,2026,2026-09-18,Monza,Sassuolo,2,1,final,1,3,H
+Serie A,2026,2026-09-19,Udinese,Cagliari,0,1,final,-1,1,A
+Serie A,2026,2026-09-19,Bologna,Torino,1,1,final,0,2,D
+Serie A,2026,2026-09-19,AS Roma,Internazionale,2,2,final,0,4,D
+Serie A,2026,2026-09-19,Venezia,Lazio,0,2,final,-2,2,A
+Serie A,2026,2026-09-20,Fiorentina,Napoli,1,1,final,0,2,D
+Serie A,2026,2026-09-20,Frosinone,Como,2,0,final,2,2,H
+Serie A,2026,2026-09-20,Parma,Genoa,2,1,final,1,3,H
+Serie A,2026,2026-09-20,Juventus,Atalanta,2,0,final,2,2,H
+Serie A,2026,2026-09-20,AC Milan,Lecce,3,0,final,3,3,H
+Serie A,2026,2026-10-10,Genoa,Fiorentina,2,1,final,1,3,H
+Serie A,2026,2026-10-10,Internazionale,Parma,3,0,final,3,3,H
+Serie A,2026,2026-10-10,Napoli,Frosinone,3,0,final,3,3,H
+Serie A,2026,2026-10-11,Como,AS Roma,0,0,final,0,0,D
+Serie A,2026,2026-10-11,Lecce,Bologna,1,2,final,-1,3,A
+Serie A,2026,2026-10-11,Lazio,Monza,3,1,final,2,4,H
+Serie A,2026,2026-10-11,Sassuolo,AC Milan,1,1,final,0,2,D
+Serie A,2026,2026-10-11,Cagliari,Juventus,1,1,final,0,2,D
+Serie A,2026,2026-10-12,Atalanta,Venezia,3,1,final,2,4,H
+Serie A,2026,2026-10-12,Torino,Udinese,2,1,final,1,3,H
+Serie A,2026,2026-10-16,Frosinone,Sassuolo,4,2,final,2,6,H
+Serie A,2026,2026-10-17,Venezia,Napoli,1,0,final,1,1,H
+Serie A,2026,2026-10-17,Bologna,Internazionale,1,3,final,-2,4,A
+Serie A,2026,2026-10-17,AS Roma,Genoa,2,0,final,2,2,H
+Serie A,2026,2026-10-18,Udinese,Lecce,0,3,final,-3,3,A
+Serie A,2026,2026-10-18,Fiorentina,Como,1,3,final,-2,4,A
+Serie A,2026,2026-10-18,AC Milan,Atalanta,3,2,final,1,5,H
+Serie A,2026,2026-10-18,Juventus,Lazio,0,3,final,-3,3,A
+Serie A,2026,2026-10-19,Monza,Cagliari,4,0,final,4,4,H
+Serie A,2026,2026-10-19,Parma,Torino,0,3,final,-3,3,A
+Serie A,2026,2026-10-23,Torino,Monza,3,2,final,1,5,H
+Serie A,2026,2026-10-24,Cagliari,Bologna,0,2,final,-2,2,A
+Serie A,2026,2026-10-24,Como,Sassuolo,2,0,final,2,2,H
+Serie A,2026,2026-10-24,Napoli,AS Roma,3,3,final,0,6,D
+Serie A,2026,2026-10-24,Lazio,Parma,2,1,final,1,3,H
+Serie A,2026,2026-10-25,Internazionale,Fiorentina,2,1,final,1,3,H
+Serie A,2026,2026-10-25,Atalanta,Frosinone,4,4,final,0,8,D
+Serie A,2026,2026-10-25,Genoa,Venezia,1,0,final,1,1,H
+Serie A,2026,2026-10-25,Lecce,Juventus,0,2,final,-2,2,A
+Serie A,2026,2026-10-25,Udinese,AC Milan,0,2,final,-2,2,A
+Serie A,2026,2026-10-27,Sassuolo,Lazio,2,6,final,-4,8,A
+Serie A,2026,2026-10-27,AS Roma,Cagliari,4,2,final,2,6,H
+Serie A,2026,2026-10-27,Torino,Como,1,3,final,-2,4,A
+Serie A,2026,2026-10-28,AC Milan,Bologna,2,4,final,-2,6,A
+Serie A,2026,2026-10-28,Venezia,Internazionale,0,2,final,-2,2,A
+Serie A,2026,2026-10-28,Parma,Udinese,0,0,final,0,0,D
+Serie A,2026,2026-10-28,Genoa,Juventus,2,0,final,2,2,H
+Serie A,2026,2026-10-28,Monza,Napoli,1,4,final,-3,5,A
+Serie A,2026,2026-10-29,Frosinone,Lecce,5,1,final,4,6,H
+Serie A,2026,2026-10-29,Fiorentina,Atalanta,2,2,final,0,4,D
+Serie A,2026,2026-10-31,Bologna,Monza,2,1,final,1,3,H
+Serie A,2026,2026-10-31,Udinese,AS Roma,2,5,final,-3,7,A
+Serie A,2026,2026-10-31,AC Milan,Internazionale,3,1,final,2,4,H
+Serie A,2026,2026-11-01,Como,Venezia,1,0,final,1,1,H
+Serie A,2026,2026-11-01,Lazio,Cagliari,2,1,final,1,3,H
+Serie A,2026,2026-11-01,Frosinone,Torino,2,0,final,2,2,H
+Serie A,2026,2026-11-01,Lecce,Genoa,1,2,final,-1,3,A
+Serie A,2026,2026-11-01,Juventus,Napoli,2,0,final,2,2,H
+Serie A,2026,2026-11-02,Sassuolo,Fiorentina,2,4,final,-2,6,A
+Serie A,2026,2026-11-02,Atalanta,Parma,0,3,final,-3,3,A
+Serie A,2026,2026-11-06,Venezia,Udinese,2,1,final,1,3,H
+Serie A,2026,2026-11-07,Cagliari,Frosinone,1,0,final,1,1,H
+Serie A,2026,2026-11-07,Torino,Lecce,1,1,final,0,2,D
+Serie A,2026,2026-11-07,Parma,Bologna,1,2,final,-1,3,A
+Serie A,2026,2026-11-07,AS Roma,Sassuolo,3,0,final,3,3,H
+Serie A,2026,2026-11-08,Napoli,Lazio,1,1,final,0,2,D
+Serie A,2026,2026-11-08,Monza,Atalanta,0,1,final,-1,1,A
+Serie A,2026,2026-11-08,Genoa,AC Milan,1,2,final,-1,3,A
+Serie A,2026,2026-11-08,Internazionale,Como,2,0,final,2,2,H
+Serie A,2026,2026-11-08,Fiorentina,Juventus,2,2,final,0,4,D
+Serie A,2026,2026-11-21,Como,Cagliari,2,0,final,2,2,H
+Serie A,2026,2026-11-21,Lazio,Lecce,3,0,final,3,3,H
+Serie A,2026,2026-11-21,Parma,AS Roma,1,5,final,-4,6,A
+Serie A,2026,2026-11-21,Napoli,Torino,1,0,final,1,1,H
+Serie A,2026,2026-11-22,Juventus,Venezia,4,0,final,4,4,H
+Serie A,2026,2026-11-22,Sassuolo,Genoa,0,2,final,-2,2,A
+Serie A,2026,2026-11-22,Bologna,Udinese,1,1,final,0,2,D
+Serie A,2026,2026-11-22,AC Milan,Frosinone,5,1,final,4,6,H
+Serie A,2026,2026-11-22,Atalanta,Internazionale,4,4,final,0,8,D
+Serie A,2026,2026-11-23,Monza,Fiorentina,3,0,final,3,3,H
+Serie A,2026,2026-11-27,Venezia,Bologna,0,0,final,0,0,D
+Ligue 1,2026,2026-08-21,Marseille,Strasbourg,4,0,final,4,4,H
+Ligue 1,2026,2026-08-22,Lens,AJ Auxerre,5,2,final,3,7,H
+Ligue 1,2026,2026-08-22,Le Mans,Brest,2,2,final,0,4,D
+Ligue 1,2026,2026-08-22,Nice,Lorient,0,0,final,0,0,D
+Ligue 1,2026,2026-08-22,Toulouse,Lyon,0,2,final,-2,2,A
+Ligue 1,2026,2026-08-22,Troyes,Paris FC,0,0,final,0,0,D
+Ligue 1,2026,2026-08-23,Angers,Lille,0,2,final,-2,2,A
+Ligue 1,2026,2026-08-23,Le Havre AC,AS Monaco,0,1,final,-1,1,A
+Ligue 1,2026,2026-08-23,Stade Rennais,Paris Saint-Germain,2,2,final,0,4,D
+Ligue 1,2026,2026-08-28,Lille,Paris Saint-Germain,2,2,final,0,4,D
+Ligue 1,2026,2026-08-29,Strasbourg,Lens,2,1,final,1,3,H
+Ligue 1,2026,2026-08-29,AJ Auxerre,Angers,1,3,final,-2,4,A
+Ligue 1,2026,2026-08-29,Lyon,Le Havre AC,1,1,final,0,2,D
+Ligue 1,2026,2026-08-29,Brest,Toulouse,2,2,final,0,4,D
+Ligue 1,2026,2026-08-29,Lorient,Troyes,1,2,final,-1,3,A
+Ligue 1,2026,2026-08-30,Paris FC,Nice,3,0,final,3,3,H
+Ligue 1,2026,2026-08-30,Stade Rennais,Le Mans,3,2,final,1,5,H
+Ligue 1,2026,2026-08-30,AS Monaco,Marseille,2,0,final,2,2,H
+Ligue 1,2026,2026-09-03,Toulouse,Lille,0,1,final,-1,1,A
+Ligue 1,2026,2026-09-04,Lyon,AJ Auxerre,3,1,final,2,4,H
+Ligue 1,2026,2026-09-04,Paris Saint-Germain,AS Monaco,1,2,final,-1,3,A
+Ligue 1,2026,2026-09-05,Lens,Lorient,0,1,final,-1,1,A
+Ligue 1,2026,2026-09-05,Le Havre AC,Brest,1,2,final,-1,3,A
+Ligue 1,2026,2026-09-05,Nice,Le Mans,1,1,final,0,2,D
+Ligue 1,2026,2026-09-06,Troyes,Strasbourg,2,6,final,-4,8,A
+Ligue 1,2026,2026-09-06,Angers,Stade Rennais,1,2,final,-1,3,A
+Ligue 1,2026,2026-09-06,Marseille,Paris FC,2,3,final,-1,5,A
+Ligue 1,2026,2026-09-11,Stade Rennais,Marseille,1,0,final,1,1,H
+Ligue 1,2026,2026-09-12,Strasbourg,AS Monaco,1,1,final,0,2,D
+Ligue 1,2026,2026-09-12,Le Havre AC,Angers,0,0,final,0,0,D
+Ligue 1,2026,2026-09-12,Paris FC,Lyon,0,0,final,0,0,D
+Ligue 1,2026,2026-09-12,AJ Auxerre,Nice,1,0,final,1,1,H
+Ligue 1,2026,2026-09-12,Lorient,Toulouse,2,2,final,0,4,D
+Ligue 1,2026,2026-09-13,Lille,Troyes,2,0,final,2,2,H
+Ligue 1,2026,2026-09-13,Le Mans,Lens,2,2,final,0,4,D
+Ligue 1,2026,2026-09-13,Brest,Paris Saint-Germain,0,1,final,-1,1,A
+Ligue 1,2026,2026-09-18,AS Monaco,Lens,2,1,final,1,3,H
+Ligue 1,2026,2026-09-19,Paris FC,Strasbourg,2,1,final,1,3,H
+Ligue 1,2026,2026-09-19,Toulouse,Le Havre AC,3,2,final,1,5,H
+Ligue 1,2026,2026-09-19,Le Mans,Lorient,2,1,final,1,3,H
+Ligue 1,2026,2026-09-19,Lyon,Stade Rennais,4,0,final,4,4,H
+Ligue 1,2026,2026-09-19,Angers,Troyes,2,0,final,2,2,H
+Ligue 1,2026,2026-09-20,AJ Auxerre,Brest,2,1,final,1,3,H
+Ligue 1,2026,2026-09-20,Nice,Lille,2,1,final,1,3,H
+Ligue 1,2026,2026-09-20,Marseille,Paris Saint-Germain,1,2,final,-1,3,A
+Ligue 1,2026,2026-10-09,Lens,Lyon,2,1,final,1,3,H
+Ligue 1,2026,2026-10-10,Lille,Le Havre AC,1,0,final,1,1,H
+Ligue 1,2026,2026-10-10,Brest,Angers,5,1,final,4,6,H
+Ligue 1,2026,2026-10-10,Paris Saint-Germain,Le Mans,3,1,final,2,4,H
+Ligue 1,2026,2026-10-10,Lorient,Paris FC,1,0,final,1,1,H
+Ligue 1,2026,2026-10-10,AS Monaco,Toulouse,2,2,final,0,4,D
+Ligue 1,2026,2026-10-11,Nice,Strasbourg,2,1,final,1,3,H
+Ligue 1,2026,2026-10-11,Stade Rennais,AJ Auxerre,4,1,final,3,5,H
+Ligue 1,2026,2026-10-11,Troyes,Marseille,0,2,final,-2,2,A
+Ligue 1,2026,2026-10-16,Le Mans,Toulouse,0,3,final,-3,3,A
+Ligue 1,2026,2026-10-17,Strasbourg,Paris Saint-Germain,1,3,final,-2,4,A
+Ligue 1,2026,2026-10-17,Lille,Brest,1,1,final,0,2,D
+Ligue 1,2026,2026-10-17,Troyes,Lens,1,3,final,-2,4,A
+Ligue 1,2026,2026-10-18,Angers,Marseille,2,5,final,-3,7,A
+Ligue 1,2026,2026-10-18,Le Havre AC,AJ Auxerre,1,3,final,-2,4,A
+Ligue 1,2026,2026-10-18,Lorient,AS Monaco,1,0,final,1,1,H
+Ligue 1,2026,2026-10-18,Paris FC,Stade Rennais,4,3,final,1,7,H
+Ligue 1,2026,2026-10-18,Lyon,Nice,2,1,final,1,3,H
+Ligue 1,2026,2026-10-23,Brest,Nice,1,2,final,-1,3,A
+Ligue 1,2026,2026-10-24,Lens,Paris FC,2,1,final,1,3,H
+Ligue 1,2026,2026-10-25,AS Monaco,Lille,1,1,final,0,2,D
+Ligue 1,2026,2026-10-25,Marseille,Le Havre AC,4,3,final,1,7,H
+Ligue 1,2026,2026-10-25,Angers,Lorient,0,0,final,0,0,D
+Ligue 1,2026,2026-10-25,AJ Auxerre,Le Mans,1,1,final,0,2,D
+Ligue 1,2026,2026-10-25,Stade Rennais,Strasbourg,3,0,final,3,3,H
+Ligue 1,2026,2026-10-25,Toulouse,Troyes,0,0,final,0,0,D
+Ligue 1,2026,2026-10-26,Paris Saint-Germain,Lyon,2,0,final,2,2,H
+Ligue 1,2026,2026-10-30,Le Havre AC,Paris Saint-Germain,1,5,final,-4,6,A
+Ligue 1,2026,2026-10-30,Nice,Stade Rennais,5,2,final,3,7,H
+Ligue 1,2026,2026-10-30,Lille,Lens,1,0,final,1,1,H
+Ligue 1,2026,2026-10-31,Troyes,Le Mans,2,0,final,2,2,H
+Ligue 1,2026,2026-11-01,Strasbourg,AJ Auxerre,5,1,final,4,6,H
+Ligue 1,2026,2026-11-01,Lyon,Angers,2,0,final,2,2,H
+Ligue 1,2026,2026-11-01,Paris FC,AS Monaco,3,1,final,2,4,H
+Ligue 1,2026,2026-11-01,Marseille,Toulouse,2,0,final,2,2,H
+Ligue 1,2026,2026-11-02,Lorient,Brest,0,2,final,-2,2,A
+Ligue 1,2026,2026-11-06,Toulouse,Strasbourg,3,1,final,2,4,H
+Ligue 1,2026,2026-11-07,AJ Auxerre,Paris FC,0,1,final,-1,1,A
+Ligue 1,2026,2026-11-07,Paris Saint-Germain,Troyes,1,0,final,1,1,H
+Ligue 1,2026,2026-11-08,Stade Rennais,Lille,1,2,final,-1,3,A
+Ligue 1,2026,2026-11-08,Le Havre AC,Lorient,0,2,final,-2,2,A
+Ligue 1,2026,2026-11-08,Brest,Lyon,2,0,final,2,2,H
+Ligue 1,2026,2026-11-08,Le Mans,AS Monaco,1,1,final,0,2,D
+Ligue 1,2026,2026-11-08,Angers,Nice,0,2,final,-2,2,A
+Ligue 1,2026,2026-11-08,Lens,Marseille,1,2,final,-1,3,A
+Ligue 1,2026,2026-11-20,Troyes,Le Havre AC,3,1,final,2,4,H
+Ligue 1,2026,2026-11-21,Nice,Paris Saint-Germain,2,3,final,-1,5,A
+Ligue 1,2026,2026-11-21,AS Monaco,AJ Auxerre,1,1,final,0,2,D
+Ligue 1,2026,2026-11-21,Strasbourg,Brest,0,1,final,-1,1,A
+Ligue 1,2026,2026-11-21,Lille,Lyon,0,1,final,-1,1,A
+Ligue 1,2026,2026-11-21,Lens,Toulouse,1,1,final,0,2,D
+Ligue 1,2026,2026-11-22,Paris FC,Angers,4,0,final,4,4,H
+Ligue 1,2026,2026-11-22,Lorient,Stade Rennais,1,1,final,0,2,D
+Ligue 1,2026,2026-11-22,Marseille,Le Mans,2,3,final,-1,5,A
+Ligue 1,2026,2026-11-27,Brest,Paris FC,1,0,final,1,1,H
+Champions League,2026,2026-09-08,Club Brugge,Aston Villa,2,3,final,-1,5,A
+Champions League,2026,2026-09-08,AEK Athens,LASK Linz,1,0,final,1,1,H
+Champions League,2026,2026-09-08,Lille,Real Betis,2,3,final,-1,5,A
+Champions League,2026,2026-09-08,Real Madrid,Internazionale,2,1,final,1,3,H
+Champions League,2026,2026-09-08,FC Porto,Manchester City,0,2,final,-2,2,A
+Champions League,2026,2026-09-08,Borussia Dortmund,Villarreal,3,2,final,1,5,H
+Champions League,2026,2026-09-09,Barcelona,Feyenoord Rotterdam,5,1,final,4,6,H
+Champions League,2026,2026-09-09,VfB Stuttgart,Viking FK,3,1,final,2,4,H
+Champions League,2026,2026-09-09,Napoli,Arsenal,0,1,final,-1,1,A
+Champions League,2026,2026-09-09,Liverpool,Atlético Madrid,2,1,final,1,3,H
+Champions League,2026,2026-09-09,Sporting CP,Galatasaray,3,1,final,2,4,H
+Champions League,2026,2026-09-09,Paris Saint-Germain,Slovan Bratislava,6,1,final,5,7,H
+Champions League,2026,2026-09-10,Fenerbahce,AS Roma,1,1,final,0,2,D
+Champions League,2026,2026-09-10,PSV Eindhoven,Shakhtar Donetsk,1,1,final,0,2,D
+Champions League,2026,2026-09-10,Bayern Munich,Bodo/Glimt,5,0,final,5,5,H
+Champions League,2026,2026-09-10,Como,RB Leipzig,4,1,final,3,5,H
+Champions League,2026,2026-09-10,Slavia Prague,Lens,2,3,final,-1,5,A
+Champions League,2026,2026-09-10,Manchester United,Sabah FK,4,0,final,4,4,H
+Champions League,2026,2026-10-13,Lens,Sporting CP,0,2,final,-2,2,A
+Champions League,2026,2026-10-13,Sabah FK,Slavia Prague,2,0,final,2,2,H
+Champions League,2026,2026-10-13,Galatasaray,Barcelona,1,4,final,-3,5,A
+Champions League,2026,2026-10-13,Internazionale,Club Brugge,3,4,final,-1,7,A
+Champions League,2026,2026-10-13,Arsenal,Lille,3,0,final,3,3,H
+Champions League,2026,2026-10-13,Atlético Madrid,Manchester United,2,0,final,2,2,H
+Champions League,2026,2026-10-13,Viking FK,Bayern Munich,3,3,final,0,6,D
+Champions League,2026,2026-10-13,Villarreal,Napoli,3,1,final,2,4,H
+Champions League,2026,2026-10-13,RB Leipzig,PSV Eindhoven,1,0,final,1,1,H
+Champions League,2026,2026-10-14,Feyenoord Rotterdam,Como,3,2,final,1,5,H
+Champions League,2026,2026-10-14,LASK Linz,Liverpool,3,6,final,-3,9,A
+Champions League,2026,2026-10-14,Shakhtar Donetsk,AEK Athens,3,1,final,2,4,H
+Champions League,2026,2026-10-14,Bodo/Glimt,Borussia Dortmund,1,0,final,1,1,H
+Champions League,2026,2026-10-14,Real Betis,FC Porto,3,2,final,1,5,H
+Champions League,2026,2026-10-14,Aston Villa,Fenerbahce,6,0,final,6,6,H
+Champions League,2026,2026-10-14,Manchester City,Paris Saint-Germain,2,4,final,-2,6,A
+Champions League,2026,2026-10-14,AS Roma,Real Madrid,3,4,final,-1,7,A
+Champions League,2026,2026-10-14,Slovan Bratislava,VfB Stuttgart,0,3,final,-3,3,A
+Champions League,2026,2026-10-20,Sabah FK,Borussia Dortmund,1,2,final,-1,3,A
+Champions League,2026,2026-10-20,Fenerbahce,Slavia Prague,2,2,final,0,4,D
+Champions League,2026,2026-10-20,Manchester City,AEK Athens,5,1,final,4,6,H
+Champions League,2026,2026-10-20,VfB Stuttgart,Atlético Madrid,1,1,final,0,2,D
+Champions League,2026,2026-10-20,Paris Saint-Germain,Barcelona,4,2,final,2,6,H
+Champions League,2026,2026-10-20,Napoli,Bodo/Glimt,4,3,final,1,7,H
+Champions League,2026,2026-10-20,FC Porto,PSV Eindhoven,0,1,final,-1,1,A
+Champions League,2026,2026-10-20,AS Roma,Slovan Bratislava,4,0,final,4,4,H
+Champions League,2026,2026-10-20,Liverpool,Villarreal,4,3,final,1,7,H
+Champions League,2026,2026-10-21,Lille,Galatasaray,2,4,final,-2,6,A
+Champions League,2026,2026-10-21,Como,Manchester United,4,1,final,3,5,H
+Champions League,2026,2026-10-21,Bayern Munich,Arsenal,2,2,final,0,4,D
+Champions League,2026,2026-10-21,Real Betis,Feyenoord Rotterdam,1,0,final,1,1,H
+Champions League,2026,2026-10-21,Sporting CP,LASK Linz,2,3,final,-1,5,A
+Champions League,2026,2026-10-21,Real Madrid,RB Leipzig,4,1,final,3,5,H
+Champions League,2026,2026-10-21,Club Brugge,Lens,3,0,final,3,3,H
+Champions League,2026,2026-10-21,Internazionale,Shakhtar Donetsk,1,0,final,1,1,H
+Champions League,2026,2026-10-21,Aston Villa,Viking FK,3,1,final,2,4,H
+Champions League,2026,2026-11-03,Shakhtar Donetsk,Sporting CP,0,1,final,-1,1,A
+Champions League,2026,2026-11-03,Galatasaray,VfB Stuttgart,2,0,final,2,2,H
+Champions League,2026,2026-11-03,Barcelona,Aston Villa,3,0,final,3,3,H
+Champions League,2026,2026-11-03,Feyenoord Rotterdam,Internazionale,0,3,final,-3,3,A
+Champions League,2026,2026-11-03,Bodo/Glimt,Lille,0,0,final,0,0,D
+Champions League,2026,2026-11-03,Atlético Madrid,Bayern Munich,0,2,final,-2,2,A
+Champions League,2026,2026-11-03,Villarreal,Paris Saint-Germain,0,6,final,-6,6,A
+Champions League,2026,2026-11-03,Manchester United,AS Roma,3,2,final,1,5,H
+Champions League,2026,2026-11-03,LASK Linz,Slovan Bratislava,4,0,final,4,4,H
+Champions League,2026,2026-11-04,Fenerbahce,Liverpool,3,2,final,1,5,H
+Champions League,2026,2026-11-04,AEK Athens,Real Madrid,2,3,final,-1,5,A
+Champions League,2026,2026-11-04,Slavia Prague,Arsenal,1,2,final,-1,3,A
+Champions League,2026,2026-11-04,Borussia Dortmund,Real Betis,2,1,final,1,3,H
+Champions League,2026,2026-11-04,PSV Eindhoven,Club Brugge,1,2,final,-1,3,A
+Champions League,2026,2026-11-04,Lens,Como,1,9,final,-8,10,A
+Champions League,2026,2026-11-04,RB Leipzig,Manchester City,2,3,final,-1,5,A
+Champions League,2026,2026-11-04,FC Porto,Napoli,4,1,final,3,5,H
+Champions League,2026,2026-11-04,Viking FK,Sabah FK,4,1,final,3,5,H
+Champions League,2026,2026-11-24,Galatasaray,Aston Villa,1,0,final,1,1,H
+Champions League,2026,2026-11-24,Bodo/Glimt,LASK Linz,1,0,final,1,1,H
+Champions League,2026,2026-11-24,Como,AEK Athens,1,0,final,1,1,H
+Champions League,2026,2026-11-24,Slovan Bratislava,Real Betis,0,2,final,-2,2,A
+Champions League,2026,2026-11-24,Arsenal,Borussia Dortmund,1,1,final,0,2,D
+Champions League,2026,2026-11-24,Feyenoord Rotterdam,FC Porto,0,1,final,-1,1,A
+Champions League,2026,2026-11-24,Manchester City,Napoli,2,2,final,0,4,D
+Champions League,2026,2026-11-24,Real Madrid,PSV Eindhoven,5,1,final,4,6,H
+Champions League,2026,2026-11-24,RB Leipzig,Lens,3,1,final,2,4,H
+Champions League,2026,2026-11-25,Sabah FK,Barcelona,1,4,final,-3,5,A
+Champions League,2026,2026-11-25,Slavia Prague,Villarreal,0,1,final,-1,1,A
+Champions League,2026,2026-11-25,Shakhtar Donetsk,Fenerbahce,0,1,final,-1,1,A
+Champions League,2026,2026-11-25,Club Brugge,Liverpool,0,3,final,-3,3,A
+Champions League,2026,2026-11-25,Sporting CP,Manchester United,2,2,final,0,4,D
+Champions League,2026,2026-11-25,Lille,Bayern Munich,2,1,final,1,3,H
+Champions League,2026,2026-11-25,Paris Saint-Germain,AS Roma,2,2,final,0,4,D
+Champions League,2026,2026-11-25,Internazionale,VfB Stuttgart,2,0,final,2,2,H
+Champions League,2026,2026-11-25,Atlético Madrid,Viking FK,2,0,final,2,2,H
+Europa League,2026,2026-09-16,Omonia Nicosia,Celta Vigo,1,0,final,1,1,H
+Europa League,2026,2026-09-16,Ararat-Armenia,Sparta Prague,1,4,final,-3,5,A
+Europa League,2026,2026-09-16,Sunderland,AZ Alkmaar,1,0,final,1,1,H
+Europa League,2026,2026-09-16,Hapoel Be'er,Dinamo Zagreb,0,0,final,0,0,D
+Europa League,2026,2026-09-16,Olympiacos,Jagiellonia Bialystok,2,1,final,1,3,H
+Europa League,2026,2026-09-16,Anderlecht,Lyon,1,2,final,-1,3,A
+Europa League,2026,2026-09-16,Bayer Leverkusen,NK Celje,2,0,final,2,2,H
+Europa League,2026,2026-09-16,SK Sturm Graz,Stade Rennais,0,0,final,0,0,D
+Europa League,2026,2026-09-16,AC Milan,Benfica,0,2,final,-2,2,A
+Europa League,2026,2026-09-17,Levski Sofia,RB Salzburg,0,1,final,-1,1,A
+Europa League,2026,2026-09-17,OFI Crete,TSG Hoffenheim,2,0,final,2,2,H
+Europa League,2026,2026-09-17,Real Sociedad,AFC Bournemouth,1,2,final,-1,3,A
+Europa League,2026,2026-09-17,Celtic,Ferencvaros,1,3,final,-2,4,A
+Europa League,2026,2026-09-17,Crystal Palace,Lech Poznan,4,0,final,4,4,H
+Europa League,2026,2026-09-17,Juventus,NEC Nijmegen,5,0,final,5,5,H
+Europa League,2026,2026-09-17,Besiktas,Marseille,4,1,final,3,5,H
+Europa League,2026,2026-09-17,Lillestrom,Torreense,1,2,final,-1,3,A
+Europa League,2026,2026-09-17,Viktoria Plzen,Union St.-Gilloise,0,3,final,-3,3,A
+Europa League,2026,2026-10-15,Lech Poznan,Bayer Leverkusen,0,4,final,-4,4,A
+Europa League,2026,2026-10-15,Lyon,Crystal Palace,3,2,final,1,5,H
+Europa League,2026,2026-10-15,AZ Alkmaar,Hapoel Be'er,2,1,final,1,3,H
+Europa League,2026,2026-10-15,Sparta Prague,Lillestrom,1,1,final,0,2,D
+Europa League,2026,2026-10-15,RB Salzburg,AC Milan,0,4,final,-4,4,A
+Europa League,2026,2026-10-15,NK Celje,Omonia Nicosia,0,3,final,-3,3,A
+Europa League,2026,2026-10-15,Union St.-Gilloise,Real Sociedad,1,1,final,0,2,D
+Europa League,2026,2026-10-15,Torreense,Sunderland,1,2,final,-1,3,A
+Europa League,2026,2026-10-15,Dinamo Zagreb,Anderlecht,1,0,final,1,1,H
+Europa League,2026,2026-10-15,Jagiellonia Bialystok,Ararat-Armenia,3,1,final,2,4,H
+Europa League,2026,2026-10-15,TSG Hoffenheim,Besiktas,2,3,final,-1,5,A
+Europa League,2026,2026-10-15,Benfica,Celtic,4,1,final,3,5,H
+Europa League,2026,2026-10-15,Celta Vigo,Juventus,1,2,final,-1,3,A
+Europa League,2026,2026-10-15,NEC Nijmegen,Levski Sofia,1,1,final,0,2,D
+Europa League,2026,2026-10-15,Stade Rennais,OFI Crete,2,1,final,1,3,H
+Europa League,2026,2026-10-15,Marseille,Olympiacos,0,1,final,-1,1,A
+Europa League,2026,2026-10-15,Ferencvaros,Viktoria Plzen,2,1,final,1,3,H
+Europa League,2026,2026-10-15,AFC Bournemouth,SK Sturm Graz,3,0,final,3,3,H
+Europa League,2026,2026-10-22,Ararat-Armenia,AZ Alkmaar,0,4,final,-4,4,A
+Europa League,2026,2026-10-22,OFI Crete,Bayer Leverkusen,0,2,final,-2,2,A
+Europa League,2026,2026-10-22,Union St.-Gilloise,Hapoel Be'er,4,0,final,4,4,H
+Europa League,2026,2026-10-22,Dinamo Zagreb,NEC Nijmegen,2,4,final,-2,6,A
+Europa League,2026,2026-10-22,SK Sturm Graz,Marseille,1,0,final,1,1,H
+Europa League,2026,2026-10-22,Juventus,Stade Rennais,2,2,final,0,4,D
+Europa League,2026,2026-10-22,Lech Poznan,Sunderland,1,1,final,0,2,D
+Europa League,2026,2026-10-22,Ferencvaros,Torreense,4,1,final,3,5,H
+Europa League,2026,2026-10-22,Jagiellonia Bialystok,Anderlecht,0,3,final,-3,3,A
+Europa League,2026,2026-10-22,Celtic,Celta Vigo,1,2,final,-1,3,A
+Europa League,2026,2026-10-22,Besiktas,Crystal Palace,2,2,final,0,4,D
+Europa League,2026,2026-10-22,Viktoria Plzen,Levski Sofia,1,2,final,-1,3,A
+Europa League,2026,2026-10-22,TSG Hoffenheim,Lyon,3,0,final,3,3,H
+Europa League,2026,2026-10-22,AFC Bournemouth,AC Milan,3,0,final,3,3,H
+Europa League,2026,2026-10-22,Lillestrom,Real Sociedad,0,6,final,-6,6,A
+Europa League,2026,2026-10-22,Omonia Nicosia,Benfica,1,4,final,-3,5,A
+Europa League,2026,2026-10-22,NK Celje,RB Salzburg,2,2,final,0,4,D
+Europa League,2026,2026-10-22,Olympiacos,Sparta Prague,1,0,final,1,1,H
+Europa League,2026,2026-11-04,Stade Rennais,Olympiacos,0,0,final,0,0,D
+Europa League,2026,2026-11-05,Sparta Prague,AFC Bournemouth,1,3,final,-2,4,A
+Europa League,2026,2026-11-05,AC Milan,Ferencvaros,0,2,final,-2,2,A
+Europa League,2026,2026-11-05,Levski Sofia,Jagiellonia Bialystok,1,0,final,1,1,H
+Europa League,2026,2026-11-05,Real Sociedad,Lyon,1,1,final,0,2,D
+Europa League,2026,2026-11-05,NEC Nijmegen,Omonia Nicosia,3,1,final,2,4,H
+Europa League,2026,2026-11-05,Lillestrom,Viktoria Plzen,0,1,final,-1,1,A
+Europa League,2026,2026-11-05,Anderlecht,RB Salzburg,2,0,final,2,2,H
+Europa League,2026,2026-11-05,Crystal Palace,TSG Hoffenheim,1,1,final,0,2,D
+Europa League,2026,2026-11-05,Torreense,Ararat-Armenia,3,2,final,1,5,H
+Europa League,2026,2026-11-05,Celtic,Besiktas,3,2,final,1,5,H
+Europa League,2026,2026-11-05,Sunderland,Dinamo Zagreb,0,2,final,-2,2,A
+Europa League,2026,2026-11-05,AZ Alkmaar,Juventus,1,2,final,-1,3,A
+Europa League,2026,2026-11-05,Benfica,Lech Poznan,3,1,final,2,4,H
+Europa League,2026,2026-11-05,SK Sturm Graz,NK Celje,2,3,final,-1,5,A
+Europa League,2026,2026-11-05,Hapoel Be'er,OFI Crete,0,2,final,-2,2,A
+Europa League,2026,2026-11-05,Bayer Leverkusen,Marseille,0,1,final,-1,1,A
+Europa League,2026,2026-11-05,Celta Vigo,Union St.-Gilloise,1,2,final,-1,3,A
+Europa League,2026,2026-11-26,RB Salzburg,Ararat-Armenia,2,0,final,2,2,H
+Europa League,2026,2026-11-26,Dinamo Zagreb,Bayer Leverkusen,0,2,final,-2,2,A
+Europa League,2026,2026-11-26,Celta Vigo,AFC Bournemouth,1,2,final,-1,3,A
+Europa League,2026,2026-11-26,Besiktas,Hapoel Be'er,2,1,final,1,3,H
+Europa League,2026,2026-11-26,Union St.-Gilloise,Lech Poznan,2,2,final,0,4,D
+Europa League,2026,2026-11-26,Marseille,Levski Sofia,1,0,final,1,1,H
+Europa League,2026,2026-11-26,Olympiacos,AC Milan,2,4,final,-2,6,A
+Europa League,2026,2026-11-26,Viktoria Plzen,Benfica,4,0,final,4,4,H
+Europa League,2026,2026-11-26,OFI Crete,Anderlecht,1,3,final,-2,4,A
+Europa League,2026,2026-11-26,Sparta Prague,AZ Alkmaar,2,4,final,-2,6,A
+Europa League,2026,2026-11-26,Torreense,Celtic,1,2,final,-1,3,A
+Europa League,2026,2026-11-26,Sunderland,Jagiellonia Bialystok,1,1,final,0,2,D
+Europa League,2026,2026-11-26,Lyon,Lillestrom,0,0,final,0,0,D
+Europa League,2026,2026-11-26,Ferencvaros,NK Celje,0,0,final,0,0,D
+Europa League,2026,2026-11-26,Juventus,Omonia Nicosia,4,1,final,3,5,H
+Europa League,2026,2026-11-26,NEC Nijmegen,Stade Rennais,3,1,final,2,4,H
+Europa League,2026,2026-11-26,Crystal Palace,Real Sociedad,2,1,final,1,3,H
+Europa League,2026,2026-11-26,TSG Hoffenheim,SK Sturm Graz,3,1,final,2,4,H
+Conference League,2026,2026-10-15,KAA Gent,AGF,1,0,final,1,1,H
+Conference League,2026,2026-10-15,Hajduk Split,Ajax Amsterdam,2,1,final,1,3,H
+Conference League,2026,2026-10-15,Panathinaikos,Borac Banja Luka,2,1,final,1,3,H
+Conference League,2026,2026-10-15,CSU Craiova,Getafe,1,1,final,0,2,D
+Conference League,2026,2026-10-15,Mjällby AIF,Inter D'Escaldes,2,0,final,2,2,H
+Conference League,2026,2026-10-15,Riga FC,Kairat Almaty,1,1,final,0,2,D
+Conference League,2026,2026-10-15,Egnatia,FC Midtjylland,1,1,final,0,2,D
+Conference League,2026,2026-10-15,CSKA Sofia,AS Monaco,1,2,final,-1,3,A
+Conference League,2026,2026-10-15,FC Lugano,Red Star Belgrade,3,2,final,1,5,H
+Conference League,2026,2026-10-15,KuPS Kuopio,Trabzonspor,2,4,final,-2,6,A
+Conference League,2026,2026-10-15,Heart of Midlothian,FC Nordsjælland,1,1,final,0,2,D
+Conference League,2026,2026-10-15,Sint-Truidense,Iberia 1999,2,0,final,2,2,H
+Conference League,2026,2026-10-15,SC Freiburg,Jablonec,3,2,final,1,5,H
+Conference League,2026,2026-10-15,SK Brann,Lincoln Red Imps,2,1,final,1,3,H
+Conference League,2026,2026-10-15,Atalanta,Pafos,3,1,final,2,4,H
+Conference League,2026,2026-10-15,F.C. København,Braga,3,0,final,3,3,H
+Conference League,2026,2026-10-15,FC Twente,FC Thun,1,0,final,1,1,H
+Conference League,2026,2026-10-15,Brighton & Hove Albion,Kauno Zalgiris,4,0,final,4,4,H
+Conference League,2026,2026-10-22,Kairat Almaty,Panathinaikos,1,5,final,-4,6,A
+Conference League,2026,2026-10-22,Jablonec,Brighton & Hove Albion,0,0,final,0,0,D
+Conference League,2026,2026-10-22,FC Nordsjælland,CSKA Sofia,2,2,final,0,4,D
+Conference League,2026,2026-10-22,Trabzonspor,Heart of Midlothian,2,0,final,2,2,H
+Conference League,2026,2026-10-22,Red Star Belgrade,F.C. København,2,2,final,0,4,D
+Conference League,2026,2026-10-22,Getafe,FC Lugano,2,5,final,-3,7,A
+Conference League,2026,2026-10-22,Iberia 1999,Mjällby AIF,1,1,final,0,2,D
+Conference League,2026,2026-10-22,Pafos,Riga FC,1,1,final,0,2,D
+Conference League,2026,2026-10-22,Kauno Zalgiris,SK Brann,1,4,final,-3,5,A
+Conference League,2026,2026-10-22,Inter D'Escaldes,CSU Craiova,1,3,final,-2,4,A
+Conference League,2026,2026-10-22,Ajax Amsterdam,Atalanta,2,0,final,2,2,H
+Conference League,2026,2026-10-22,AGF,Egnatia,1,1,final,0,2,D
+Conference League,2026,2026-10-22,Braga,KAA Gent,2,0,final,2,2,H
+Conference League,2026,2026-10-22,FC Thun,Hajduk Split,0,1,final,-1,1,A
+Conference League,2026,2026-10-22,Borac Banja Luka,KuPS Kuopio,2,0,final,2,2,H
+Conference League,2026,2026-10-22,AS Monaco,SC Freiburg,3,0,final,3,3,H
+Conference League,2026,2026-10-22,FC Midtjylland,Sint-Truidense,0,1,final,-1,1,A
+Conference League,2026,2026-10-22,Lincoln Red Imps,FC Twente,1,4,final,-3,5,A
+Conference League,2026,2026-11-05,FC Midtjylland,Ajax Amsterdam,1,6,final,-5,7,A
+Conference League,2026,2026-11-05,Mjällby AIF,Borac Banja Luka,2,0,final,2,2,H
+Conference League,2026,2026-11-05,KuPS Kuopio,KAA Gent,0,0,final,0,0,D
+Conference League,2026,2026-11-05,Lincoln Red Imps,Hajduk Split,1,0,final,1,1,H
+Conference League,2026,2026-11-05,FC Thun,Heart of Midlothian,3,1,final,2,4,H
+Conference League,2026,2026-11-05,Red Star Belgrade,Inter D'Escaldes,2,1,final,1,3,H
+Conference League,2026,2026-11-05,Atalanta,Kairat Almaty,1,1,final,0,2,D
+Conference League,2026,2026-11-05,AGF,Braga,0,0,final,0,0,D
+Conference League,2026,2026-11-05,Trabzonspor,SC Freiburg,0,1,final,-1,1,A
+Conference League,2026,2026-11-05,Getafe,Brighton & Hove Albion,0,1,final,-1,1,A
+Conference League,2026,2026-11-05,Panathinaikos,CSKA Sofia,2,1,final,1,3,H
+Conference League,2026,2026-11-05,CSU Craiova,Egnatia,2,0,final,2,2,H
+Conference League,2026,2026-11-05,AS Monaco,FC Nordsjælland,2,0,final,2,2,H
+Conference League,2026,2026-11-05,F.C. København,Iberia 1999,2,1,final,1,3,H
+Conference League,2026,2026-11-05,Riga FC,Jablonec,1,1,final,0,2,D
+Conference League,2026,2026-11-05,FC Twente,Pafos,3,1,final,2,4,H
+Conference League,2026,2026-11-05,Sint-Truidense,SK Brann,1,1,final,0,2,D
+Conference League,2026,2026-11-05,FC Lugano,Kauno Zalgiris,3,0,final,3,3,H
+Conference League,2026,2026-11-26,Kairat Almaty,Mjällby AIF,1,0,final,1,1,H
+Conference League,2026,2026-11-26,SK Brann,AGF,1,4,final,-3,5,A
+Conference League,2026,2026-11-26,Iberia 1999,Getafe,1,0,final,1,1,H
+Conference League,2026,2026-11-26,Egnatia,Lincoln Red Imps,2,1,final,1,3,H
+Conference League,2026,2026-11-26,Jablonec,FC Lugano,2,0,final,2,2,H
+Conference League,2026,2026-11-26,Pafos,FC Midtjylland,0,2,final,-2,2,A
+Conference League,2026,2026-11-26,Heart of Midlothian,AS Monaco,2,3,final,-1,5,A
+Conference League,2026,2026-11-26,Kauno Zalgiris,Riga FC,2,0,final,2,2,H
+Conference League,2026,2026-11-26,Ajax Amsterdam,FC Thun,4,0,final,4,4,H
+Conference League,2026,2026-11-26,Brighton & Hove Albion,CSU Craiova,4,0,final,4,4,H
+Conference League,2026,2026-11-26,Borac Banja Luka,Atalanta,2,3,final,-1,5,A
+Conference League,2026,2026-11-26,Inter D'Escaldes,F.C. København,2,0,final,2,2,H
+Conference League,2026,2026-11-26,Braga,KuPS Kuopio,4,0,final,4,4,H
+Conference League,2026,2026-11-26,FC Nordsjælland,Panathinaikos,3,2,final,1,5,H
+Conference League,2026,2026-11-26,KAA Gent,Red Star Belgrade,1,1,final,0,2,D
+Conference League,2026,2026-11-26,Hajduk Split,Sint-Truidense,0,2,final,-2,2,A
+Conference League,2026,2026-11-26,CSKA Sofia,Trabzonspor,1,2,final,-1,3,A
+Conference League,2026,2026-11-26,SC Freiburg,FC Twente,2,1,final,1,3,H
