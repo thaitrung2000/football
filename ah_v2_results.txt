@@ -1,0 +1,334 @@
+=================================================================
+ASIAN HANDICAP V2 - PROBABILITY DRY RUN
+DRY RUN: ON
+TELEGRAM: OFF
+KHONG SUA BOT CHINH
+=================================================================
+
+1. Doc model...
+Model OK - 16 features
+
+2. Doc SQLite...
+Fixtures: 2148
+Odds AH SBOBET: 41
+
+3. Ghép odds voi fixture...
+So odds ghep duoc: 33
+So odds khong ghep: 8
+
+4. Tinh xac suat AH V2...
+-----------------------------------------------------------------
+
+Como - Juventus
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 1.97 | Odds away: 1.97
+Du doan ban thang: 1.64 - 1.57
+HOME | Win: 39.7% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 60.3%
+AWAY | Win: 60.3% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 39.7%
+HOME win/half-win: 39.7% | EV: -21.70%
+AWAY win/half-win: 60.3% | EV: +18.70%
+AWAY: DAT NGUONG XAC SUAT 60%
+
+Lyon - AS Monaco
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.25 | Odds home: 2.02 | Odds away: 1.90
+Du doan ban thang: 1.61 - 1.39
+HOME | Win: 42.8% | Half win: 0.0% | Push: 0.0% | Half loss: 24.1% | Loss: 33.1%
+AWAY | Win: 33.1% | Half win: 24.1% | Push: 0.0% | Half loss: 0.0% | Loss: 42.8%
+HOME win/half-win: 42.8% | EV: -1.51%
+AWAY win/half-win: 57.2% | EV: -2.15%
+
+Everton - Liverpool
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.75 | Odds home: 1.99 | Odds away: 1.94
+Du doan ban thang: 1.40 - 1.69
+HOME | Win: 55.4% | Half win: 0.0% | Push: 0.0% | Half loss: 21.2% | Loss: 23.4%
+AWAY | Win: 23.4% | Half win: 21.2% | Push: 0.0% | Half loss: 0.0% | Loss: 55.4%
+HOME win/half-win: 55.4% | EV: +20.89%
+AWAY win/half-win: 44.6% | EV: -23.48%
+
+Sunderland - Tottenham Hotspur
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.50 | Odds home: 1.95 | Odds away: 1.98
+Du doan ban thang: 1.27 - 1.61
+HOME | Win: 54.6% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 45.4%
+AWAY | Win: 45.4% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 54.6%
+HOME win/half-win: 54.6% | EV: +6.39%
+AWAY win/half-win: 45.4% | EV: -10.02%
+
+Crystal Palace - Hull City
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 2.00 | Odds away: 1.93
+Du doan ban thang: 1.52 - 1.32
+HOME | Win: 42.2% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 57.8%
+AWAY | Win: 57.8% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 42.2%
+HOME win/half-win: 42.2% | EV: -15.63%
+AWAY win/half-win: 57.8% | EV: +11.59%
+
+Arsenal - Manchester City
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 2.03 | Odds away: 1.90
+Du doan ban thang: 1.69 - 1.31
+HOME | Win: 46.4% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 53.6%
+AWAY | Win: 53.6% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 46.4%
+HOME win/half-win: 46.4% | EV: -5.81%
+AWAY win/half-win: 53.6% | EV: +1.84%
+
+Valencia - Osasuna
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.25 | Odds home: 1.90 | Odds away: 2.03
+Du doan ban thang: 1.51 - 1.42
+HOME | Win: 39.6% | Half win: 0.0% | Push: 0.0% | Half loss: 24.6% | Loss: 35.8%
+AWAY | Win: 35.8% | Half win: 24.6% | Push: 0.0% | Half loss: 0.0% | Loss: 39.6%
+HOME win/half-win: 39.6% | EV: -12.45%
+AWAY win/half-win: 60.4% | EV: +9.94%
+AWAY: DAT NGUONG XAC SUAT 60%
+
+Celta Vigo - Villarreal
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.00 | Odds home: 1.96 | Odds away: 1.97
+Du doan ban thang: 1.43 - 1.44
+HOME | Win: 37.2% | Half win: 0.0% | Push: 24.9% | Half loss: 0.0% | Loss: 37.9%
+AWAY | Win: 37.9% | Half win: 0.0% | Push: 24.9% | Half loss: 0.0% | Loss: 37.2%
+HOME win/half-win: 37.2% | EV: -2.16%
+AWAY win/half-win: 37.9% | EV: -0.46%
+
+SC Freiburg - RB Leipzig
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.00 | Odds home: 2.00 | Odds away: 1.93
+Du doan ban thang: 1.66 - 1.66
+HOME | Win: 38.5% | Half win: 0.0% | Push: 23.0% | Half loss: 0.0% | Loss: 38.5%
+AWAY | Win: 38.5% | Half win: 0.0% | Push: 23.0% | Half loss: 0.0% | Loss: 38.5%
+HOME win/half-win: 38.5% | EV: -0.08%
+AWAY win/half-win: 38.5% | EV: -2.62%
+
+Udinese - Fiorentina
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.25 | Odds home: 2.02 | Odds away: 1.91
+Du doan ban thang: 1.42 - 1.53
+HOME | Win: 35.4% | Half win: 24.5% | Push: 0.0% | Half loss: 0.0% | Loss: 40.1%
+AWAY | Win: 40.1% | Half win: 0.0% | Push: 0.0% | Half loss: 24.5% | Loss: 35.4%
+HOME win/half-win: 59.9% | EV: +8.56%
+AWAY win/half-win: 40.1% | EV: -11.22%
+
+Sassuolo - Napoli
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.75 | Odds home: 1.93 | Odds away: 2.00
+Du doan ban thang: 1.47 - 1.40
+HOME | Win: 64.1% | Half win: 0.0% | Push: 0.0% | Half loss: 19.4% | Loss: 16.5%
+AWAY | Win: 16.5% | Half win: 19.4% | Push: 0.0% | Half loss: 0.0% | Loss: 64.1%
+HOME win/half-win: 64.1% | EV: +33.45%
+AWAY win/half-win: 35.9% | EV: -37.94%
+HOME: DAT NGUONG XAC SUAT 60%
+
+AS Roma - Monza
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -2.00 | Odds home: 1.96 | Odds away: 1.97
+Du doan ban thang: 2.24 - 1.15
+HOME | Win: 20.9% | Half win: 0.0% | Push: 18.5% | Half loss: 0.0% | Loss: 60.6%
+AWAY | Win: 60.6% | Half win: 0.0% | Push: 18.5% | Half loss: 0.0% | Loss: 20.9%
+HOME win/half-win: 20.9% | EV: -40.46%
+AWAY win/half-win: 60.6% | EV: +37.80%
+AWAY: DAT NGUONG XAC SUAT 60%
+
+Como - Juventus
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 1.94 | Odds away: 1.99
+Du doan ban thang: 1.64 - 1.57
+HOME | Win: 39.7% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 60.3%
+AWAY | Win: 60.3% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 39.7%
+HOME win/half-win: 39.7% | EV: -22.89%
+AWAY win/half-win: 60.3% | EV: +19.90%
+AWAY: DAT NGUONG XAC SUAT 60%
+
+AJ Auxerre - Marseille
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.50 | Odds home: 1.92 | Odds away: 2.00
+Du doan ban thang: 1.32 - 1.61
+HOME | Win: 55.7% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 44.3%
+AWAY | Win: 44.3% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 55.7%
+HOME win/half-win: 55.7% | EV: +7.02%
+AWAY win/half-win: 44.3% | EV: -11.48%
+
+Toulouse - Stade Rennais
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.25 | Odds home: 1.99 | Odds away: 1.93
+Du doan ban thang: 1.78 - 1.28
+HOME | Win: 49.2% | Half win: 0.0% | Push: 0.0% | Half loss: 23.3% | Loss: 27.5%
+AWAY | Win: 27.5% | Half win: 23.3% | Push: 0.0% | Half loss: 0.0% | Loss: 49.2%
+HOME win/half-win: 49.2% | EV: +9.58%
+AWAY win/half-win: 50.8% | EV: -12.81%
+
+Lyon - AS Monaco
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.25 | Odds home: 2.02 | Odds away: 1.90
+Du doan ban thang: 1.61 - 1.39
+HOME | Win: 42.8% | Half win: 0.0% | Push: 0.0% | Half loss: 24.1% | Loss: 33.1%
+AWAY | Win: 33.1% | Half win: 24.1% | Push: 0.0% | Half loss: 0.0% | Loss: 42.8%
+HOME win/half-win: 42.8% | EV: -1.51%
+AWAY win/half-win: 57.2% | EV: -2.15%
+
+Everton - Liverpool
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.75 | Odds home: 1.98 | Odds away: 1.95
+Du doan ban thang: 1.40 - 1.69
+HOME | Win: 55.4% | Half win: 0.0% | Push: 0.0% | Half loss: 21.2% | Loss: 23.4%
+AWAY | Win: 23.4% | Half win: 21.2% | Push: 0.0% | Half loss: 0.0% | Loss: 55.4%
+HOME win/half-win: 55.4% | EV: +20.34%
+AWAY win/half-win: 44.6% | EV: -23.14%
+
+Sunderland - Tottenham Hotspur
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.50 | Odds home: 1.98 | Odds away: 1.95
+Du doan ban thang: 1.27 - 1.61
+HOME | Win: 54.6% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 45.4%
+AWAY | Win: 45.4% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 54.6%
+HOME win/half-win: 54.6% | EV: +8.02%
+AWAY win/half-win: 45.4% | EV: -11.39%
+
+Crystal Palace - Hull City
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 2.02 | Odds away: 1.91
+Du doan ban thang: 1.52 - 1.32
+HOME | Win: 42.2% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 57.8%
+AWAY | Win: 57.8% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 42.2%
+HOME win/half-win: 42.2% | EV: -14.79%
+AWAY win/half-win: 57.8% | EV: +10.43%
+
+Arsenal - Manchester City
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 2.03 | Odds away: 1.90
+Du doan ban thang: 1.69 - 1.31
+HOME | Win: 46.4% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 53.6%
+AWAY | Win: 53.6% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 46.4%
+HOME win/half-win: 46.4% | EV: -5.81%
+AWAY win/half-win: 53.6% | EV: +1.84%
+
+Celta Vigo - Villarreal
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.00 | Odds home: 1.98 | Odds away: 1.95
+Du doan ban thang: 1.43 - 1.44
+HOME | Win: 37.2% | Half win: 0.0% | Push: 24.9% | Half loss: 0.0% | Loss: 37.9%
+AWAY | Win: 37.9% | Half win: 0.0% | Push: 24.9% | Half loss: 0.0% | Loss: 37.2%
+HOME win/half-win: 37.2% | EV: -1.42%
+AWAY win/half-win: 37.9% | EV: -1.22%
+
+SC Freiburg - RB Leipzig
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.00 | Odds home: 1.99 | Odds away: 1.94
+Du doan ban thang: 1.66 - 1.66
+HOME | Win: 38.5% | Half win: 0.0% | Push: 23.0% | Half loss: 0.0% | Loss: 38.5%
+AWAY | Win: 38.5% | Half win: 0.0% | Push: 23.0% | Half loss: 0.0% | Loss: 38.5%
+HOME win/half-win: 38.5% | EV: -0.46%
+AWAY win/half-win: 38.5% | EV: -2.24%
+
+Udinese - Fiorentina
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.25 | Odds home: 2.02 | Odds away: 1.91
+Du doan ban thang: 1.42 - 1.53
+HOME | Win: 35.4% | Half win: 24.5% | Push: 0.0% | Half loss: 0.0% | Loss: 40.1%
+AWAY | Win: 40.1% | Half win: 0.0% | Push: 0.0% | Half loss: 24.5% | Loss: 35.4%
+HOME win/half-win: 59.9% | EV: +8.56%
+AWAY win/half-win: 40.1% | EV: -11.22%
+
+Sassuolo - Napoli
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.75 | Odds home: 1.93 | Odds away: 2.00
+Du doan ban thang: 1.47 - 1.40
+HOME | Win: 64.1% | Half win: 0.0% | Push: 0.0% | Half loss: 19.4% | Loss: 16.5%
+AWAY | Win: 16.5% | Half win: 19.4% | Push: 0.0% | Half loss: 0.0% | Loss: 64.1%
+HOME win/half-win: 64.1% | EV: +33.45%
+AWAY win/half-win: 35.9% | EV: -37.94%
+HOME: DAT NGUONG XAC SUAT 60%
+
+AS Roma - Monza
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -2.00 | Odds home: 1.96 | Odds away: 1.97
+Du doan ban thang: 2.24 - 1.15
+HOME | Win: 20.9% | Half win: 0.0% | Push: 18.5% | Half loss: 0.0% | Loss: 60.6%
+AWAY | Win: 60.6% | Half win: 0.0% | Push: 18.5% | Half loss: 0.0% | Loss: 20.9%
+HOME win/half-win: 20.9% | EV: -40.46%
+AWAY win/half-win: 60.6% | EV: +37.80%
+AWAY: DAT NGUONG XAC SUAT 60%
+
+Como - Juventus
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 1.96 | Odds away: 1.97
+Du doan ban thang: 1.64 - 1.57
+HOME | Win: 39.7% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 60.3%
+AWAY | Win: 60.3% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 39.7%
+HOME win/half-win: 39.7% | EV: -22.09%
+AWAY win/half-win: 60.3% | EV: +18.70%
+AWAY: DAT NGUONG XAC SUAT 60%
+
+AJ Auxerre - Marseille
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.50 | Odds home: 1.98 | Odds away: 1.94
+Du doan ban thang: 1.32 - 1.61
+HOME | Win: 55.7% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 44.3%
+AWAY | Win: 44.3% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 55.7%
+HOME win/half-win: 55.7% | EV: +10.37%
+AWAY win/half-win: 44.3% | EV: -14.14%
+
+Toulouse - Stade Rennais
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.25 | Odds home: 1.99 | Odds away: 1.93
+Du doan ban thang: 1.78 - 1.28
+HOME | Win: 49.2% | Half win: 0.0% | Push: 0.0% | Half loss: 23.3% | Loss: 27.5%
+AWAY | Win: 27.5% | Half win: 23.3% | Push: 0.0% | Half loss: 0.0% | Loss: 49.2%
+HOME win/half-win: 49.2% | EV: +9.58%
+AWAY win/half-win: 50.8% | EV: -12.81%
+
+Lyon - AS Monaco
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.25 | Odds home: 2.02 | Odds away: 1.90
+Du doan ban thang: 1.61 - 1.39
+HOME | Win: 42.8% | Half win: 0.0% | Push: 0.0% | Half loss: 24.1% | Loss: 33.1%
+AWAY | Win: 33.1% | Half win: 24.1% | Push: 0.0% | Half loss: 0.0% | Loss: 42.8%
+HOME win/half-win: 42.8% | EV: -1.51%
+AWAY win/half-win: 57.2% | EV: -2.15%
+
+Everton - Liverpool
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.75 | Odds home: 1.96 | Odds away: 1.97
+Du doan ban thang: 1.40 - 1.69
+HOME | Win: 55.4% | Half win: 0.0% | Push: 0.0% | Half loss: 21.2% | Loss: 23.4%
+AWAY | Win: 23.4% | Half win: 21.2% | Push: 0.0% | Half loss: 0.0% | Loss: 55.4%
+HOME win/half-win: 55.4% | EV: +19.23%
+AWAY win/half-win: 44.6% | EV: -22.46%
+
+Sunderland - Tottenham Hotspur
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: +0.50 | Odds home: 1.98 | Odds away: 1.95
+Du doan ban thang: 1.27 - 1.61
+HOME | Win: 54.6% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 45.4%
+AWAY | Win: 45.4% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 54.6%
+HOME win/half-win: 54.6% | EV: +8.02%
+AWAY win/half-win: 45.4% | EV: -11.39%
+
+Crystal Palace - Hull City
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 2.02 | Odds away: 1.91
+Du doan ban thang: 1.52 - 1.32
+HOME | Win: 42.2% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 57.8%
+AWAY | Win: 57.8% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 42.2%
+HOME win/half-win: 42.2% | EV: -14.79%
+AWAY win/half-win: 57.8% | EV: +10.43%
+
+Arsenal - Manchester City
+Ngay da: 2026-11-29 | Bookmaker: sbobet
+AH home line: -0.50 | Odds home: 2.03 | Odds away: 1.90
+Du doan ban thang: 1.69 - 1.31
+HOME | Win: 46.4% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 53.6%
+AWAY | Win: 53.6% | Half win: 0.0% | Push: 0.0% | Half loss: 0.0% | Loss: 46.4%
+HOME win/half-win: 46.4% | EV: -5.81%
+AWAY win/half-win: 53.6% | EV: +1.84%
+
+=================================================================
+KET QUA DRY RUN
+Odds ghep duoc: 33
+Da tinh xac suat: 33
+Bo qua: 0
+Telegram da gui: 0
+Bot chinh da sua: KHONG
+=================================================================
