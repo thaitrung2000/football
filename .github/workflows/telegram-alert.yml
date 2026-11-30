@@ -42,13 +42,6 @@ jobs:
           INFERSports_API_KEY: ${{ secrets.INFERSports_API_KEY }}
         run: python -u fetch_odds.py | tee fetch_odds.log
 
-      - name: Run existing Telegram bot
-        env:
-          API_NINJAS_KEY: ${{ secrets.API_NINJAS_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python telegram_alert.py
-
       - name: Asian Handicap simulation
         run: python -u asian_handicap_alert.py | tee handicap.log
 
