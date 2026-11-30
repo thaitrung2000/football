@@ -28,7 +28,6 @@ LEAGUES = {
 }
 
 MARKETS = "asian_handicap,totals,1x2"
-MIN_ODDS = 1.90
 
 BOOKMAKER_PRIORITY = {
     "sbobet": 1,
@@ -150,7 +149,6 @@ def valid_prices(market, prices):
 
     return all(
         isinstance(value, (int, float))
-        and value >= MIN_ODDS
         for value in values
     )
 
@@ -171,7 +169,7 @@ def save_market(conn, event, league, market, captured_at):
         market.get("bookmaker", "")
     ).lower()
 
-    if bookmaker not in BOOKMAKER_PRIORITY:
+    if bookmaker != "sbobet":
         return 0
 
     prices = market.get("prices", {})
