@@ -85,6 +85,11 @@ if os.getenv("SEND_TELEGRAM") == "1":
     if not TOKEN or not CHAT_ID:
         raise SystemExit("THIEU CAU HINH TELEGRAM")
 
+    print("TOKEN LENGTH:", len(TOKEN))
+    print("TOKEN FORMAT:", bool(re.fullmatch(
+        r"[0-9]+:[A-Za-z0-9_-]+", TOKEN
+    )))
+
     test = requests.get(
         f"https://api.telegram.org/bot{TOKEN}/getMe",
         timeout=20
