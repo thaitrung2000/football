@@ -1,3 +1,4 @@
+from datetime import timedelta as td
 
 import os
 import sqlite3
@@ -113,7 +114,14 @@ def is_valid_match(event):
             scheduled.replace("Z", "+00:00")
         )
 
-        return match_time > datetime.now(timezone.utc)
+        now = datetime.now(timezone.utc)
+        vn_today = (now + td(hours=7)).date()
+        vn_match = (match_time.astimezone(timezone.utc) + td(hours=7)).date()
+
+        return (
+            match_time > now
+            and vn_today <= vn_match <= vn_today + td(days=1)
+        )
 
     except (ValueError, TypeError):
         return False
@@ -233,7 +241,13 @@ def main():
 
     init_database()
 
-    today = datetime.now(timezone.utc).date().isoformat()
+    now = datetime.now(timezone.utc)
+    vn_today = (now + td(hours=7)).date()
+    dates = [
+        (vn_today + td(days=i)).isoformat()
+        for i in (-1, 0, 1)
+    ]
+    seen_events = set()
 
     total_events = 0
     total_saved = 0
@@ -249,75 +263,79 @@ def main():
 
     with sqlite3.connect(DB_PATH) as conn:
 
-        for league_code, league_name in LEAGUES.items():
+        for query_date in dates:
+            for league_code, league_name in LEAGUES.items():
 
-            print(f"\nDang lay lich: {league_name}")
+                print(f"\nDang lay lich: {league_name}")
 
-            try:
-                result = api_get(
-                    "/events",
-                    params={
-                        "sport": "football",
-                        "league": league_code,
-                        "date": today,
-                        "status": "scheduled",
-                        "limit": 100,
-                    }
-                )
+                try:
+                    result = api_get(
+                        "/events",
+                        params={
+                            "sport": "football",
+                            "league": league_code,
+                            "date": query_date,
+                            "status": "scheduled",
+                            "limit": 100,
+                        }
+                    )
 
-                events = result.get("data", [])
+                    events = result.get("data", [])
 
-                print("So tran:", len(events))
+                    print("So tran:", len(events))
 
-                for event in events:
+                    for event in events:
 
-                    if not is_valid_match(event):
-                        continue
+                        if not is_valid_match(event):
+                            continue
 
-                    total_events += 1
+                        if event["id"] in seen_events:
+                            continue
 
-                    try:
-                        odds_result = api_get(
-                            f"/events/{event['id']}/odds",
-                            params={
-                                "bookmakers": "sbobet",
-                                "period": "full_time",
-                                "format": "decimal",
-                            }
-                        )
+                        seen_events.add(event["id"])
+                        total_events += 1
 
-                        odds_list = odds_result.get("odds", [])
-
-                        saved = 0
-
-                        for market in odds_list:
-                            if str(market.get("bookmaker", "")).lower() == "sbobet":
-                                print("SBOBET_RAW:", market, flush=True)
-
-                            saved += save_market(
-                                conn,
-                                event,
-                                league_name,
-                                market,
-                                captured_at
+                        try:
+                            odds_result = api_get(
+                                f"/events/{event['id']}/odds",
+                                params={
+                                    "bookmakers": "sbobet",
+                                    "markets": MARKETS,
+                                    "period": "full_time",
+                                    "format": "decimal",
+                                }
                             )
 
-                        conn.commit()
-                        total_saved += saved
+                            odds_list = odds_result.get("odds", [])
 
-                        print(
-                            f"{event['home_team']['name']} - "
-                            f"{event['away_team']['name']}: "
-                            f"{saved} odds"
-                        )
+                            saved = 0
 
-                    except requests.RequestException as error:
-                        errors += 1
-                        print("Loi lay odds:", error)
+                            for market in odds_list:
 
-            except requests.RequestException as error:
-                errors += 1
-                print("Loi lay lich:", error)
+                                saved += save_market(
+                                    conn,
+                                    event,
+                                    league_name,
+                                    market,
+                                    captured_at
+                                )
+
+                            conn.commit()
+                            total_saved += saved
+
+                            print(
+                                f"{event['home_team']['name']} - "
+                                f"{event['away_team']['name']}: "
+                                f"{saved} odds"
+                            )
+
+                        except requests.RequestException as error:
+                            errors += 1
+                            print("Loi lay odds:", error)
+
+                except requests.RequestException as error:
+                    errors += 1
+                    print("Loi lay lich:", error)
 
     print("\n" + "=" * 50)
     print("HOAN TAT")
