@@ -90,6 +90,11 @@ if os.getenv("SEND_TELEGRAM") == "1":
         r"[0-9]+:[A-Za-z0-9_-]+", TOKEN
     )))
 
+    print("TOKEN LENGTH:", len(TOKEN))
+    print("TOKEN FORMAT:", bool(re.fullmatch(
+        r"[0-9]+:[A-Za-z0-9_-]+", TOKEN
+    )))
+
     test = requests.get(
         f"https://api.telegram.org/bot{TOKEN}/getMe",
         timeout=20
