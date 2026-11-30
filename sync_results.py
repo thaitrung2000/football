@@ -73,13 +73,30 @@ def sync_results(match_date):
     print("Tong ban ghi da cap nhat:", total_saved)
     print("=" * 45)
 
-
 if __name__ == "__main__":
-    date = input(
-        "Nhap ngay can dong bo (YYYY-MM-DD): "
-    ).strip()
+    import argparse
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
 
-    if not date:
-        print("Ban chua nhap ngay!")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--days", type=int, default=2)
+    parser.add_argument("--date")
+    args = parser.parse_args()
+
+    if not 1 <= args.days <= 7:
+        raise ValueError("--days phai tu 1 den 7")
+
+    if args.date:
+        dates = [args.date]
     else:
-        sync_results(date)
+        today = datetime.now(
+            ZoneInfo("Asia/Ho_Chi_Minh")
+        ).date()
+
+        dates = [
+            (today - timedelta(days=i)).isoformat()
+            for i in reversed(range(args.days))
+        ]
+
+    for match_date in dates:
+        sync_results(match_date)

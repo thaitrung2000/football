@@ -51,6 +51,11 @@ jobs:
       - name: Total Goals simulation
         run: python -u total_goals_alert.py | tee totals.log
 
+      - name: Sync finished match results
+        env:
+          API_NINJAS_KEY: ${{ secrets.API_NINJAS_KEY }}
+        run: python -u sync_results.py --days 2
+
       - name: Settle predictions
         run: python settle_predictions.py
 
