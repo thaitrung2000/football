@@ -291,6 +291,9 @@ def main():
                         saved = 0
 
                         for market in odds_list:
+                            if str(market.get("bookmaker", "")).lower() == "sbobet":
+                                print("SBOBET_RAW:", market, flush=True)
+
                             saved += save_market(
                                 conn,
                                 event,
