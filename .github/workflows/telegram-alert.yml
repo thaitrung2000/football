@@ -42,6 +42,9 @@ jobs:
           INFERSports_API_KEY: ${{ secrets.INFERSports_API_KEY }}
         run: python -u fetch_odds.py | tee fetch_odds.log
 
+      - name: Shadow Mode V2 V4 V5
+        run: python -u shadow_mode_v5.py | tee shadow.log
+
       - name: Asian Handicap simulation
         run: python -u asian_handicap_alert.py | tee handicap.log
 
@@ -51,6 +54,9 @@ jobs:
       - name: Settle predictions
         run: python settle_predictions.py
 
+      - name: Shadow report
+        run: python -u shadow_report.py | tee shadow_report.log
+
       - name: Prediction report
         run: python prediction_report.py
 
@@ -58,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/football.db
+          git add data/football.db data/shadow.db shadow_report.csv
           if ! git diff --cached --quiet; then
             git commit -m "Update football data and predictions"
             git push origin HEAD:main
