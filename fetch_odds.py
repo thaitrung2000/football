@@ -280,7 +280,7 @@ def main():
                         odds_result = api_get(
                             f"/events/{event['id']}/odds",
                             params={
-                                "markets": MARKETS,
+                                "bookmakers": "sbobet",
                                 "period": "full_time",
                                 "format": "decimal",
                             }
