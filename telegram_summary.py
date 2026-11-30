@@ -95,6 +95,8 @@ if os.getenv("SEND_TELEGRAM") == "1":
     )
 
     if not response.ok:
+        print("HTTP STATUS:", response.status_code)
+        print("TELEGRAM RESPONSE:", response.text)
         raise SystemExit("LOI GUI TELEGRAM")
 
     print("DA GUI BAO CAO TELEGRAM")
