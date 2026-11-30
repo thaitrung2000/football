@@ -61,13 +61,6 @@ jobs:
       - name: Prediction report
         run: python prediction_report.py
 
-      - name: Send Telegram summary
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SEND_TELEGRAM: "1"
-        run: python telegram_summary.py
-
       - name: Save database
         run: |
           git config user.name "github-actions[bot]"
@@ -77,3 +70,11 @@ jobs:
             git commit -m "Update football data and predictions"
             git push origin HEAD:main
           fi
+
+      - name: Send Telegram summary
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEND_TELEGRAM: "1"
+        run: python telegram_summary.py
+

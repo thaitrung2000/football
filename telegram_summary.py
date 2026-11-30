@@ -7,8 +7,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
-CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
+TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
 
 def read_log(filename):
@@ -84,6 +84,18 @@ if os.getenv("SEND_TELEGRAM") == "1":
 
     if not TOKEN or not CHAT_ID:
         raise SystemExit("THIEU CAU HINH TELEGRAM")
+
+    test = requests.get(
+        f"https://api.telegram.org/bot{TOKEN}/getMe",
+        timeout=20
+    )
+
+    print("TOKEN CHECK HTTP:", test.status_code)
+
+    if not test.ok:
+        raise SystemExit("TOKEN KHONG HOP LE")
+
+    print("TOKEN HOP LE")
 
     response = requests.post(
         f"https://api.telegram.org/bot{TOKEN}/sendMessage",
