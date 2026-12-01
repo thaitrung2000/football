@@ -10,6 +10,7 @@ TEAM_MAPPING = {
         "Manchester United": "Man United",
         "Newcastle United": "Newcastle",
         "Nottingham Forest": "Nott'm Forest",
+        "Nottm Forest": "Nott'm Forest",
         "Tottenham Hotspur": "Tottenham",
     },
 
@@ -17,6 +18,7 @@ TEAM_MAPPING = {
         "Alavés": "Alaves",
         "Athletic Club": "Ath Bilbao",
         "Atlético Madrid": "Ath Madrid",
+        "Atletico Madrid": "Ath Madrid",
         "Celta Vigo": "Celta",
         "Deportivo": "La Coruna",
         "Espanyol": "Espanol",
