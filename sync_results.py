@@ -38,11 +38,14 @@ def sync_results(match_date):
 
                 if (
                     status not in ("final", "completed")
-                    or home_score is None
-                    or away_score is None
+                    or type(home_score) is not int
+                    or type(away_score) is not int
+                    or home_score < 0
+                    or away_score < 0
                 ):
                     continue
 
+                match["status"] = "final"
                 save_match(match, league_name)
 
                 finished += 1
