@@ -1,0 +1,4 @@
+threshold,game_id,league,home,away,kickoff,predicted_at,captured_at,side,line,selected_line,odds,edge,result,score,profit
+2,epl-20261201-ips-cov,Premier League,Coventry City,Ipswich Town,2026-12-01T20:00:00+00:00,2026-12-01T09:50:08.416112+00:00,2026-12-01T09:04:07.725446+00:00,AWAY,-0.25,0.25,1.82,0.05444367383516546,PENDING,,
+3,epl-20261201-ips-cov,Premier League,Coventry City,Ipswich Town,2026-12-01T20:00:00+00:00,2026-12-01T09:50:08.416112+00:00,2026-12-01T09:04:07.725446+00:00,AWAY,-0.25,0.25,1.82,0.05444367383516546,PENDING,,
+5,epl-20261201-ips-cov,Premier League,Coventry City,Ipswich Town,2026-12-01T20:00:00+00:00,2026-12-01T09:50:08.416112+00:00,2026-12-01T09:04:07.725446+00:00,AWAY,-0.25,0.25,1.82,0.05444367383516546,PENDING,,

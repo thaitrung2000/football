@@ -68,11 +68,48 @@ jobs:
       - name: Prediction report
         run: python prediction_report.py
 
+      - name: Setup V10 environment
+        id: v10_setup
+        continue-on-error: true
+        run: |
+          python -m venv .venv-v10
+          .venv-v10/bin/python -m pip install --upgrade pip
+          .venv-v10/bin/python -m pip install requests -r v10/requirements.txt
+
+      - name: Refresh V10 statistics
+        id: v10_refresh
+        if: steps.v10_setup.outcome == 'success'
+        continue-on-error: true
+        run: |
+          .venv-v10/bin/python -u v10/refresh_stats.py
+          .venv-v10/bin/python -u v10/build_prematch_features.py
+
+      - name: Run V10 Shadow Mode
+        if: steps.v10_refresh.outcome == 'success'
+        continue-on-error: true
+        run: .venv-v10/bin/python -u v10/shadow_mode.py
+
+      - name: Evaluate V10 Shadow Mode
+        if: steps.v10_setup.outcome == 'success'
+        continue-on-error: true
+        run: |
+          .venv-v10/bin/python -u v10/settle_shadow.py
+          .venv-v10/bin/python -u v10/evaluate_shadow.py
+          .venv-v10/bin/python -u v10/compare_market.py
+
       - name: Save database
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/football.db data/shadow.db data/dataset_v6.csv shadow_report.csv
+          git add v10/data/shadow_v10.db
+          git add v10/data/shadow_v10*.csv
+          if [ "${{ steps.v10_refresh.outcome }}" = "success" ]; then
+            git add v10/data/history/
+            git add v10/data/advanced_match_stats.csv
+            git add v10/data/efficiency_features.csv
+            git add v10/data/shot_features.csv
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "Update football data and predictions"
             git push origin HEAD:main
