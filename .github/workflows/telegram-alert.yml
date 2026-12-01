@@ -110,6 +110,15 @@ jobs:
           .venv-v10/bin/python -u v10/evaluate_shadow_early.py
           .venv-v10/bin/python -u v10/compare_market_early.py
 
+      - name: Send V10 Telegram
+        if: steps.v10_setup.outcome == 'success'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEND_TELEGRAM: "1"
+        run: .venv-v10/bin/python -u v10/telegram_v10.py
+
       - name: Save database
         run: |
           git config user.name "github-actions[bot]"
