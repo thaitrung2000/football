@@ -120,7 +120,7 @@ def is_valid_match(event):
 
         return (
             match_time > now
-            and vn_today <= vn_match <= vn_today + td(days=1)
+            and vn_today <= vn_match <= vn_today + td(days=3)
         )
 
     except (ValueError, TypeError):
@@ -245,7 +245,7 @@ def main():
     vn_today = (now + td(hours=7)).date()
     dates = [
         (vn_today + td(days=i)).isoformat()
-        for i in (-1, 0, 1)
+        for i in (-1, 0, 1, 2, 3)
     ]
     seen_events = set()
 
