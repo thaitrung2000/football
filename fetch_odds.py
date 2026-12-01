@@ -233,6 +233,48 @@ def save_market(conn, event, league, market, captured_at):
 # MAIN
 # ==============================
 
+
+def build_query_plan(conn, now):
+    vn = timezone(td(hours=7))
+    today = now.astimezone(vn).date()
+    end = today + td(days=3)
+
+    codes = {name: code for code, name in LEAGUES.items()}
+    plan = set()
+
+    rows = conn.execute("""
+        SELECT league, start_time
+        FROM api_ninjas_fixtures
+        WHERE status = 'scheduled'
+    """)
+
+    for league, start in rows:
+        if league not in codes:
+            continue
+
+        try:
+            kickoff = datetime.fromisoformat(
+                start.replace("Z", "+00:00")
+            )
+
+            if kickoff.tzinfo is None:
+                continue
+
+            kickoff = kickoff.astimezone(timezone.utc)
+            day_vn = kickoff.astimezone(vn).date()
+
+            if kickoff > now and today <= day_vn <= end:
+                plan.add((
+                    kickoff.date().isoformat(),
+                    codes[league]
+                ))
+
+        except (ValueError, TypeError, AttributeError):
+            continue
+
+    return plan
+
+
 def main():
 
     if not API_KEY:
@@ -263,8 +305,16 @@ def main():
 
     with sqlite3.connect(DB_PATH) as conn:
 
+        plan = build_query_plan(conn, now)
+
+        print("API lich toi uu:", len(plan))
+        print("API lich bo qua:", len(dates)*len(LEAGUES)-len(plan))
+
         for query_date in dates:
             for league_code, league_name in LEAGUES.items():
+
+                if (query_date, league_code) not in plan:
+                    continue
 
                 print(f"\nDang lay lich: {league_name}")
 
