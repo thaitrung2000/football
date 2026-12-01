@@ -1,0 +1,11 @@
+model,market,date,home,away,line,side,odds,probability,ev,score,result,profit
+poisson,asian_handicap,2026-11-29,Sunderland,Tottenham Hotspur,0.5,HOME,1.95,0.7037028918070276,0.37222063902370384,0-2,-1.0,-1.0
+random_forest,asian_handicap,2026-11-29,Sunderland,Tottenham Hotspur,0.5,HOME,1.95,0.7125801583893929,0.3895313088593162,0-2,-1.0,-1.0
+gradient_boosting,asian_handicap,2026-11-29,Sunderland,Tottenham Hotspur,0.5,HOME,1.95,0.6570368230943403,0.2812218050339636,0-2,-1.0,-1.0
+random_forest,asian_handicap,2026-11-29,Crystal Palace,Hull City,-0.5,AWAY,1.93,0.6276184557326052,0.21130361956392824,2-3,1.0,0.9299999999999999
+gradient_boosting,asian_handicap,2026-11-29,Arsenal,Manchester City,-0.5,HOME,2.03,0.6012191702745253,0.22047491565728627,2-2,-1.0,-1.0
+poisson,asian_handicap,2026-11-29,Udinese,Fiorentina,0.25,HOME,2.02,0.634294512693689,0.1477356216631881,1-0,1.0,1.02
+gradient_boosting,asian_handicap,2026-11-29,Como,Juventus,-0.5,HOME,1.97,0.6899329802515735,0.3591679710955997,3-0,1.0,0.97
+poisson,asian_handicap,2026-11-29,AJ Auxerre,Marseille,0.5,HOME,1.92,0.6084820381915772,0.16828551332782826,0-2,-1.0,-1.0
+poisson,asian_handicap,2026-11-29,Toulouse,Stade Rennais,-0.25,AWAY,1.93,0.6127988060993668,0.06889275975299253,3-2,-1.0,-1.0
+gradient_boosting,totals,2026-11-29,Real Sociedad,Sevilla,2.75,OVER,1.98,0.6539251431238606,0.18725211204917325,2-4,1.0,0.98
