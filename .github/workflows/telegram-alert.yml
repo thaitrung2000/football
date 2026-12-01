@@ -37,24 +37,27 @@ jobs:
           API_NINJAS_KEY: ${{ secrets.API_NINJAS_KEY }}
         run: python sync_data.py
 
+      - name: Sync finished match results
+        env:
+          API_NINJAS_KEY: ${{ secrets.API_NINJAS_KEY }}
+        run: python -u sync_results.py --days 2
+
       - name: Fetch SBOBET odds
         env:
           INFERSports_API_KEY: ${{ secrets.INFERSports_API_KEY }}
         run: python -u fetch_odds.py | tee fetch_odds.log
 
-      - name: Shadow Mode V2 V4 V5
-        run: python -u shadow_mode_v5.py | tee shadow.log
+      - name: Build V6 dataset
+        run: python -u build_dataset_v6.py
+
+      - name: Shadow Mode V2 V4 V5 V6
+        run: python -u shadow_mode_v6.py | tee shadow.log
 
       - name: Asian Handicap simulation
         run: python -u asian_handicap_alert.py | tee handicap.log
 
       - name: Total Goals simulation
         run: python -u total_goals_alert.py | tee totals.log
-
-      - name: Sync finished match results
-        env:
-          API_NINJAS_KEY: ${{ secrets.API_NINJAS_KEY }}
-        run: python -u sync_results.py --days 2
 
       - name: Settle predictions
         run: python settle_predictions.py
@@ -69,7 +72,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/football.db data/shadow.db shadow_report.csv
+          git add data/football.db data/shadow.db data/dataset_v6.csv shadow_report.csv
           if ! git diff --cached --quiet; then
             git commit -m "Update football data and predictions"
             git push origin HEAD:main
