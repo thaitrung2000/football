@@ -1,31 +1,31 @@
 threshold,game_id,home,away,side,line,initial_odds,last_odds,last_capture,minutes_to_kickoff,clv_proxy,clv_status
-2,epl-20261201-ips-cov,Coventry City,Ipswich Town,AWAY,0.0,2.13,,,,,NO_NEW_ODDS
-2,epl-20261202-cry-che,Chelsea,Crystal Palace,AWAY,-1.0,1.93,,,,,NO_NEW_ODDS
-2,epl-20261202-lee-mnc,Manchester City,Leeds United,HOME,-1.0,2.11,,,,,NO_NEW_ODDS
-2,epl-20261202-nfo-hul,Hull City,Nottingham Forest,AWAY,0.5,1.98,,,,,NO_NEW_ODDS
-2,epl-20261202-sun-liv,Liverpool,Sunderland,AWAY,-1.5,2.01,,,,,NO_NEW_ODDS
-2,epl-20261202-ars-bre,Brentford,Arsenal,AWAY,0.5,1.96,,,,,NO_NEW_ODDS
-2,epl-20261202-eve-avl,Aston Villa,Everton,AWAY,-0.5,1.92,,,,,NO_NEW_ODDS
-2,epl-20261202-man-new,Newcastle United,Manchester United,AWAY,-0.25,1.84,,,,,NO_NEW_ODDS
-2,epl-20261203-ful-tot,Tottenham Hotspur,Fulham,AWAY,-0.75,1.94,,,,,NO_NEW_ODDS
-2,laliga-20270207-rma-rso,Real Sociedad,Real Madrid,HOME,1.25,1.96,,,,,NO_NEW_ODDS
-2,laliga-20270207-atm-bar,Barcelona,Atlético Madrid,HOME,-1.5,2.02,,,,,NO_NEW_ODDS
-3,epl-20261201-ips-cov,Coventry City,Ipswich Town,AWAY,0.0,2.13,,,,,NO_NEW_ODDS
-3,epl-20261202-lee-mnc,Manchester City,Leeds United,HOME,-1.0,2.11,,,,,NO_NEW_ODDS
-3,epl-20261202-nfo-hul,Hull City,Nottingham Forest,AWAY,0.5,1.98,,,,,NO_NEW_ODDS
-3,epl-20261202-sun-liv,Liverpool,Sunderland,AWAY,-1.5,2.01,,,,,NO_NEW_ODDS
-3,epl-20261202-ars-bre,Brentford,Arsenal,AWAY,0.5,1.96,,,,,NO_NEW_ODDS
-3,epl-20261202-eve-avl,Aston Villa,Everton,AWAY,-0.5,1.92,,,,,NO_NEW_ODDS
-3,epl-20261202-man-new,Newcastle United,Manchester United,AWAY,-0.25,1.84,,,,,NO_NEW_ODDS
-3,epl-20261203-ful-tot,Tottenham Hotspur,Fulham,AWAY,-0.75,1.94,,,,,NO_NEW_ODDS
-3,laliga-20270207-rma-rso,Real Sociedad,Real Madrid,HOME,1.25,1.96,,,,,NO_NEW_ODDS
-3,laliga-20270207-atm-bar,Barcelona,Atlético Madrid,HOME,-1.5,2.02,,,,,NO_NEW_ODDS
-5,epl-20261201-ips-cov,Coventry City,Ipswich Town,AWAY,0.0,2.13,,,,,NO_NEW_ODDS
-5,epl-20261202-nfo-hul,Hull City,Nottingham Forest,AWAY,0.5,1.98,,,,,NO_NEW_ODDS
-5,epl-20261202-sun-liv,Liverpool,Sunderland,AWAY,-1.5,2.01,,,,,NO_NEW_ODDS
-5,epl-20261202-ars-bre,Brentford,Arsenal,AWAY,0.5,1.96,,,,,NO_NEW_ODDS
-5,epl-20261202-eve-avl,Aston Villa,Everton,AWAY,-0.5,1.92,,,,,NO_NEW_ODDS
-5,epl-20261202-man-new,Newcastle United,Manchester United,AWAY,-0.25,1.84,,,,,NO_NEW_ODDS
-5,epl-20261203-ful-tot,Tottenham Hotspur,Fulham,AWAY,-0.75,1.94,,,,,NO_NEW_ODDS
-5,laliga-20270207-rma-rso,Real Sociedad,Real Madrid,HOME,1.25,1.96,,,,,NO_NEW_ODDS
-5,laliga-20270207-atm-bar,Barcelona,Atlético Madrid,HOME,-1.5,2.02,,,,,NO_NEW_ODDS
+2,epl-20261201-ips-cov,Coventry City,Ipswich Town,AWAY,0.0,2.13,2.13,2026-12-01T10:32:23.111196+00:00,567.6148134,0.0,PROVISIONAL
+2,epl-20261202-cry-che,Chelsea,Crystal Palace,AWAY,-1.0,1.93,1.93,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+2,epl-20261202-lee-mnc,Manchester City,Leeds United,HOME,-1.0,2.11,2.11,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+2,epl-20261202-nfo-hul,Hull City,Nottingham Forest,AWAY,0.5,1.98,1.98,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+2,epl-20261202-sun-liv,Liverpool,Sunderland,AWAY,-1.5,2.01,2.01,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+2,epl-20261202-ars-bre,Brentford,Arsenal,AWAY,0.5,1.96,1.96,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+2,epl-20261202-eve-avl,Aston Villa,Everton,AWAY,-0.5,1.92,1.92,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+2,epl-20261202-man-new,Newcastle United,Manchester United,AWAY,-0.25,1.84,1.84,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+2,epl-20261203-ful-tot,Tottenham Hotspur,Fulham,AWAY,-0.75,1.94,1.94,2026-12-01T10:32:23.111196+00:00,3447.6148134,0.0,PROVISIONAL
+2,laliga-20270207-rma-rso,Real Sociedad,Real Madrid,HOME,1.25,1.96,1.96,2026-12-01T10:32:23.111196+00:00,1887.6148134,0.0,PROVISIONAL
+2,laliga-20270207-atm-bar,Barcelona,Atlético Madrid,HOME,-1.5,2.02,2.02,2026-12-01T10:32:23.111196+00:00,2037.6148134,0.0,PROVISIONAL
+3,epl-20261201-ips-cov,Coventry City,Ipswich Town,AWAY,0.0,2.13,2.13,2026-12-01T10:32:23.111196+00:00,567.6148134,0.0,PROVISIONAL
+3,epl-20261202-lee-mnc,Manchester City,Leeds United,HOME,-1.0,2.11,2.11,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+3,epl-20261202-nfo-hul,Hull City,Nottingham Forest,AWAY,0.5,1.98,1.98,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+3,epl-20261202-sun-liv,Liverpool,Sunderland,AWAY,-1.5,2.01,2.01,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+3,epl-20261202-ars-bre,Brentford,Arsenal,AWAY,0.5,1.96,1.96,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+3,epl-20261202-eve-avl,Aston Villa,Everton,AWAY,-0.5,1.92,1.92,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+3,epl-20261202-man-new,Newcastle United,Manchester United,AWAY,-0.25,1.84,1.84,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+3,epl-20261203-ful-tot,Tottenham Hotspur,Fulham,AWAY,-0.75,1.94,1.94,2026-12-01T10:32:23.111196+00:00,3447.6148134,0.0,PROVISIONAL
+3,laliga-20270207-rma-rso,Real Sociedad,Real Madrid,HOME,1.25,1.96,1.96,2026-12-01T10:32:23.111196+00:00,1887.6148134,0.0,PROVISIONAL
+3,laliga-20270207-atm-bar,Barcelona,Atlético Madrid,HOME,-1.5,2.02,2.02,2026-12-01T10:32:23.111196+00:00,2037.6148134,0.0,PROVISIONAL
+5,epl-20261201-ips-cov,Coventry City,Ipswich Town,AWAY,0.0,2.13,2.13,2026-12-01T10:32:23.111196+00:00,567.6148134,0.0,PROVISIONAL
+5,epl-20261202-nfo-hul,Hull City,Nottingham Forest,AWAY,0.5,1.98,1.98,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+5,epl-20261202-sun-liv,Liverpool,Sunderland,AWAY,-1.5,2.01,2.01,2026-12-01T10:32:23.111196+00:00,1977.6148134,0.0,PROVISIONAL
+5,epl-20261202-ars-bre,Brentford,Arsenal,AWAY,0.5,1.96,1.96,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+5,epl-20261202-eve-avl,Aston Villa,Everton,AWAY,-0.5,1.92,1.92,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+5,epl-20261202-man-new,Newcastle United,Manchester United,AWAY,-0.25,1.84,1.84,2026-12-01T10:32:23.111196+00:00,2022.6148134,0.0,PROVISIONAL
+5,epl-20261203-ful-tot,Tottenham Hotspur,Fulham,AWAY,-0.75,1.94,1.94,2026-12-01T10:32:23.111196+00:00,3447.6148134,0.0,PROVISIONAL
+5,laliga-20270207-rma-rso,Real Sociedad,Real Madrid,HOME,1.25,1.96,1.96,2026-12-01T10:32:23.111196+00:00,1887.6148134,0.0,PROVISIONAL
+5,laliga-20270207-atm-bar,Barcelona,Atlético Madrid,HOME,-1.5,2.02,2.02,2026-12-01T10:32:23.111196+00:00,2037.6148134,0.0,PROVISIONAL
