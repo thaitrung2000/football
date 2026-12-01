@@ -97,12 +97,26 @@ jobs:
           .venv-v10/bin/python -u v10/evaluate_shadow.py
           .venv-v10/bin/python -u v10/compare_market.py
 
+      - name: Run V10 Early Shadow Mode
+        if: steps.v10_refresh.outcome == 'success'
+        continue-on-error: true
+        run: .venv-v10/bin/python -u v10/shadow_mode_early.py
+
+      - name: Evaluate V10 Early
+        if: steps.v10_setup.outcome == 'success'
+        continue-on-error: true
+        run: |
+          .venv-v10/bin/python -u v10/settle_shadow_early.py
+          .venv-v10/bin/python -u v10/evaluate_shadow_early.py
+          .venv-v10/bin/python -u v10/compare_market_early.py
+
       - name: Save database
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/football.db data/shadow.db data/dataset_v6.csv shadow_report.csv
           git add v10/data/shadow_v10.db
+          git add v10/data/shadow_v10_early.db
           git add v10/data/shadow_v10*.csv
           if [ "${{ steps.v10_refresh.outcome }}" = "success" ]; then
             git add v10/data/history/
