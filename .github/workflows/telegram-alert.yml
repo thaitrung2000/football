@@ -110,6 +110,19 @@ jobs:
           .venv-v10/bin/python -u v10/evaluate_shadow_early.py
           .venv-v10/bin/python -u v10/compare_market_early.py
 
+      - name: Run V10 Lite Shadow Mode
+        if: steps.v10_refresh.outcome == 'success'
+        continue-on-error: true
+        run: .venv-v10/bin/python -u v10/shadow_mode_lite.py
+
+      - name: Evaluate V10 Lite
+        if: steps.v10_setup.outcome == 'success'
+        continue-on-error: true
+        run: |
+          .venv-v10/bin/python -u v10/settle_shadow_lite.py
+          .venv-v10/bin/python -u v10/evaluate_shadow_lite.py
+          .venv-v10/bin/python -u v10/compare_market_lite.py
+
       - name: Send V10 Telegram
         if: steps.v10_setup.outcome == 'success'
         continue-on-error: true
@@ -126,6 +139,7 @@ jobs:
           git add data/football.db data/shadow.db data/dataset_v6.csv shadow_report.csv
           git add v10/data/shadow_v10.db
           git add v10/data/shadow_v10_early.db
+          git add v10/data/shadow_v10_lite.db
           git add v10/data/shadow_v10*.csv
           if [ "${{ steps.v10_refresh.outcome }}" = "success" ]; then
             git add v10/data/history/

@@ -1,0 +1,2 @@
+threshold,game_id,league,home,away,kickoff,predicted_at,captured_at,side,line,selected_line,odds,edge,result,score,profit
+2,epl-20261201-ips-cov,Premier League,Coventry City,Ipswich Town,2026-12-01T20:00:00+00:00,2026-12-01T11:01:04.273721+00:00,2026-12-01T10:39:00.081119+00:00,AWAY,0.0,-0.0,2.13,0.022953283992940943,PENDING,,

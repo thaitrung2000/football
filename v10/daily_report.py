@@ -116,6 +116,7 @@ lines = [
 lines += report("shadow_v10", "V10 CHINH - 2 NGAY")
 lines += ["=" * 24]
 lines += report("shadow_v10_early", "V10 EARLY - 4 NGAY")
+lines += report("shadow_v10_lite", "V10 LITE 50% - 2 NGAY")
 lines += [
     "=" * 24,
     "Shadow Mode - Khong cuoc tien that",
