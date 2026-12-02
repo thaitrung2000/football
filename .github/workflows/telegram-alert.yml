@@ -123,6 +123,18 @@ jobs:
           .venv-v10/bin/python -u v10/evaluate_shadow_lite.py
           .venv-v10/bin/python -u v10/compare_market_lite.py
 
+      - name: Run WINDOW5 Shadow Mode
+        id: window5_shadow
+        if: steps.v10_refresh.outcome == 'success'
+        continue-on-error: true
+        run: .venv-v10/bin/python -u v10/shadow_mode_window5.py
+
+      - name: Evaluate WINDOW5 Shadow Mode
+        id: window5_settle
+        if: steps.v10_setup.outcome == 'success'
+        continue-on-error: true
+        run: .venv-v10/bin/python -u v10/settle_window5.py
+
       - name: Send V10 Telegram
         if: steps.v10_setup.outcome == 'success'
         continue-on-error: true
@@ -141,6 +153,12 @@ jobs:
           git add v10/data/shadow_v10_early.db
           git add v10/data/shadow_v10_lite.db
           git add v10/data/shadow_v10*.csv
+          if [ -f v10/data/shadow_window5.db ]; then
+            git add v10/data/shadow_window5.db
+          fi
+          if [ -f v10/data/window5_results.csv ]; then
+            git add v10/data/window5_results.csv
+          fi
           if [ "${{ steps.v10_refresh.outcome }}" = "success" ]; then
             git add v10/data/history/
             git add v10/data/advanced_match_stats.csv
