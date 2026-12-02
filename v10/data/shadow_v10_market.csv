@@ -1,0 +1,2 @@
+game_id,league,home,away,kickoff,predicted_at,line,score,result,market_prob,v10_prob,weight,market_ll,v10_ll,market_brier,v10_brier
+epl-20261201-ips-cov,Premier League,Coventry City,Ipswich Town,2026-12-01T20:00:00+00:00,2026-12-01T09:50:08.416112+00:00,-0.25,2-0,1.0,0.4619289340101523,0.42063534404661246,1.0,0.7723442222211385,0.8659889867984822,0.2895204720554511,0.33566340456798716
