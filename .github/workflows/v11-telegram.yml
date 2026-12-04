@@ -54,26 +54,22 @@ jobs:
       - name: Match SBOBET odds
         run: python v11/match_basic_odds.py
 
-      - name: Check odds freshness
+      - name: Audit odds freshness
         run: |
-          python - <<'PY'
+          python - <<'PYTHON'
           import pandas as pd
-
-          p = "v11/basic_matched.csv"
-          d = pd.read_csv(p)
+          d = pd.read_csv("v11/basic_matched.csv")
           now = pd.Timestamp.now(tz="UTC")
-
-          timestamps = pd.to_datetime(
+          ts = pd.to_datetime(
               d["raw_odds"].str.split(",").str[10].astype(int),
               unit="s", utc=True
           )
-
-          age = (now - timestamps).dt.total_seconds() / 3600
-          d = d[(age >= 0) & (age <= 4)]
-
-          d.to_csv(p, index=False)
-          print("VALID ODDS:", len(d))
-          PY
+          age = (now - ts).dt.total_seconds() / 3600
+          print("ODDS <= 4H:", int(((age >= 0) & (age <= 4)).sum()))
+          print("ODDS > 4H:", int((age > 4).sum()))
+          print("TOTAL MATCHED:", len(d))
+          print("OLD ODDS WILL NOT BE FILTERED")
+          PYTHON
 
       - name: Calculate Handicap signals
         run: |
