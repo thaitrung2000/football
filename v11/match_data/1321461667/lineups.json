@@ -1,0 +1,280 @@
+{
+  "homeTeam": {
+    "formation": "3-4-3",
+    "substitutes": [
+      {
+        "name": "N. Tagliafico",
+        "number": 3,
+        "position": "Defender",
+        "id": 85323
+      },
+      {
+        "name": "Steeve Kango",
+        "number": 37,
+        "position": "Defender",
+        "id": 104001163
+      },
+      {
+        "name": "K. Boudache",
+        "number": 26,
+        "position": "Forward",
+        "id": 65243311
+      },
+      {
+        "name": "R. Descamps",
+        "number": 40,
+        "position": "Goalkeeper",
+        "id": 3342836
+      },
+      {
+        "name": "Alejandro Gomes Rodriguez",
+        "number": 32,
+        "position": "Forward",
+        "id": 65976988
+      },
+      {
+        "name": "A. Hamdani",
+        "number": 44,
+        "position": "Forward",
+        "id": 100451596
+      },
+      {
+        "name": "R. Himbert",
+        "number": 45,
+        "position": "Forward",
+        "id": 80116491
+      },
+      {
+        "name": "N. Kamara",
+        "number": 85,
+        "position": "Defender",
+        "id": 79377340
+      },
+      {
+        "name": "N. Nartey",
+        "number": 99,
+        "position": "Midfielder",
+        "id": 58177826
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "D. Greif",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 9844016
+        }
+      ],
+      [
+        {
+          "name": "M. Niakhaté",
+          "number": 19,
+          "position": "Defender",
+          "id": 4172630
+        },
+        {
+          "name": "F. Bacher",
+          "number": 20,
+          "position": "Defender",
+          "id": 1150821
+        },
+        {
+          "name": "R. Kluivert",
+          "number": 21,
+          "position": "Defender",
+          "id": 31120327
+        }
+      ],
+      [
+        {
+          "name": "Abner",
+          "number": 16,
+          "position": "Midfielder",
+          "id": 1561854
+        },
+        {
+          "name": "C. Tolisso",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 83713
+        },
+        {
+          "name": "T. Tessmann",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 13001226
+        },
+        {
+          "name": "Z. Athekame",
+          "number": 13,
+          "position": "Midfielder",
+          "id": 63817334
+        }
+      ],
+      [
+        {
+          "name": "Keito Nakamura",
+          "number": 11,
+          "position": "Forward",
+          "id": 5364835
+        },
+        {
+          "name": "K. Merah",
+          "number": 18,
+          "position": "Forward",
+          "id": 83666058
+        },
+        {
+          "name": "E. Nuamah",
+          "number": 7,
+          "position": "Forward",
+          "id": 56487970
+        }
+      ]
+    ],
+    "id": 68864,
+    "logo": "https://highlightly.net/soccer/images/teams/68864.png",
+    "name": "Lyon"
+  },
+  "awayTeam": {
+    "formation": "3-4-2-1",
+    "substitutes": [
+      {
+        "name": "I. Touré",
+        "number": 49,
+        "position": "Midfielder",
+        "id": 78610658
+      },
+      {
+        "name": "Flávio Nazinho",
+        "number": 20,
+        "position": "Defender",
+        "id": 47450396
+      },
+      {
+        "name": "Ilies Belmokhtar",
+        "number": 48,
+        "position": "Forward",
+        "id": 100070348
+      },
+      {
+        "name": "S. Benzahra",
+        "number": 47,
+        "position": "Midfielder",
+        "id": 108144015
+      },
+      {
+        "name": "M. Biereth",
+        "number": 14,
+        "position": "Forward",
+        "id": 45567340
+      },
+      {
+        "name": "M. Detourbet",
+        "number": 7,
+        "position": "Forward",
+        "id": 74426912
+      },
+      {
+        "name": "E. Diop",
+        "number": 37,
+        "position": "Midfielder",
+        "id": 60272275
+      },
+      {
+        "name": "A. Soubeir",
+        "number": 46,
+        "position": "Midfielder",
+        "id": 108144176
+      },
+      {
+        "name": "J. Stawiecki",
+        "number": 40,
+        "position": "Goalkeeper",
+        "id": 70851424
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "L. Hrádecký",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 155197
+        }
+      ],
+      [
+        {
+          "name": "Sadibou Sané",
+          "number": 72,
+          "position": "Defender",
+          "id": 68921678
+        },
+        {
+          "name": "E. Dier",
+          "number": 15,
+          "position": "Defender",
+          "id": 28329
+        },
+        {
+          "name": "J. Teze",
+          "number": 4,
+          "position": "Defender",
+          "id": 37345
+        }
+      ],
+      [
+        {
+          "name": "C. Mawissa Elebi",
+          "number": 13,
+          "position": "Midfielder",
+          "id": 59878630
+        },
+        {
+          "name": "D. Zakaria",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 452564
+        },
+        {
+          "name": "L. Camara",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 60223492
+        },
+        {
+          "name": "Vanderson",
+          "number": 2,
+          "position": "Midfielder",
+          "id": 46955643
+        }
+      ],
+      [
+        {
+          "name": "M. Abline",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 26021296
+        },
+        {
+          "name": "T. Minamino",
+          "number": 18,
+          "position": "Midfielder",
+          "id": 177415
+        }
+      ],
+      [
+        {
+          "name": "F. Balogun",
+          "number": 9,
+          "position": "Forward",
+          "id": 22352589
+        }
+      ]
+    ],
+    "id": 78225,
+    "logo": "https://highlightly.net/soccer/images/teams/78225.png",
+    "name": "Monaco"
+  }
+}

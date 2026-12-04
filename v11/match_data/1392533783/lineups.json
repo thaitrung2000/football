@@ -1,0 +1,318 @@
+{
+  "homeTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "Juan María Alcedo",
+        "number": 3,
+        "position": "Defender",
+        "id": 45931039
+      },
+      {
+        "name": "S. Henriksen",
+        "number": 44,
+        "position": "Goalkeeper",
+        "id": 76554527
+      },
+      {
+        "name": "David Bruno",
+        "number": 22,
+        "position": "Defender",
+        "id": 6671350
+      },
+      {
+        "name": "Rodrigo Guerreiro",
+        "number": 53,
+        "position": "Defender",
+        "id": null
+      },
+      {
+        "name": "A. Oudrhiri",
+        "number": 6,
+        "position": "Midfielder",
+        "id": 6723514
+      },
+      {
+        "name": "L. Quintero",
+        "number": 29,
+        "position": "Forward",
+        "id": 59486595
+      },
+      {
+        "name": "André Simões",
+        "number": 26,
+        "position": "Midfielder",
+        "id": 61175968
+      },
+      {
+        "name": "K. Zoabi",
+        "number": 19,
+        "position": "Forward",
+        "id": 59880401
+      },
+      {
+        "name": "Vasco Soares De Melo Duarte Silva",
+        "number": 73,
+        "position": "Defender",
+        "id": null
+      },
+      {
+        "name": "Bruno Mesquita Sousa",
+        "number": 70,
+        "position": "Goalkeeper",
+        "id": null
+      },
+      {
+        "name": "Daniel Zamith De Oliveira Noro",
+        "number": 63,
+        "position": "Forward",
+        "id": null
+      },
+      {
+        "name": "Gustavo Sousa Alhinho Alves Rijo",
+        "number": 86,
+        "position": "Midfielder",
+        "id": null
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "Adriel",
+          "number": 31,
+          "position": "Goalkeeper",
+          "id": 25848060
+        }
+      ],
+      [
+        {
+          "name": "Javi Vázquez",
+          "number": 23,
+          "position": "Defender",
+          "id": 329560
+        },
+        {
+          "name": "Stopira",
+          "number": 2,
+          "position": "Defender",
+          "id": 375445
+        },
+        {
+          "name": "Volnei Feltes",
+          "number": 4,
+          "position": "Defender",
+          "id": 44623719
+        },
+        {
+          "name": "J. Mutombo",
+          "number": 45,
+          "position": "Defender",
+          "id": 26115803
+        }
+      ],
+      [
+        {
+          "name": "M. Diadie",
+          "number": 5,
+          "position": "Midfielder",
+          "id": 63217770
+        },
+        {
+          "name": "Alejandro Alfaro",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 53502869
+        }
+      ],
+      [
+        {
+          "name": "D. Jean",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 38204166
+        },
+        {
+          "name": "João Marques",
+          "number": 33,
+          "position": "Midfielder",
+          "id": 46301017
+        },
+        {
+          "name": "Manu Pozo",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 46200875
+        }
+      ],
+      [
+        {
+          "name": "M. Drammeh",
+          "number": 17,
+          "position": "Forward",
+          "id": 46241286
+        }
+      ]
+    ],
+    "id": 4084733,
+    "logo": "https://highlightly.net/soccer/images/teams/4084733.png",
+    "name": "Torreense"
+  },
+  "awayTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "H. Hassan",
+        "number": 23,
+        "position": "Forward",
+        "id": 3356038
+      },
+      {
+        "name": "J. Lotomba",
+        "number": 3,
+        "position": "Defender",
+        "id": 152299
+      },
+      {
+        "name": "S. McArdle",
+        "number": 33,
+        "position": "Midfielder",
+        "id": 71431024
+      },
+      {
+        "name": "A. Ralston",
+        "number": 56,
+        "position": "Defender",
+        "id": 179669
+      },
+      {
+        "name": "V. Sinisalo",
+        "number": 1,
+        "position": "Goalkeeper",
+        "id": 27256005
+      },
+      {
+        "name": "O. Sørensen",
+        "number": 18,
+        "position": "Midfielder",
+        "id": 26012763
+      },
+      {
+        "name": "S. Tounekti",
+        "number": 17,
+        "position": "Forward",
+        "id": 9260552
+      },
+      {
+        "name": "J. Forrest",
+        "number": 49,
+        "position": "Midfielder",
+        "id": 181601
+      },
+      {
+        "name": "C. Carter-Vickers",
+        "number": 20,
+        "position": "Defender",
+        "id": 3109708
+      },
+      {
+        "name": "A. Trusty",
+        "number": 6,
+        "position": "Defender",
+        "id": 8168811
+      },
+      {
+        "name": "C. Durán",
+        "number": 11,
+        "position": "Forward",
+        "id": 73250002
+      },
+      {
+        "name": "C. Osmand",
+        "number": 19,
+        "position": "Forward",
+        "id": 54606846
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "S. Johnstone",
+          "number": 26,
+          "position": "Goalkeeper",
+          "id": 3082177
+        }
+      ],
+      [
+        {
+          "name": "K. Tierney",
+          "number": 63,
+          "position": "Defender",
+          "id": 179991
+        },
+        {
+          "name": "L. Scales",
+          "number": 5,
+          "position": "Defender",
+          "id": 11181604
+        },
+        {
+          "name": "D. Murray",
+          "number": 47,
+          "position": "Defender",
+          "id": 50203174
+        },
+        {
+          "name": "Colby Donovan",
+          "number": 51,
+          "position": "Defender",
+          "id": 72661708
+        }
+      ],
+      [
+        {
+          "name": "C. McGregor",
+          "number": 42,
+          "position": "Midfielder",
+          "id": 181923
+        },
+        {
+          "name": "A. Oxlade-Chamberlain",
+          "number": 21,
+          "position": "Midfielder",
+          "id": 47971
+        }
+      ],
+      [
+        {
+          "name": "Jota",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 93695
+        },
+        {
+          "name": "L. McCowan",
+          "number": 14,
+          "position": "Midfielder",
+          "id": 7272363
+        },
+        {
+          "name": "Yang Hyun-Jun",
+          "number": 13,
+          "position": "Midfielder",
+          "id": 49098392
+        }
+      ],
+      [
+        {
+          "name": "K. Høgh",
+          "number": 9,
+          "position": "Forward",
+          "id": 2528498
+        }
+      ]
+    ],
+    "id": 210981,
+    "logo": "https://highlightly.net/soccer/images/teams/210981.png",
+    "name": "Celtic"
+  }
+}

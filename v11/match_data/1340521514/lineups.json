@@ -1,0 +1,280 @@
+{
+  "homeTeam": {
+    "formation": "4-3-3",
+    "substitutes": [
+      {
+        "name": "M. Albert",
+        "number": 41,
+        "position": "Forward",
+        "id": 78330196
+      },
+      {
+        "name": "R. Bensebaïni",
+        "number": 5,
+        "position": "Defender",
+        "id": 353388
+      },
+      {
+        "name": "C. Chukwuemeka",
+        "number": 17,
+        "position": "Midfielder",
+        "id": 22368689
+      },
+      {
+        "name": "P. Drewes",
+        "number": 30,
+        "position": "Goalkeeper",
+        "id": 4249749
+      },
+      {
+        "name": "F. Mané",
+        "number": 39,
+        "position": "Defender",
+        "id": 55036233
+      },
+      {
+        "name": "E. Nwaneri",
+        "number": 18,
+        "position": "Midfielder",
+        "id": 50431150
+      },
+      {
+        "name": "J. Ryerson",
+        "number": 26,
+        "position": "Defender",
+        "id": 4000199
+      },
+      {
+        "name": "M. Sabitzer",
+        "number": 20,
+        "position": "Midfielder",
+        "id": 186753
+      },
+      {
+        "name": "Fábio Silva",
+        "number": 21,
+        "position": "Forward",
+        "id": 20896505
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "G. Kobel",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 4070556
+        }
+      ],
+      [
+        {
+          "name": "D. Svensson",
+          "number": 24,
+          "position": "Defender",
+          "id": 31983448
+        },
+        {
+          "name": "N. Schlotterbeck",
+          "number": 4,
+          "position": "Defender",
+          "id": 4225277
+        },
+        {
+          "name": "W. Anton",
+          "number": 3,
+          "position": "Defender",
+          "id": 4084402
+        },
+        {
+          "name": "Kouakou Joane Gadou",
+          "number": 22,
+          "position": "Defender",
+          "id": 65883769
+        }
+      ],
+      [
+        {
+          "name": "F. Nmecha",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 102711
+        },
+        {
+          "name": "J. Veerman",
+          "number": 25,
+          "position": "Midfielder",
+          "id": 6077743
+        },
+        {
+          "name": "J. Bellingham",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 52608031
+        }
+      ],
+      [
+        {
+          "name": "M. Beier",
+          "number": 14,
+          "position": "Forward",
+          "id": 25541838
+        },
+        {
+          "name": "S. Guirassy",
+          "number": 9,
+          "position": "Forward",
+          "id": 3444427
+        },
+        {
+          "name": "K. Karetsas",
+          "number": 19,
+          "position": "Forward",
+          "id": 65187605
+        }
+      ]
+    ],
+    "id": 141199,
+    "logo": "https://highlightly.net/soccer/images/teams/141199.png",
+    "name": "Borussia Dortmund"
+  },
+  "awayTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "G. Doué",
+        "number": 20,
+        "position": "Defender",
+        "id": 26041421
+      },
+      {
+        "name": "J. Hofmann",
+        "number": 7,
+        "position": "Midfielder",
+        "id": 4127389
+      },
+      {
+        "name": "Christian Kofane",
+        "number": 35,
+        "position": "Forward",
+        "id": 81352649
+      },
+      {
+        "name": "T. Oermann",
+        "number": 15,
+        "position": "Defender",
+        "id": 45094805
+      },
+      {
+        "name": "M. Tillman",
+        "number": 10,
+        "position": "Midfielder",
+        "id": 26088111
+      },
+      {
+        "name": "M. Diaby",
+        "number": 19,
+        "position": "Forward",
+        "id": 44751
+      },
+      {
+        "name": "M. Culbreath",
+        "number": 42,
+        "position": "Midfielder",
+        "id": 71638875
+      },
+      {
+        "name": "J. Blaswich",
+        "number": 28,
+        "position": "Goalkeeper",
+        "id": 5996760
+      },
+      {
+        "name": "L. Badé",
+        "number": 5,
+        "position": "Defender",
+        "id": 28161952
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "M. Flekken",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 4223506
+        }
+      ],
+      [
+        {
+          "name": "Miguel Gutiérrez",
+          "number": 3,
+          "position": "Defender",
+          "id": 26087306
+        },
+        {
+          "name": "F. Medina",
+          "number": 2,
+          "position": "Defender",
+          "id": 1003345
+        },
+        {
+          "name": "E. Tapsoba",
+          "number": 12,
+          "position": "Defender",
+          "id": 6625304
+        },
+        {
+          "name": "J. Quansah",
+          "number": 4,
+          "position": "Defender",
+          "id": 25550532
+        }
+      ],
+      [
+        {
+          "name": "Aleix García",
+          "number": 24,
+          "position": "Midfielder",
+          "id": 7650230
+        },
+        {
+          "name": "E. Fernández",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 38171161
+        }
+      ],
+      [
+        {
+          "name": "Afonso Moreira",
+          "number": 9,
+          "position": "Midfielder",
+          "id": 55607622
+        },
+        {
+          "name": "I. Maza",
+          "number": 30,
+          "position": "Midfielder",
+          "id": 61274661
+        },
+        {
+          "name": "N. Tella",
+          "number": 23,
+          "position": "Midfielder",
+          "id": 37195823
+        }
+      ],
+      [
+        {
+          "name": "P. Schick",
+          "number": 14,
+          "position": "Forward",
+          "id": 127988
+        }
+      ]
+    ],
+    "id": 143752,
+    "logo": "https://highlightly.net/soccer/images/teams/143752.png",
+    "name": "Bayer Leverkusen"
+  }
+}

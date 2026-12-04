@@ -1,0 +1,34 @@
+{
+  "id": 1336543089,
+  "round": "Regular Season - 23",
+  "date": "2026-12-02T20:30:00.000Z",
+  "country": {
+    "code": "ES",
+    "name": "Spain",
+    "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
+  },
+  "state": {
+    "clock": 90,
+    "score": {
+      "current": "2 - 1",
+      "penalties": null
+    },
+    "description": "Finished"
+  },
+  "awayTeam": {
+    "id": 451814,
+    "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+    "name": "Atlético Madrid"
+  },
+  "homeTeam": {
+    "id": 450963,
+    "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+    "name": "Barcelona"
+  },
+  "league": {
+    "id": 119924,
+    "logo": "https://highlightly.net/soccer/images/leagues/119924.png",
+    "name": "La Liga",
+    "season": 2026
+  }
+}

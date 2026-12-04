@@ -1,0 +1,34 @@
+{
+  "id": 1392001908,
+  "round": "League Stage - 5",
+  "date": "2026-11-25T20:00:00.000Z",
+  "country": {
+    "code": "World",
+    "name": "World",
+    "logo": "https://highlightly.net/soccer/images/countries/World.png"
+  },
+  "state": {
+    "clock": 90,
+    "score": {
+      "current": "0 - 1",
+      "penalties": null
+    },
+    "description": "Finished"
+  },
+  "awayTeam": {
+    "id": 520745,
+    "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+    "name": "Fenerbahce"
+  },
+  "homeTeam": {
+    "id": 468834,
+    "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+    "name": "Shakhtar Donetsk"
+  },
+  "league": {
+    "id": 2486,
+    "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+    "name": "UEFA Champions League",
+    "season": 2026
+  }
+}

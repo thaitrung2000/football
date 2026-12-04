@@ -1,0 +1,34 @@
+{
+  "id": 1321461667,
+  "round": "Regular Season - 12",
+  "date": "2026-11-29T19:45:00.000Z",
+  "country": {
+    "code": "FR",
+    "name": "France",
+    "logo": "https://highlightly.net/soccer/images/countries/FR.svg"
+  },
+  "state": {
+    "clock": 90,
+    "score": {
+      "current": "1 - 3",
+      "penalties": null
+    },
+    "description": "Finished"
+  },
+  "awayTeam": {
+    "id": 78225,
+    "logo": "https://highlightly.net/soccer/images/teams/78225.png",
+    "name": "Monaco"
+  },
+  "homeTeam": {
+    "id": 68864,
+    "logo": "https://highlightly.net/soccer/images/teams/68864.png",
+    "name": "Lyon"
+  },
+  "league": {
+    "id": 52695,
+    "logo": "https://highlightly.net/soccer/images/leagues/52695.png",
+    "name": "Ligue 1",
+    "season": 2026
+  }
+}

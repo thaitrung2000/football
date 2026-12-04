@@ -1,0 +1,282 @@
+{
+  "homeTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "Y. Wissa",
+        "number": 9,
+        "position": "Forward",
+        "id": 3324643
+      },
+      {
+        "name": "J. Murphy",
+        "number": 23,
+        "position": "Midfielder",
+        "id": 3085397
+      },
+      {
+        "name": "B. Touré",
+        "number": 17,
+        "position": "Forward",
+        "id": 62410677
+      },
+      {
+        "name": "A. Bamba",
+        "number": 8,
+        "position": "Midfielder",
+        "id": 73060666
+      },
+      {
+        "name": "Nico González",
+        "number": 6,
+        "position": "Midfielder",
+        "id": 26071367
+      },
+      {
+        "name": "F. Schär",
+        "number": 5,
+        "position": "Defender",
+        "id": 451920
+      },
+      {
+        "name": "S. Botman",
+        "number": 4,
+        "position": "Defender",
+        "id": 6236328
+      },
+      {
+        "name": "T. Livramento",
+        "number": 2,
+        "position": "Defender",
+        "id": 25549888
+      },
+      {
+        "name": "N. Pope",
+        "number": 1,
+        "position": "Goalkeeper",
+        "id": 3044825
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "L. Horníček",
+          "number": 21,
+          "position": "Goalkeeper",
+          "id": 43365343
+        }
+      ],
+      [
+        {
+          "name": "L. Hall",
+          "number": 3,
+          "position": "Defender",
+          "id": 45803366
+        },
+        {
+          "name": "D. Burn",
+          "number": 33,
+          "position": "Defender",
+          "id": 3052875
+        },
+        {
+          "name": "M. Thiaw",
+          "number": 12,
+          "position": "Defender",
+          "id": 26273583
+        },
+        {
+          "name": "A. Dedić",
+          "number": 37,
+          "position": "Defender",
+          "id": 1178352
+        }
+      ],
+      [
+        {
+          "name": "J. Ramsey",
+          "number": 41,
+          "position": "Midfielder",
+          "id": 3090066
+        },
+        {
+          "name": "L. Miley",
+          "number": 67,
+          "position": "Midfielder",
+          "id": 52825059
+        }
+      ],
+      [
+        {
+          "name": "H. Barnes",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 3023412
+        },
+        {
+          "name": "J. Willock",
+          "number": 28,
+          "position": "Midfielder",
+          "id": 235697
+        },
+        {
+          "name": "A. Elanga",
+          "number": 19,
+          "position": "Midfielder",
+          "id": 24702384
+        }
+      ],
+      [
+        {
+          "name": "W. Osula",
+          "number": 10,
+          "position": "Forward",
+          "id": 50753311
+        }
+      ]
+    ],
+    "id": 29718,
+    "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+    "name": "Newcastle United"
+  },
+  "awayTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "K. Darlow",
+        "number": 12,
+        "position": "Goalkeeper",
+        "id": 3040639
+      },
+      {
+        "name": "A. Heaven",
+        "number": 26,
+        "position": "Defender",
+        "id": 64775123
+      },
+      {
+        "name": "H. Amass",
+        "number": 41,
+        "position": "Defender",
+        "id": 64893458
+      },
+      {
+        "name": "Andrey Santos",
+        "number": 17,
+        "position": "Midfielder",
+        "id": 49239428
+      },
+      {
+        "name": "M. Mount",
+        "number": 7,
+        "position": "Midfielder",
+        "id": 3094574
+      },
+      {
+        "name": "T. Fletcher",
+        "number": 39,
+        "position": "Midfielder",
+        "id": 89751214
+      },
+      {
+        "name": "Matheus Cunha",
+        "number": 10,
+        "position": "Forward",
+        "id": 187719
+      },
+      {
+        "name": "B. Mbeumo",
+        "number": 19,
+        "position": "Forward",
+        "id": 3314983
+      },
+      {
+        "name": "Diogo Dalot",
+        "number": 2,
+        "position": "Defender",
+        "id": 142800
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "S. Lammens",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 26164425
+        }
+      ],
+      [
+        {
+          "name": "L. Shaw",
+          "number": 23,
+          "position": "Defender",
+          "id": 143605
+        },
+        {
+          "name": "Lisandro Martínez",
+          "number": 6,
+          "position": "Defender",
+          "id": 397341
+        },
+        {
+          "name": "M. de Ligt",
+          "number": 4,
+          "position": "Defender",
+          "id": 85806
+        },
+        {
+          "name": "L. Yoro",
+          "number": 15,
+          "position": "Defender",
+          "id": 55218324
+        }
+      ],
+      [
+        {
+          "name": "K. Mainoo",
+          "number": 37,
+          "position": "Midfielder",
+          "id": 45775996
+        },
+        {
+          "name": "Y. Tielemans",
+          "number": 18,
+          "position": "Midfielder",
+          "id": 471240
+        }
+      ],
+      [
+        {
+          "name": "P. Dorgu",
+          "number": 13,
+          "position": "Midfielder",
+          "id": 61574926
+        },
+        {
+          "name": "Bruno Fernandes",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 239239
+        },
+        {
+          "name": "A. Diallo",
+          "number": 16,
+          "position": "Midfielder",
+          "id": 25437671
+        }
+      ],
+      [
+        {
+          "name": "J. Zirkzee",
+          "number": 11,
+          "position": "Forward",
+          "id": 11286254
+        }
+      ]
+    ],
+    "id": 28867,
+    "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+    "name": "Manchester United"
+  }
+}

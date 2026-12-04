@@ -1,0 +1,340 @@
+{
+  "homeTeam": {
+    "formation": "3-5-2",
+    "substitutes": [
+      {
+        "name": "J. Fazzini",
+        "number": 10,
+        "position": "Midfielder",
+        "id": 54852854
+      },
+      {
+        "name": "Y. Trepy",
+        "number": 19,
+        "position": "Forward",
+        "id": 94042830
+      },
+      {
+        "name": "Ivan Stoyanov Sulev",
+        "number": 32,
+        "position": "Midfielder",
+        "id": 54950581
+      },
+      {
+        "name": "Y. Sugawara",
+        "number": 28,
+        "position": "Defender",
+        "id": 5294961
+      },
+      {
+        "name": "A. Sherri",
+        "number": 12,
+        "position": "Goalkeeper",
+        "id": 601811
+      },
+      {
+        "name": "B. Radunović",
+        "number": 23,
+        "position": "Goalkeeper",
+        "id": 5087915
+      },
+      {
+        "name": "M&apos;Bala Nzola",
+        "number": 18,
+        "position": "Forward",
+        "id": 5042352
+      },
+      {
+        "name": "Y. Massolin",
+        "number": 79,
+        "position": "Midfielder",
+        "id": 52514651
+      },
+      {
+        "name": "G. Aurelio",
+        "number": 24,
+        "position": "Defender",
+        "id": 42580951
+      },
+      {
+        "name": "R. Ciervo",
+        "number": 20,
+        "position": "Forward",
+        "id": 45041031
+      },
+      {
+        "name": "A. Deiola",
+        "number": 14,
+        "position": "Midfielder",
+        "id": 4920475
+      },
+      {
+        "name": "R. Gagliardini",
+        "number": 21,
+        "position": "Midfielder",
+        "id": 32837
+      },
+      {
+        "name": "Riyad Idrissi",
+        "number": 3,
+        "position": "Defender",
+        "id": 61667340
+      },
+      {
+        "name": "Kevin Carlos",
+        "number": 9,
+        "position": "Forward",
+        "id": 30319513
+      },
+      {
+        "name": "N. Grandu",
+        "number": 36,
+        "position": "Midfielder",
+        "id": 75462625
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "E. Caprile",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 4947845
+        }
+      ],
+      [
+        {
+          "name": "J. Rodríguez",
+          "number": 15,
+          "position": "Defender",
+          "id": 66840109
+        },
+        {
+          "name": "R. Kofler",
+          "number": 22,
+          "position": "Defender",
+          "id": 60716152
+        },
+        {
+          "name": "Zé Pedro",
+          "number": 2,
+          "position": "Defender",
+          "id": 6756358
+        }
+      ],
+      [
+        {
+          "name": "A. Obert",
+          "number": 33,
+          "position": "Midfielder",
+          "id": 51800938
+        },
+        {
+          "name": "M. Adopo",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 4911459
+        },
+        {
+          "name": "H. Winks",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 29456
+        },
+        {
+          "name": "A. Romano",
+          "number": 4,
+          "position": "Midfielder",
+          "id": 63463617
+        },
+        {
+          "name": "A. Fadera",
+          "number": 39,
+          "position": "Midfielder",
+          "id": 42455693
+        }
+      ],
+      [
+        {
+          "name": "P. Mendy",
+          "number": 31,
+          "position": "Forward",
+          "id": 100899498
+        },
+        {
+          "name": "D. Maldini",
+          "number": 70,
+          "position": "Forward",
+          "id": 21723240
+        }
+      ]
+    ],
+    "id": 417774,
+    "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+    "name": "Cagliari"
+  },
+  "awayTeam": {
+    "formation": "3-4-2-1",
+    "substitutes": [
+      {
+        "name": "V. Vladimirov",
+        "number": 35,
+        "position": "Defender",
+        "id": 79983344
+      },
+      {
+        "name": "F. Camarda",
+        "number": 73,
+        "position": "Forward",
+        "id": 70238014
+      },
+      {
+        "name": "A. Cissè",
+        "number": 70,
+        "position": "Midfielder",
+        "id": 57815254
+      },
+      {
+        "name": "L. Torriani",
+        "number": 96,
+        "position": "Goalkeeper",
+        "id": 62194132
+      },
+      {
+        "name": "F. Tomori",
+        "number": 23,
+        "position": "Defender",
+        "id": 3092803
+      },
+      {
+        "name": "F. Terracciano",
+        "number": 42,
+        "position": "Defender",
+        "id": 42580146
+      },
+      {
+        "name": "M. Pittarella",
+        "number": 37,
+        "position": "Goalkeeper",
+        "id": 77971327
+      },
+      {
+        "name": "L. Ossola",
+        "number": 40,
+        "position": "Midfielder",
+        "id": 78305241
+      },
+      {
+        "name": "P. Estupiñán",
+        "number": 2,
+        "position": "Defender",
+        "id": 7523845
+      },
+      {
+        "name": "C. Comotto",
+        "number": 28,
+        "position": "Midfielder",
+        "id": 72825284
+      },
+      {
+        "name": "Fabio Pandolfi",
+        "number": 50,
+        "position": "Midfielder",
+        "id": null
+      },
+      {
+        "name": "E. Borsani",
+        "number": 45,
+        "position": "Forward",
+        "id": 93713907
+      },
+      {
+        "name": "N. Perera",
+        "number": 47,
+        "position": "Defender",
+        "id": null
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "M. Maignan",
+          "number": 16,
+          "position": "Goalkeeper",
+          "id": 3577735
+        }
+      ],
+      [
+        {
+          "name": "S. Bocoum",
+          "number": 13,
+          "position": "Defender",
+          "id": 75325614
+        },
+        {
+          "name": "K. De Winter",
+          "number": 5,
+          "position": "Defender",
+          "id": 26104855
+        },
+        {
+          "name": "Mario Gila",
+          "number": 34,
+          "position": "Defender",
+          "id": 26235426
+        }
+      ],
+      [
+        {
+          "name": "Diego Moreira",
+          "number": 22,
+          "position": "Midfielder",
+          "id": 53944170
+        },
+        {
+          "name": "Y. Musah",
+          "number": 80,
+          "position": "Midfielder",
+          "id": 26099220
+        },
+        {
+          "name": "A. Jashari",
+          "number": 30,
+          "position": "Midfielder",
+          "id": 42617659
+        },
+        {
+          "name": "O. Hutchinson",
+          "number": 20,
+          "position": "Midfielder",
+          "id": 45793062
+        }
+      ],
+      [
+        {
+          "name": "C. Pulišić",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 2891
+        },
+        {
+          "name": "A. Rabiot",
+          "number": 12,
+          "position": "Midfielder",
+          "id": 43946
+        }
+      ],
+      [
+        {
+          "name": "Gonçalo Ramos",
+          "number": 9,
+          "position": "Forward",
+          "id": 6695339
+        }
+      ]
+    ],
+    "id": 416923,
+    "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+    "name": "AC Milan"
+  }
+}

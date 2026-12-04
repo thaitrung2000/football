@@ -1,0 +1,312 @@
+{
+  "homeTeam": {
+    "formation": "4-1-4-1",
+    "substitutes": [
+      {
+        "name": "P. Obah",
+        "number": 68,
+        "position": "Midfielder",
+        "id": 68930211
+      },
+      {
+        "name": "Marlon",
+        "number": 4,
+        "position": "Defender",
+        "id": 4915323
+      },
+      {
+        "name": "Luca Meirelles",
+        "number": 49,
+        "position": "Forward",
+        "id": 80515288
+      },
+      {
+        "name": "D. Kryskiv",
+        "number": 8,
+        "position": "Midfielder",
+        "id": 26090204
+      },
+      {
+        "name": "O. Karavaev",
+        "number": 20,
+        "position": "Midfielder",
+        "id": 8996351
+      },
+      {
+        "name": "Isaque",
+        "number": 14,
+        "position": "Midfielder",
+        "id": 74702222
+      },
+      {
+        "name": "A. Ghram",
+        "number": 18,
+        "position": "Defender",
+        "id": 7959833
+      },
+      {
+        "name": "Gabriel Carvalho",
+        "number": 25,
+        "position": "Forward",
+        "id": 66823043
+      },
+      {
+        "name": "K. Fesyun",
+        "number": 23,
+        "position": "Goalkeeper",
+        "id": 25510121
+      },
+      {
+        "name": "Bruninho",
+        "number": 99,
+        "position": "Midfielder",
+        "id": 91833266
+      },
+      {
+        "name": "I. Azarovi",
+        "number": 16,
+        "position": "Defender",
+        "id": 3960271
+      },
+      {
+        "name": "V. Tsukanov",
+        "number": 24,
+        "position": "Midfielder",
+        "id": 62194454
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "D. Riznyk",
+          "number": 31,
+          "position": "Goalkeeper",
+          "id": 241654
+        }
+      ],
+      [
+        {
+          "name": "Pedrinho",
+          "number": 13,
+          "position": "Defender",
+          "id": 48288079
+        },
+        {
+          "name": "M. Matvienko",
+          "number": 22,
+          "position": "Defender",
+          "id": 109956
+        },
+        {
+          "name": "V. Bondar",
+          "number": 5,
+          "position": "Defender",
+          "id": 108990
+        },
+        {
+          "name": "Vinícius Tobias",
+          "number": 17,
+          "position": "Defender",
+          "id": 45046666
+        }
+      ],
+      [
+        {
+          "name": "E. Nazaryna",
+          "number": 29,
+          "position": "Midfielder",
+          "id": 1361892
+        }
+      ],
+      [
+        {
+          "name": "Newertton",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 66839465
+        },
+        {
+          "name": "Marlon Gomes",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 60271470
+        },
+        {
+          "name": "O. Ocheretko",
+          "number": 27,
+          "position": "Midfielder",
+          "id": 26073460
+        },
+        {
+          "name": "Alisson Santana",
+          "number": 30,
+          "position": "Midfielder",
+          "id": 66833830
+        }
+      ],
+      [
+        {
+          "name": "L. Traoré",
+          "number": 2,
+          "position": "Forward",
+          "id": 89509
+        }
+      ]
+    ],
+    "id": 468834,
+    "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+    "name": "Shakhtar Donetsk"
+  },
+  "awayTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "Y. Demir",
+        "number": 14,
+        "position": "Defender",
+        "id": 58699788
+      },
+      {
+        "name": "N. Dorgeles",
+        "number": 45,
+        "position": "Forward",
+        "id": 48762063
+      },
+      {
+        "name": "B. Elmaz",
+        "number": 28,
+        "position": "Midfielder",
+        "id": 26082798
+      },
+      {
+        "name": "M. Guendouzi",
+        "number": 6,
+        "position": "Midfielder",
+        "id": 234248
+      },
+      {
+        "name": "M. Günok",
+        "number": 34,
+        "position": "Goalkeeper",
+        "id": 8023911
+      },
+      {
+        "name": "İ. Kahveci",
+        "number": 17,
+        "position": "Midfielder",
+        "id": 8027131
+      },
+      {
+        "name": "R. Lukaku",
+        "number": 9,
+        "position": "Forward",
+        "id": 146181
+      },
+      {
+        "name": "L. Mercan",
+        "number": 22,
+        "position": "Defender",
+        "id": 20545203
+      },
+      {
+        "name": "O. MimoviÄ",
+        "number": 77,
+        "position": "Defender",
+        "id": 54857201
+      },
+      {
+        "name": "M. Müldür",
+        "number": 18,
+        "position": "Defender",
+        "id": 276913
+      },
+      {
+        "name": "T. Çetin",
+        "number": 13,
+        "position": "Goalkeeper",
+        "id": 10046715
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "Ederson",
+          "number": 31,
+          "position": "Goalkeeper",
+          "id": 99491
+        }
+      ],
+      [
+        {
+          "name": "A. Brown",
+          "number": 3,
+          "position": "Defender",
+          "id": 26027575
+        },
+        {
+          "name": "K. Peprah Oppong",
+          "number": 21,
+          "position": "Defender",
+          "id": 65071846
+        },
+        {
+          "name": "M. Škriniar",
+          "number": 37,
+          "position": "Defender",
+          "id": 32032
+        },
+        {
+          "name": "Nélson Semedo",
+          "number": 27,
+          "position": "Defender",
+          "id": 21084
+        }
+      ],
+      [
+        {
+          "name": "N. Kanté",
+          "number": 91,
+          "position": "Midfielder",
+          "id": 368844
+        },
+        {
+          "name": "İ. Yüksek",
+          "number": 5,
+          "position": "Midfielder",
+          "id": 34528697
+        }
+      ],
+      [
+        {
+          "name": "K. Aktürkoğlu",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 23016553
+        },
+        {
+          "name": "M. Greenwood",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 144571
+        },
+        {
+          "name": "O. Aydın",
+          "number": 70,
+          "position": "Midfielder",
+          "id": 21669144
+        }
+      ],
+      [
+        {
+          "name": "V. Muriqi",
+          "number": 19,
+          "position": "Forward",
+          "id": 8057882
+        }
+      ]
+    ],
+    "id": 520745,
+    "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+    "name": "Fenerbahce"
+  }
+}

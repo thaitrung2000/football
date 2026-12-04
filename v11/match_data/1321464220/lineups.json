@@ -1,0 +1,278 @@
+{
+  "homeTeam": {
+    "formation": "4-4-2",
+    "substitutes": [
+      {
+        "name": "M. Amougou",
+        "number": 18,
+        "position": "Midfielder",
+        "id": 63717836
+      },
+      {
+        "name": "Y. Azizi",
+        "number": 37,
+        "position": "Forward",
+        "id": 78874537
+      },
+      {
+        "name": "A. Dønnum",
+        "number": 15,
+        "position": "Midfielder",
+        "id": 6297669
+      },
+      {
+        "name": "S. Hidalgo",
+        "number": 9,
+        "position": "Forward",
+        "id": 58401455
+      },
+      {
+        "name": "S. Koumbassa",
+        "number": 5,
+        "position": "Defender",
+        "id": 78874859
+      },
+      {
+        "name": "M. Niflore",
+        "number": 60,
+        "position": "Goalkeeper",
+        "id": 88743998
+      },
+      {
+        "name": "N. Schmidt",
+        "number": 31,
+        "position": "Midfielder",
+        "id": 4110967
+      },
+      {
+        "name": "Julián Vignolo",
+        "number": 7,
+        "position": "Forward",
+        "id": 73581179
+      },
+      {
+        "name": "A. Vossah",
+        "number": 6,
+        "position": "Midfielder",
+        "id": 82828858
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "G. Restes",
+          "number": 16,
+          "position": "Goalkeeper",
+          "id": 52380860
+        }
+      ],
+      [
+        {
+          "name": "C. Tapé",
+          "number": 12,
+          "position": "Defender",
+          "id": 76034980
+        },
+        {
+          "name": "R. Nicolaisen",
+          "number": 2,
+          "position": "Defender",
+          "id": 2542827
+        },
+        {
+          "name": "M. McKenzie",
+          "number": 3,
+          "position": "Defender",
+          "id": 8168489
+        },
+        {
+          "name": "I. Diallo",
+          "number": 94,
+          "position": "Defender",
+          "id": 70385168
+        }
+      ],
+      [
+        {
+          "name": "S. Oppong",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 81799263
+        },
+        {
+          "name": "N. Sigur",
+          "number": 14,
+          "position": "Midfielder",
+          "id": 67121215
+        },
+        {
+          "name": "C. Cásseres",
+          "number": 23,
+          "position": "Midfielder",
+          "id": 8204070
+        },
+        {
+          "name": "T. Jørgensen",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 62190751
+        }
+      ],
+      [
+        {
+          "name": "C. Tengstedt",
+          "number": 20,
+          "position": "Forward",
+          "id": 26195337
+        },
+        {
+          "name": "J. Russell-Rowe",
+          "number": 13,
+          "position": "Forward",
+          "id": 32752062
+        }
+      ]
+    ],
+    "id": 82480,
+    "logo": "https://highlightly.net/soccer/images/teams/82480.png",
+    "name": "Toulouse"
+  },
+  "awayTeam": {
+    "formation": "5-3-2",
+    "substitutes": [
+      {
+        "name": "I. Soumaré",
+        "number": 90,
+        "position": "Forward",
+        "id": 25191019
+      },
+      {
+        "name": "L. Blas",
+        "number": 10,
+        "position": "Forward",
+        "id": 3461171
+      },
+      {
+        "name": "P. Frankowski",
+        "number": 95,
+        "position": "Midfielder",
+        "id": 484281
+      },
+      {
+        "name": "Elias Legendre Quiñonez",
+        "number": 35,
+        "position": "Forward",
+        "id": 100726423
+      },
+      {
+        "name": "N. Lemaître",
+        "number": 16,
+        "position": "Goalkeeper",
+        "id": 3541349
+      },
+      {
+        "name": "Eliezer Mayenda",
+        "number": 12,
+        "position": "Forward",
+        "id": 56317793
+      },
+      {
+        "name": "A. Nordin",
+        "number": 70,
+        "position": "Forward",
+        "id": 3557771
+      },
+      {
+        "name": "Gonçalo Oliveira",
+        "number": 5,
+        "position": "Defender",
+        "id": 64484679
+      },
+      {
+        "name": "B. Reynolds",
+        "number": 14,
+        "position": "Defender",
+        "id": 8234338
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "Kilian Belazzoug",
+          "number": 60,
+          "position": "Goalkeeper",
+          "id": 96814606
+        }
+      ],
+      [
+        {
+          "name": "M. Nagida",
+          "number": 18,
+          "position": "Defender",
+          "id": 70563395
+        },
+        {
+          "name": "A. Rouault",
+          "number": 24,
+          "position": "Defender",
+          "id": 20878795
+        },
+        {
+          "name": "H. Do Marcolino",
+          "number": 65,
+          "position": "Defender",
+          "id": 73539319
+        },
+        {
+          "name": "A. Ait Boudlal",
+          "number": 48,
+          "position": "Defender",
+          "id": 67270784
+        },
+        {
+          "name": "Q. Merlin",
+          "number": 26,
+          "position": "Defender",
+          "id": 43866214
+        }
+      ],
+      [
+        {
+          "name": "Mousa Tamari",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 2461200
+        },
+        {
+          "name": "V. Rongier",
+          "number": 21,
+          "position": "Midfielder",
+          "id": 3397576
+        },
+        {
+          "name": "S. Szymański",
+          "number": 17,
+          "position": "Midfielder",
+          "id": 6505037
+        }
+      ],
+      [
+        {
+          "name": "E. Lepaul",
+          "number": 9,
+          "position": "Forward",
+          "id": 26243798
+        },
+        {
+          "name": "B. Dia",
+          "number": 22,
+          "position": "Forward",
+          "id": 3544569
+        }
+      ]
+    ],
+    "id": 80778,
+    "logo": "https://highlightly.net/soccer/images/teams/80778.png",
+    "name": "Rennes FC"
+  }
+}

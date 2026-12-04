@@ -1,0 +1,1190 @@
+[
+  {
+    "venue": {
+      "city": "Sinsheim",
+      "name": "SNP Arena",
+      "country": "Germany",
+      "capacity": "30150"
+    },
+    "referee": {
+      "name": "Jollenbeck, Matthias",
+      "nationality": "Germany"
+    },
+    "forecast": {
+      "status": "cloudy",
+      "temperature": "1.46°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "12",
+        "type": "Goal",
+        "assist": "Fabian Rieder",
+        "player": "Yannik Keitel",
+        "playerId": 28673127,
+        "substituted": null,
+        "assistingPlayerId": 26248306
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "18",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Juma Bah",
+        "playerId": 72371103,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 142901,
+          "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+          "name": "1899 Hoffenheim"
+        },
+        "time": "20",
+        "type": "Red Card",
+        "assist": null,
+        "player": "Mats Rots",
+        "playerId": 65825487,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "23",
+        "type": "Goal",
+        "assist": null,
+        "player": "Fabian Rieder",
+        "playerId": 26248306,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 142901,
+          "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+          "name": "1899 Hoffenheim"
+        },
+        "time": "28",
+        "type": "VAR Penalty Cancelled",
+        "assist": null,
+        "player": "Andrej Kramarić",
+        "playerId": 117040,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "34",
+        "type": "Goal",
+        "assist": null,
+        "player": "Marius Wolf",
+        "playerId": 4340,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "45+7",
+        "type": "Goal",
+        "assist": "Alexis Claude-Maurice",
+        "player": "Juma Bah",
+        "playerId": 72371103,
+        "substituted": null,
+        "assistingPlayerId": 3322228
+      },
+      {
+        "team": {
+          "id": 142901,
+          "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+          "name": "1899 Hoffenheim"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Bambasé Conté",
+        "playerId": 45064859,
+        "substituted": "Bernardo Fernandes da Silva Junior",
+        "assistingPlayerId": 3053358
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Juma Bah",
+        "playerId": 72371103,
+        "substituted": "Tim Schnitzer",
+        "assistingPlayerId": 94293185
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "56",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Hennes Behrens",
+        "playerId": 56856177,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "57",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Michael Gregoritsch",
+        "playerId": 4072971,
+        "substituted": "Rodrigo Ribeiro",
+        "assistingPlayerId": 55004355
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "57",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Alexis Claude-Maurice",
+        "playerId": 3322228,
+        "substituted": "Arijon Ibrahimovic",
+        "assistingPlayerId": 52791571
+      },
+      {
+        "team": {
+          "id": 142901,
+          "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+          "name": "1899 Hoffenheim"
+        },
+        "time": "61",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Patrick Wimmer",
+        "playerId": 20389516,
+        "substituted": "Fisnik Asllani",
+        "assistingPlayerId": 32602815
+      },
+      {
+        "team": {
+          "id": 142901,
+          "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+          "name": "1899 Hoffenheim"
+        },
+        "time": "61",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Tim Lemperle",
+        "playerId": 32689594,
+        "substituted": "Adam Hložek",
+        "assistingPlayerId": 10629213
+      },
+      {
+        "team": {
+          "id": 142901,
+          "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+          "name": "1899 Hoffenheim"
+        },
+        "time": "71",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Andrej Kramarić",
+        "playerId": 117040,
+        "substituted": "Max Moerstedt",
+        "assistingPlayerId": 62463807
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "75",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Hennes Behrens",
+        "playerId": 56856177,
+        "substituted": "Loris Husic",
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 142901,
+          "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+          "name": "1899 Hoffenheim"
+        },
+        "time": "83",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Leon Avdullahu",
+        "playerId": 62884500,
+        "substituted": "Cajetan Benjamin Lenz",
+        "assistingPlayerId": 67441122
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "time": "84",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Calvin Marc Brackelmann",
+        "playerId": 28723037,
+        "substituted": "Seol Young-woo",
+        "assistingPlayerId": 31875739
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-29T16:30:25.269Z",
+          "probabilities": {
+            "away": "26.10%",
+            "draw": "21.69%",
+            "home": "52.22%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-29T16:40:50.042Z",
+          "probabilities": {
+            "away": "23.49%",
+            "draw": "21.69%",
+            "home": "54.82%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T16:50:47.640Z",
+          "probabilities": {
+            "away": "57.77%",
+            "draw": "21.62%",
+            "home": "20.60%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T17:00:33.693Z",
+          "probabilities": {
+            "away": "83.09%",
+            "draw": "10.87%",
+            "home": "6.04%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T17:10:27.851Z",
+          "probabilities": {
+            "away": "93.07%",
+            "draw": "4.92%",
+            "home": "2.01%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T17:20:58.686Z",
+          "probabilities": {
+            "away": "93.62%",
+            "draw": "4.64%",
+            "home": "1.74%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T17:30:51.120Z",
+          "probabilities": {
+            "away": "94.83%",
+            "draw": "3.89%",
+            "home": "1.28%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T17:40:29.815Z",
+          "probabilities": {
+            "away": "94.90%",
+            "draw": "3.90%",
+            "home": "1.20%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T17:50:27.040Z",
+          "probabilities": {
+            "away": "94.94%",
+            "draw": "3.97%",
+            "home": "1.09%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T18:01:01.852Z",
+          "probabilities": {
+            "away": "94.89%",
+            "draw": "4.01%",
+            "home": "1.09%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T18:11:12.907Z",
+          "probabilities": {
+            "away": "94.89%",
+            "draw": "4.01%",
+            "home": "1.09%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T18:20:50.952Z",
+          "probabilities": {
+            "away": "94.89%",
+            "draw": "4.01%",
+            "home": "1.09%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Augsburg is most likely to win the game against 1899 Hoffenheim.",
+          "generatedAt": "2026-11-29T18:30:52.592Z",
+          "probabilities": {
+            "away": "94.54%",
+            "draw": "4.32%",
+            "home": "1.14%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-22T11:33:54.054Z",
+          "probabilities": {
+            "away": "23.70%",
+            "draw": "20.94%",
+            "home": "55.37%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-23T09:44:45.859Z",
+          "probabilities": {
+            "away": "23.74%",
+            "draw": "20.85%",
+            "home": "55.41%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-24T12:16:34.348Z",
+          "probabilities": {
+            "away": "23.90%",
+            "draw": "20.90%",
+            "home": "55.20%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-25T10:49:42.383Z",
+          "probabilities": {
+            "away": "23.87%",
+            "draw": "20.93%",
+            "home": "55.20%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-26T12:26:39.134Z",
+          "probabilities": {
+            "away": "23.80%",
+            "draw": "21.00%",
+            "home": "55.20%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-27T09:48:56.947Z",
+          "probabilities": {
+            "away": "23.73%",
+            "draw": "20.92%",
+            "home": "55.35%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-28T11:00:23.121Z",
+          "probabilities": {
+            "away": "23.40%",
+            "draw": "21.19%",
+            "home": "55.41%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "1899 Hoffenheim is most likely to win the game against FC Augsburg.",
+          "generatedAt": "2026-11-29T10:37:23.089Z",
+          "probabilities": {
+            "away": "26.19%",
+            "draw": "21.57%",
+            "home": "52.24%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 142901,
+          "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+          "name": "1899 Hoffenheim"
+        },
+        "statistics": [
+          {
+            "value": 1.14,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 2,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 111,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 12,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 1.23,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 5,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 20,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 192,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 263,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 21,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 47,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 21,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 10,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 97,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 62,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 5,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 11,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 10,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 16,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 21,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 17,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 31,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 13,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 25,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.31,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 75,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.47,
+            "displayName": "Possession"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 8,
+            "displayName": "Corners"
+          },
+          {
+            "value": 3,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 360,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 1,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 4,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 10,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 435,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 3,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 10,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 0,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 145454,
+          "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+          "name": "FC Augsburg"
+        },
+        "statistics": [
+          {
+            "value": 2.03,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 3,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 88,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 10,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 2.41,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 4,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 16,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 263,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 250,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 17,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 37,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 15,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 15,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 86,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 78,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 6,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 5,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 13,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 22,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 43,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 14,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 31,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 14,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 28,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.42,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 77,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.53,
+            "displayName": "Possession"
+          },
+          {
+            "value": 8,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 7,
+            "displayName": "Corners"
+          },
+          {
+            "value": 2,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 420,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 6,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 5,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 10,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 497,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 4,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 12,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 2,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 9,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1340523216,
+    "round": "Regular Season - 11",
+    "date": "2026-11-29T16:30:00.000Z",
+    "country": {
+      "code": "DE",
+      "name": "Germany",
+      "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 4",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 145454,
+      "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+      "name": "FC Augsburg",
+      "topPlayers": [
+        {
+          "name": "Arijon Ibrahimovic",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.15
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 34
+            }
+          ]
+        },
+        {
+          "name": "Fabian Rieder",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.07
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Yannik Keitel",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 1
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "12'",
+          "outcome": "Goal",
+          "goalTarget": "Low Centre",
+          "playerName": "Yannik Keitel"
+        },
+        {
+          "time": "16'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Anton Kade"
+        },
+        {
+          "time": "23'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Fabian Rieder"
+        },
+        {
+          "time": "34'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Anton Kade"
+        },
+        {
+          "time": "34'",
+          "outcome": "Goal",
+          "goalTarget": "Low Left",
+          "playerName": "Marius Wolf"
+        },
+        {
+          "time": "45 + 1'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Fabian Rieder"
+        },
+        {
+          "time": "45 + 5'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Michael Gregoritsch"
+        },
+        {
+          "time": "45 + 7'",
+          "outcome": "Goal",
+          "goalTarget": "Low Centre",
+          "playerName": "Juma Bah"
+        },
+        {
+          "time": "50'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Calvin Brackelmann"
+        },
+        {
+          "time": "51'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Tim Schnitzer"
+        },
+        {
+          "time": "59'",
+          "outcome": "Missed",
+          "goalTarget": "High Right",
+          "playerName": "Anton Kade"
+        },
+        {
+          "time": "63'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Arijon Ibrahimovic"
+        },
+        {
+          "time": "63'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Arijon Ibrahimovic"
+        },
+        {
+          "time": "63'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Robin Fellhauer"
+        },
+        {
+          "time": "68'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Rodrigo Ribeiro"
+        },
+        {
+          "time": "73'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Rodrigo Ribeiro"
+        },
+        {
+          "time": "74'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Anton Kade"
+        },
+        {
+          "time": "78'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Right",
+          "playerName": "Anton Kade"
+        },
+        {
+          "time": "79'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Arijon Ibrahimovic"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 142901,
+      "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+      "name": "1899 Hoffenheim",
+      "topPlayers": [
+        {
+          "name": "Fisnik Asllani",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "name": "Patrick Wimmer",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.28
+            },
+            {
+              "name": "Shots On Target",
+              "value": 2
+            },
+            {
+              "name": "Minutes",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "name": "Bernardo",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 1
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 45
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "4'",
+          "outcome": "Saved",
+          "goalTarget": "High Centre",
+          "playerName": "Patrick Wimmer"
+        },
+        {
+          "time": "5'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Bambasé Conté"
+        },
+        {
+          "time": "8'",
+          "outcome": "Saved",
+          "goalTarget": "High Right",
+          "playerName": "Andrej Kramaric"
+        },
+        {
+          "time": "10'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Alexander Prass"
+        },
+        {
+          "time": "17'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Patrick Wimmer"
+        },
+        {
+          "time": "37'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Right",
+          "playerName": "Andrej Kramaric"
+        },
+        {
+          "time": "38'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Andrej Kramaric"
+        },
+        {
+          "time": "55'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Adam Daghim"
+        },
+        {
+          "time": "56'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Tim Lemperle"
+        },
+        {
+          "time": "57'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Patrick Wimmer"
+        },
+        {
+          "time": "58'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Adam Daghim"
+        },
+        {
+          "time": "65'",
+          "outcome": "Post",
+          "goalTarget": null,
+          "playerName": "Bernardo"
+        },
+        {
+          "time": "72'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Alexander Prass"
+        }
+      ]
+    },
+    "league": {
+      "id": 67162,
+      "logo": "https://highlightly.net/soccer/images/leagues/67162.png",
+      "name": "Bundesliga",
+      "season": 2026
+    },
+    "news": []
+  }
+]

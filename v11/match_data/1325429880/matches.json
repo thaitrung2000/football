@@ -1,0 +1,1106 @@
+[
+  {
+    "venue": {
+      "city": "London",
+      "name": "Tottenham Hotspur Stadium",
+      "country": "England",
+      "capacity": "60463"
+    },
+    "referee": {
+      "name": "Tierney, Paul",
+      "nationality": "England"
+    },
+    "forecast": {
+      "status": "cloudy",
+      "temperature": "10.48°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 40781,
+          "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+          "name": "Tottenham"
+        },
+        "time": "10",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Jan Paul van Hecke",
+        "playerId": 6230049,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 31420,
+          "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+          "name": "Fulham"
+        },
+        "time": "21",
+        "type": "Goal",
+        "assist": "Antonee Robinson",
+        "player": "Rodrigo Muniz",
+        "playerId": 31412220,
+        "substituted": null,
+        "assistingPlayerId": 3147543
+      },
+      {
+        "team": {
+          "id": 31420,
+          "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+          "name": "Fulham"
+        },
+        "time": "32",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "David Affengruber",
+        "playerId": 20389194,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 40781,
+          "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+          "name": "Tottenham"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Jan Paul van Hecke",
+        "playerId": 6230049,
+        "substituted": "Marcos Senesi",
+        "assistingPlayerId": 1064364
+      },
+      {
+        "team": {
+          "id": 40781,
+          "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+          "name": "Tottenham"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Conor Gallagher",
+        "playerId": 10943646,
+        "substituted": "Lucas Bergvall",
+        "assistingPlayerId": 55918030
+      },
+      {
+        "team": {
+          "id": 40781,
+          "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+          "name": "Tottenham"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Pedro Porro",
+        "playerId": 7650713,
+        "substituted": "Mohammed Kudus",
+        "assistingPlayerId": 2561825
+      },
+      {
+        "team": {
+          "id": 40781,
+          "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+          "name": "Tottenham"
+        },
+        "time": "60",
+        "type": "Goal",
+        "assist": "Omar Marmoush",
+        "player": "Lucas Bergvall",
+        "playerId": 55918030,
+        "substituted": null,
+        "assistingPlayerId": 13133407
+      },
+      {
+        "team": {
+          "id": 31420,
+          "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+          "name": "Fulham"
+        },
+        "time": "64",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Alex Iwobi",
+        "playerId": 234409,
+        "substituted": "Cesar Palacios Perez",
+        "assistingPlayerId": 62195420
+      },
+      {
+        "team": {
+          "id": 31420,
+          "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+          "name": "Fulham"
+        },
+        "time": "71",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Josh King",
+        "playerId": 62679869,
+        "substituted": "Hugo Larsson",
+        "assistingPlayerId": 53950288
+      },
+      {
+        "team": {
+          "id": 31420,
+          "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+          "name": "Fulham"
+        },
+        "time": "71",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Rodrigo Muniz",
+        "playerId": 31412220,
+        "substituted": "Gonzalo García",
+        "assistingPlayerId": 54210625
+      },
+      {
+        "team": {
+          "id": 40781,
+          "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+          "name": "Tottenham"
+        },
+        "time": "73",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Destiny Udogie",
+        "playerId": 32850433,
+        "substituted": "Andrew Robertson",
+        "assistingPlayerId": 46683
+      },
+      {
+        "team": {
+          "id": 40781,
+          "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+          "name": "Tottenham"
+        },
+        "time": "84",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Omar Marmoush",
+        "playerId": 13133407,
+        "substituted": "Dejan Kulusevski",
+        "assistingPlayerId": 4900189
+      },
+      {
+        "team": {
+          "id": 31420,
+          "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+          "name": "Fulham"
+        },
+        "time": "84",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Ryan Sessegnon",
+        "playerId": 3064306,
+        "substituted": "Tom Cairney",
+        "assistingPlayerId": 3063179
+      },
+      {
+        "team": {
+          "id": 31420,
+          "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+          "name": "Fulham"
+        },
+        "time": "90+3",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Bernd Leno",
+        "playerId": 231672,
+        "substituted": null,
+        "assistingPlayerId": null
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-12-03T20:00:13.536Z",
+          "probabilities": {
+            "away": "22.45%",
+            "draw": "27.13%",
+            "home": "50.42%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-12-03T20:10:15.701Z",
+          "probabilities": {
+            "away": "22.80%",
+            "draw": "28.02%",
+            "home": "49.18%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-12-03T20:20:36.656Z",
+          "probabilities": {
+            "away": "25.25%",
+            "draw": "29.83%",
+            "home": "44.92%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fulham is most likely to win the game against Tottenham.",
+          "generatedAt": "2026-12-03T20:30:12.850Z",
+          "probabilities": {
+            "away": "39.79%",
+            "draw": "30.20%",
+            "home": "30.01%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fulham is most likely to win the game against Tottenham.",
+          "generatedAt": "2026-12-03T20:40:16.679Z",
+          "probabilities": {
+            "away": "48.45%",
+            "draw": "28.82%",
+            "home": "22.73%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fulham is most likely to win the game against Tottenham.",
+          "generatedAt": "2026-12-03T20:50:38.597Z",
+          "probabilities": {
+            "away": "50.79%",
+            "draw": "28.76%",
+            "home": "20.45%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fulham is most likely to win the game against Tottenham.",
+          "generatedAt": "2026-12-03T21:00:35.427Z",
+          "probabilities": {
+            "away": "48.36%",
+            "draw": "29.52%",
+            "home": "22.12%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fulham is most likely to win the game against Tottenham.",
+          "generatedAt": "2026-12-03T21:10:15.595Z",
+          "probabilities": {
+            "away": "55.03%",
+            "draw": "27.88%",
+            "home": "17.09%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-12-03T21:20:11.316Z",
+          "probabilities": {
+            "away": "25.42%",
+            "draw": "43.95%",
+            "home": "30.63%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-12-03T21:30:37.460Z",
+          "probabilities": {
+            "away": "18.07%",
+            "draw": "52.54%",
+            "home": "29.38%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-12-03T21:40:38.476Z",
+          "probabilities": {
+            "away": "14.90%",
+            "draw": "62.36%",
+            "home": "22.74%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-12-03T21:50:14.783Z",
+          "probabilities": {
+            "away": "5.34%",
+            "draw": "88.34%",
+            "home": "6.31%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-11-26T12:52:46.717Z",
+          "probabilities": {
+            "away": "23.50%",
+            "draw": "25.54%",
+            "home": "50.96%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-11-27T10:18:17.483Z",
+          "probabilities": {
+            "away": "23.41%",
+            "draw": "25.49%",
+            "home": "51.10%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-11-28T11:34:02.496Z",
+          "probabilities": {
+            "away": "23.39%",
+            "draw": "25.52%",
+            "home": "51.09%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-11-29T11:18:25.774Z",
+          "probabilities": {
+            "away": "23.37%",
+            "draw": "25.51%",
+            "home": "51.12%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-11-30T09:20:07.641Z",
+          "probabilities": {
+            "away": "20.69%",
+            "draw": "24.39%",
+            "home": "54.92%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-12-01T09:41:41.352Z",
+          "probabilities": {
+            "away": "20.66%",
+            "draw": "24.52%",
+            "home": "54.83%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-12-02T09:28:57.351Z",
+          "probabilities": {
+            "away": "20.67%",
+            "draw": "25.26%",
+            "home": "54.08%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Tottenham is most likely to win the game against Fulham.",
+          "generatedAt": "2026-12-03T10:31:26.334Z",
+          "probabilities": {
+            "away": "20.70%",
+            "draw": "25.58%",
+            "home": "53.72%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 40781,
+          "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+          "name": "Tottenham"
+        },
+        "statistics": [
+          {
+            "value": 0.49,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 0,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 94,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 8,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.37,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 2,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 17,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 264,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 315,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 21,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 36,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 17,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 10,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 100,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 87,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 6,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 10,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 16,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 27,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 11,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 15,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 27,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 9,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 18,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.08,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 69,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.57,
+            "displayName": "Possession"
+          },
+          {
+            "value": 1,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 5,
+            "displayName": "Corners"
+          },
+          {
+            "value": 3,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 493,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 8,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 7,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 562,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 3,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 15,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 1,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 31420,
+          "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+          "name": "Fulham"
+        },
+        "statistics": [
+          {
+            "value": 0.85,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 3,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 64,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 15,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.53,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 2,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 11,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 213,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 228,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 22,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 41,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 18,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 7,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 83,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 75,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 5,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 15,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 15,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 23,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 22,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 12,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 27,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 8,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 20,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.44,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 66,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.43,
+            "displayName": "Possession"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 1,
+            "displayName": "Corners"
+          },
+          {
+            "value": 5,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 364,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 0,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 6,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 430,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 8,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 2,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1325429880,
+    "round": "Regular Season - 13",
+    "date": "2026-12-03T20:00:00.000Z",
+    "country": {
+      "code": "GB-ENG",
+      "name": "England",
+      "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 31420,
+      "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+      "name": "Fulham",
+      "topPlayers": [
+        {
+          "name": "Rodrigo Muniz",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.29
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 70
+            }
+          ]
+        },
+        {
+          "name": "Shea Charles",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Kenny Tete",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 4
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "8'",
+          "outcome": "Missed",
+          "goalTarget": "Close Left And High",
+          "playerName": "Josh King"
+        },
+        {
+          "time": "21'",
+          "outcome": "Goal",
+          "goalTarget": "Low Centre",
+          "playerName": "Rodrigo Muniz"
+        },
+        {
+          "time": "29'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right",
+          "playerName": "Sander Berge"
+        },
+        {
+          "time": "42'",
+          "outcome": "Saved",
+          "goalTarget": "High Centre",
+          "playerName": "Ryan Sessegnon"
+        },
+        {
+          "time": "47'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Ryan Sessegnon"
+        },
+        {
+          "time": "47'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Alex Iwobi"
+        },
+        {
+          "time": "48'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Alex Iwobi"
+        },
+        {
+          "time": "59'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Ryan Sessegnon"
+        },
+        {
+          "time": "78'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Hugo Larsson"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 40781,
+      "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+      "name": "Tottenham",
+      "topPlayers": [
+        {
+          "name": "Omar Marmoush",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.08
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 83
+            }
+          ]
+        },
+        {
+          "name": "Lucas Bergvall",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.06
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "name": "Micky van de Ven",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 2
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "14'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Omar Marmoush"
+        },
+        {
+          "time": "24'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Sandro Tonali"
+        },
+        {
+          "time": "27'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Omar Marmoush"
+        },
+        {
+          "time": "33'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Pedro Porro"
+        },
+        {
+          "time": "34'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Omar Marmoush"
+        },
+        {
+          "time": "35'",
+          "outcome": "Missed",
+          "goalTarget": "Close High",
+          "playerName": "Jan Paul van Hecke"
+        },
+        {
+          "time": "45 + 2'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Mateus Fernandes"
+        },
+        {
+          "time": "53'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Sandro Tonali"
+        },
+        {
+          "time": "60'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Lucas Bergvall"
+        },
+        {
+          "time": "74'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Sandro Tonali"
+        },
+        {
+          "time": "79'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Right",
+          "playerName": "Lucá Williams-Barnett"
+        },
+        {
+          "time": "82'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Archie Gray"
+        }
+      ]
+    },
+    "league": {
+      "id": 33973,
+      "logo": "https://highlightly.net/soccer/images/leagues/33973.png",
+      "name": "Premier League",
+      "season": 2026
+    },
+    "news": [
+      {
+        "url": "https://www.dailymail.com/sport/football/article-16341843/Tottenham-vs-Fulham-Premier-League.html",
+        "image": "https://i.dailymail.com/1s/2026/12/03/21/112890425-0-image-m-131_1796333036993.jpg",
+        "title": "Tottenham vs Fulham - Premier League: Spurs held to disappointing draw as Bergvall equaliser saves Roberto De Zerbi's side",
+        "datePublished": "2026-12-03T23:02:15Z"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/afe0/live/29750920-ef64-11f1-99a1-253766e7ad8b.jpg",
+        "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+        "datePublished": "2026-12-03T22:46:44Z"
+      },
+      {
+        "url": "https://www.dailymail.com/sport/football/article-16341847/Tottenham-Fulham-Premier-League.html",
+        "image": "https://i.dailymail.com/1s/2026/12/03/21/112890695-0-image-m-20_1796335073984.jpg",
+        "title": "Reality bites for Spurs as Roberto De Zerbi's risky changes fail and unwanted record continues in Fulham draw that shows problems are not yet behind them, writes MATT BARLOW",
+        "datePublished": "2026-12-03T22:38:54Z"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9805/live/ba57b990-ef66-11f1-a094-5fdc692f3e33.jpg",
+        "title": "Bergvall rescues a point for Spurs against Fulham",
+        "datePublished": "2026-12-03T22:34:40Z"
+      },
+      {
+        "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573",
+        "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lucas-bergvall-tottenham_7423730.jpg?20261203212320",
+        "title": "Spurs miss Maddison in draw with Fulham",
+        "datePublished": "2026-12-03T21:59:00Z"
+      },
+      {
+        "url": "https://www.dailymail.com/sport/football/article-16343321/Celtic-forward-Callum-Osmand-vows-bounce-stronger-faces-lengthy-injury-lay-off.html",
+        "image": "https://i.dailymail.com/1s/2026/12/03/18/112887865-0-image-m-12_1796323847379.jpg",
+        "title": "Celtic forward Callum Osmand vows to bounce back stronger than ever as he faces up to another lengthy injury lay-off",
+        "datePublished": "2026-12-03T18:56:30Z"
+      },
+      {
+        "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-fulham-free-premier-league-2026-27",
+        "image": "https://cdn.mos.cms.futurecdn.net/mwuesfAtAQj3KF7AWNM6TV-1200-80.png",
+        "title": "Watch Tottenham Hotspur vs Fulham for FREE: Live streams",
+        "datePublished": "2026-12-03T17:00:00Z"
+      },
+      {
+        "url": "https://thehardtackle.com/reactions/roberto-de-zerbi-rules-out-january-loan-exit-for-dejan-kulusevski/",
+        "image": "https://media.thehardtackle.com/uploads/2019/03/GettyImages-1125442177.jpg",
+        "title": "Roberto De Zerbi rules out January loan exit for Dejan Kulusevski",
+        "datePublished": "2026-12-03T10:30:26Z"
+      }
+    ]
+  }
+]

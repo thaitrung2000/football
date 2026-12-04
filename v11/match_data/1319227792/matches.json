@@ -1,0 +1,1095 @@
+[
+  {
+    "venue": {
+      "city": "Cagliari",
+      "name": "Unipol Domus",
+      "country": "Italy",
+      "capacity": "16416"
+    },
+    "referee": {
+      "name": "Di Bello, Marco",
+      "nationality": "Italy"
+    },
+    "forecast": {
+      "status": "clear night",
+      "temperature": "10.22°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 416923,
+          "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+          "name": "AC Milan"
+        },
+        "time": "8",
+        "type": "Goal",
+        "assist": null,
+        "player": "Adrien Rabiot",
+        "playerId": 43946,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 417774,
+          "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+          "name": "Cagliari"
+        },
+        "time": "12",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Daniel Maldini",
+        "playerId": 21723240,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 417774,
+          "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+          "name": "Cagliari"
+        },
+        "time": "37",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Raphael Kofler",
+        "playerId": 60716152,
+        "substituted": "Alessandro Deiola",
+        "assistingPlayerId": 4920475
+      },
+      {
+        "team": {
+          "id": 416923,
+          "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+          "name": "AC Milan"
+        },
+        "time": "58",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Diego Moreira",
+        "playerId": 53944170,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 417774,
+          "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+          "name": "Cagliari"
+        },
+        "time": "58",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Alieu Fadera",
+        "playerId": 42455693,
+        "substituted": "Nicola Grandu",
+        "assistingPlayerId": 75462625
+      },
+      {
+        "team": {
+          "id": 417774,
+          "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+          "name": "Cagliari"
+        },
+        "time": "58",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Daniel Maldini",
+        "playerId": 21723240,
+        "substituted": "Yael Trepy",
+        "assistingPlayerId": 94042830
+      },
+      {
+        "team": {
+          "id": 416923,
+          "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+          "name": "AC Milan"
+        },
+        "time": "59",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Sankhoun Diawara",
+        "playerId": 75325614,
+        "substituted": "Fikayo Tomori",
+        "assistingPlayerId": 3092803
+      },
+      {
+        "team": {
+          "id": 416923,
+          "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+          "name": "AC Milan"
+        },
+        "time": "72",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Omari Hutchinson",
+        "playerId": 45793062,
+        "substituted": "Alphadjo Cissè",
+        "assistingPlayerId": 57815254
+      },
+      {
+        "team": {
+          "id": 417774,
+          "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+          "name": "Cagliari"
+        },
+        "time": "74",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Alessandro Romano",
+        "playerId": 63463617,
+        "substituted": "Jacopo Fazzini",
+        "assistingPlayerId": 54852854
+      },
+      {
+        "team": {
+          "id": 417774,
+          "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+          "name": "Cagliari"
+        },
+        "time": "74",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Zé Pedro",
+        "playerId": 6756358,
+        "substituted": "M'Bala Nzola",
+        "assistingPlayerId": 5042352
+      },
+      {
+        "team": {
+          "id": 417774,
+          "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+          "name": "Cagliari"
+        },
+        "time": "90+1",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Nicola Grandu",
+        "playerId": 75462625,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 416923,
+          "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+          "name": "AC Milan"
+        },
+        "time": "90+1",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Gonçalo Ramos",
+        "playerId": 6695339,
+        "substituted": "Pervis Estupinan",
+        "assistingPlayerId": 7523845
+      },
+      {
+        "team": {
+          "id": 416923,
+          "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+          "name": "AC Milan"
+        },
+        "time": "90+1",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Mario Gila",
+        "playerId": 26235426,
+        "substituted": "Filippo Terracciano",
+        "assistingPlayerId": 42580146
+      },
+      {
+        "team": {
+          "id": 416923,
+          "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+          "name": "AC Milan"
+        },
+        "time": "90+1",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Christian Pulisic",
+        "playerId": 2891,
+        "substituted": "Christian Comotto",
+        "assistingPlayerId": 72825284
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T19:50:18.815Z",
+          "probabilities": {
+            "away": "53.87%",
+            "draw": "25.93%",
+            "home": "20.20%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T20:00:21.134Z",
+          "probabilities": {
+            "away": "72.44%",
+            "draw": "18.43%",
+            "home": "9.13%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T20:10:40.432Z",
+          "probabilities": {
+            "away": "72.75%",
+            "draw": "18.65%",
+            "home": "8.61%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T20:20:40.307Z",
+          "probabilities": {
+            "away": "72.76%",
+            "draw": "19.02%",
+            "home": "8.22%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T20:30:19.774Z",
+          "probabilities": {
+            "away": "72.92%",
+            "draw": "19.39%",
+            "home": "7.69%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T20:40:21.952Z",
+          "probabilities": {
+            "away": "73.30%",
+            "draw": "19.42%",
+            "home": "7.28%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T20:50:41.025Z",
+          "probabilities": {
+            "away": "73.76%",
+            "draw": "19.29%",
+            "home": "6.96%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T21:00:44.856Z",
+          "probabilities": {
+            "away": "73.16%",
+            "draw": "20.46%",
+            "home": "6.38%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T21:10:17.145Z",
+          "probabilities": {
+            "away": "76.26%",
+            "draw": "19.01%",
+            "home": "4.73%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T21:20:14.825Z",
+          "probabilities": {
+            "away": "81.16%",
+            "draw": "16.30%",
+            "home": "2.54%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T21:30:39.060Z",
+          "probabilities": {
+            "away": "87.06%",
+            "draw": "11.85%",
+            "home": "1.10%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-23T09:55:24.071Z",
+          "probabilities": {
+            "away": "54.77%",
+            "draw": "24.87%",
+            "home": "20.36%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-24T12:29:33.264Z",
+          "probabilities": {
+            "away": "55.52%",
+            "draw": "24.60%",
+            "home": "19.88%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-25T11:04:32.467Z",
+          "probabilities": {
+            "away": "55.49%",
+            "draw": "24.63%",
+            "home": "19.88%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-26T12:43:35.134Z",
+          "probabilities": {
+            "away": "55.60%",
+            "draw": "24.80%",
+            "home": "19.60%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-27T10:07:48.433Z",
+          "probabilities": {
+            "away": "55.59%",
+            "draw": "24.86%",
+            "home": "19.55%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-28T11:22:21.858Z",
+          "probabilities": {
+            "away": "55.47%",
+            "draw": "24.99%",
+            "home": "19.54%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-29T11:03:28.097Z",
+          "probabilities": {
+            "away": "55.63%",
+            "draw": "24.78%",
+            "home": "19.59%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "AC Milan is most likely to win the game against Cagliari.",
+          "generatedAt": "2026-11-30T09:00:53.841Z",
+          "probabilities": {
+            "away": "53.70%",
+            "draw": "25.62%",
+            "home": "20.68%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 417774,
+          "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+          "name": "Cagliari"
+        },
+        "statistics": [
+          {
+            "value": 0.54,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 1,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 77,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 9,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.56,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 4,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 20,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 294,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 272,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 19,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 41,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 18,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 9,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 88,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 95,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 6,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 10,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 14,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 20,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 21,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 13,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 29,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 9,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 19,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.23,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 71,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.52,
+            "displayName": "Possession"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 2,
+            "displayName": "Corners"
+          },
+          {
+            "value": 1,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 475,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 7,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 3,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 8,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 546,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 3,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 9,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 2,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 416923,
+          "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+          "name": "AC Milan"
+        },
+        "statistics": [
+          {
+            "value": 1.11,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 3,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 82,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 9,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.7,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 2,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 13,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 230,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 287,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 22,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 49,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 19,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 9,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 98,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 85,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 7,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 10,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 9,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 15,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 19,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 16,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 29,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 11,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 19,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.29,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 70,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.48,
+            "displayName": "Possession"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 7,
+            "displayName": "Corners"
+          },
+          {
+            "value": 1,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 434,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 7,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 3,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 8,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 504,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 3,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 11,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 1,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 6,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1319227792,
+    "round": "Regular Season - 13",
+    "date": "2026-11-30T19:45:00.000Z",
+    "country": {
+      "code": "IT",
+      "name": "Italy",
+      "logo": "https://highlightly.net/soccer/images/countries/IT.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 416923,
+      "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+      "name": "AC Milan",
+      "topPlayers": [
+        {
+          "name": "Gonçalo Ramos",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.49
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Adrien Rabiot",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.1
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Mario Gila",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 1
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "8'",
+          "outcome": "Goal",
+          "goalTarget": "Low Centre",
+          "playerName": "Adrien Rabiot"
+        },
+        {
+          "time": "22'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Gonçalo Ramos"
+        },
+        {
+          "time": "26'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Gonçalo Ramos"
+        },
+        {
+          "time": "35'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Ardon Jashari"
+        },
+        {
+          "time": "36'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Omari Hutchinson"
+        },
+        {
+          "time": "45 + 2'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Ardon Jashari"
+        },
+        {
+          "time": "51'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Christian Pulisic"
+        },
+        {
+          "time": "57'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Diego Moreira"
+        },
+        {
+          "time": "70'",
+          "outcome": "Saved",
+          "goalTarget": "High Left",
+          "playerName": "Gonçalo Ramos"
+        },
+        {
+          "time": "75'",
+          "outcome": "Post",
+          "goalTarget": null,
+          "playerName": "Diego Moreira"
+        },
+        {
+          "time": "76'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Yunus Musah"
+        },
+        {
+          "time": "76'",
+          "outcome": "Missed",
+          "goalTarget": "High Right",
+          "playerName": "Alphadjo Cisse"
+        },
+        {
+          "time": "79'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Diego Moreira"
+        },
+        {
+          "time": "90 + 3'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Alphadjo Cisse"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 417774,
+      "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+      "name": "Cagliari",
+      "topPlayers": [
+        {
+          "name": "M'Bala Nzola",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 17
+            }
+          ]
+        },
+        {
+          "name": "Michel Adopo",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Juan Rodríguez",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 3
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "14'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right",
+          "playerName": "Paul Mendy"
+        },
+        {
+          "time": "20'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Adam Obert"
+        },
+        {
+          "time": "22'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Alieu Fadera"
+        },
+        {
+          "time": "29'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Daniel Maldini"
+        },
+        {
+          "time": "38'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Daniel Maldini"
+        },
+        {
+          "time": "45'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Adam Obert"
+        },
+        {
+          "time": "53'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Alessandro Deiola"
+        },
+        {
+          "time": "56'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Alessandro Deiola"
+        },
+        {
+          "time": "56'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right",
+          "playerName": "Paul Mendy"
+        },
+        {
+          "time": "61'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Paul Mendy"
+        },
+        {
+          "time": "68'",
+          "outcome": "Saved",
+          "goalTarget": "High Right",
+          "playerName": "Harry Winks"
+        },
+        {
+          "time": "80'",
+          "outcome": "Saved",
+          "goalTarget": "High Centre",
+          "playerName": "Paul Mendy"
+        },
+        {
+          "time": "89'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Yael Trepy"
+        }
+      ]
+    },
+    "league": {
+      "id": 115669,
+      "logo": "https://highlightly.net/soccer/images/leagues/115669.png",
+      "name": "Serie A",
+      "season": 2026
+    },
+    "news": [
+      {
+        "url": "https://football-italia.net/amorim-ramos-must-keep-it-simple-milan-rabiot/",
+        "image": "https://icdn.football-italia.net/wp-content/uploads/2026/11/Ruben-Amorim-hmm.jpg",
+        "title": "Amorim: ‘Ramos must keep it simple’ as Milan boss reveals Rabiot fitness concern",
+        "datePublished": "2026-11-30T22:35:00Z"
+      },
+      {
+        "url": "https://football-italia.net/serie-a-cagliari-milan-confirmed-line-ups/",
+        "image": "https://icdn.football-italia.net/wp-content/uploads/2026/01/Cagliari-Milan-net.jpg",
+        "title": "Serie A: Cagliari vs. Milan – Confirmed line-ups",
+        "datePublished": "2026-11-30T18:47:58Z"
+      }
+    ]
+  }
+]

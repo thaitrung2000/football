@@ -1,0 +1,1116 @@
+[
+  {
+    "venue": {
+      "city": "Sunderland",
+      "name": "Stadium of Light",
+      "country": "England",
+      "capacity": "48095"
+    },
+    "referee": {
+      "name": "Nikolov Kabakov, Georgi",
+      "nationality": "Bulgaria"
+    },
+    "forecast": {
+      "status": "cloudy",
+      "temperature": "3.36°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 635630,
+          "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+          "name": "Sunderland"
+        },
+        "time": "37",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Chris Rigg",
+        "playerId": 54611515,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 635630,
+          "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+          "name": "Sunderland"
+        },
+        "time": "39",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Omar Alderete",
+        "playerId": 993202,
+        "substituted": "Luke O'Nien",
+        "assistingPlayerId": 3205825
+      },
+      {
+        "team": {
+          "id": 635630,
+          "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+          "name": "Sunderland"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Trai Hume",
+        "playerId": 19178635,
+        "substituted": "Thomas Meunier",
+        "assistingPlayerId": 42658
+      },
+      {
+        "team": {
+          "id": 635630,
+          "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+          "name": "Sunderland"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Noah Sadiki",
+        "playerId": 58818445,
+        "substituted": "Jules Ahoka",
+        "assistingPlayerId": 106660722
+      },
+      {
+        "team": {
+          "id": 635630,
+          "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+          "name": "Sunderland"
+        },
+        "time": "47",
+        "type": "Goal",
+        "assist": "Enzo Le Fée",
+        "player": "Timur Tutierov",
+        "playerId": 64405467,
+        "substituted": null,
+        "assistingPlayerId": 3322872
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "time": "52",
+        "type": "Goal",
+        "assist": null,
+        "player": "Kamil Jóźwiak",
+        "playerId": 6530153,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 635630,
+          "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+          "name": "Sunderland"
+        },
+        "time": "65",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Enzo Le Fée",
+        "playerId": 3322872,
+        "substituted": "Chemsdine Talbi",
+        "assistingPlayerId": 54202253
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "time": "65",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Ferslev Anders Klynge",
+        "playerId": 42615566,
+        "substituted": "Jesús Imaz",
+        "assistingPlayerId": 6518239
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "time": "66",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Rodrigo Conceição",
+        "playerId": 6692280,
+        "substituted": "Norbert Wojtuszek",
+        "assistingPlayerId": 23936990
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "time": "67",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Eryk Kozlowski",
+        "playerId": 79126824,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "time": "77",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Kajetan·Szmyt",
+        "playerId": 6578292,
+        "substituted": "Jeremy Agbonifo",
+        "assistingPlayerId": 62283326
+      },
+      {
+        "team": {
+          "id": 635630,
+          "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+          "name": "Sunderland"
+        },
+        "time": "77",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Timur Tutierov",
+        "playerId": 64405467,
+        "substituted": "Wilson Isidor",
+        "assistingPlayerId": 13538161
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "time": "81",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Jeremy Agbonifo",
+        "playerId": 62283326,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "time": "87",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Eryk Kozlowski",
+        "playerId": 79126824,
+        "substituted": "Sergio Lozano",
+        "assistingPlayerId": 29326304
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "time": "87",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Kamil Jóźwiak",
+        "playerId": 6530153,
+        "substituted": "Ousmane Sow",
+        "assistingPlayerId": 63560378
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T20:11:31.400Z",
+          "probabilities": {
+            "away": "8.33%",
+            "draw": "18.22%",
+            "home": "73.45%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T20:21:19.443Z",
+          "probabilities": {
+            "away": "8.81%",
+            "draw": "20.44%",
+            "home": "70.75%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T20:30:57.596Z",
+          "probabilities": {
+            "away": "9.24%",
+            "draw": "22.67%",
+            "home": "68.09%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T20:41:11.731Z",
+          "probabilities": {
+            "away": "10.74%",
+            "draw": "26.53%",
+            "home": "62.73%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T20:51:17.286Z",
+          "probabilities": {
+            "away": "10.30%",
+            "draw": "29.12%",
+            "home": "60.58%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T21:00:55.922Z",
+          "probabilities": {
+            "away": "10.60%",
+            "draw": "29.44%",
+            "home": "59.96%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T21:10:57.501Z",
+          "probabilities": {
+            "away": "3.03%",
+            "draw": "12.97%",
+            "home": "84.00%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T21:21:17.051Z",
+          "probabilities": {
+            "away": "9.45%",
+            "draw": "39.10%",
+            "home": "51.44%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-11-26T21:31:18.799Z",
+          "probabilities": {
+            "away": "10.37%",
+            "draw": "48.25%",
+            "home": "41.38%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-11-26T21:41:04.179Z",
+          "probabilities": {
+            "away": "8.26%",
+            "draw": "60.08%",
+            "home": "31.66%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-11-26T21:51:04.111Z",
+          "probabilities": {
+            "away": "3.57%",
+            "draw": "87.71%",
+            "home": "8.72%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-19T10:36:45.729Z",
+          "probabilities": {
+            "away": "9.09%",
+            "draw": "16.54%",
+            "home": "74.37%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-21T12:09:37.499Z",
+          "probabilities": {
+            "away": "8.92%",
+            "draw": "16.39%",
+            "home": "74.69%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-22T11:10:36.345Z",
+          "probabilities": {
+            "away": "9.03%",
+            "draw": "16.36%",
+            "home": "74.61%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-23T09:17:48.192Z",
+          "probabilities": {
+            "away": "8.87%",
+            "draw": "16.40%",
+            "home": "74.73%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-24T11:46:39.239Z",
+          "probabilities": {
+            "away": "8.24%",
+            "draw": "15.72%",
+            "home": "76.04%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-25T10:14:16.037Z",
+          "probabilities": {
+            "away": "7.87%",
+            "draw": "15.31%",
+            "home": "76.83%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Sunderland is most likely to win the game against Jagiellonia.",
+          "generatedAt": "2026-11-26T11:40:16.152Z",
+          "probabilities": {
+            "away": "8.12%",
+            "draw": "15.69%",
+            "home": "76.19%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 635630,
+          "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+          "name": "Sunderland"
+        },
+        "statistics": [
+          {
+            "value": 2.15,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 3,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 102,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 9,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.95,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 3,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 17,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 173,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 279,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 19,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 60,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 21,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 10,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 99,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 77,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 5,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 6,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 9,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 15,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 30,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 22,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 48,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 13,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 22,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.44,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 99,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.5,
+            "displayName": "Possession"
+          },
+          {
+            "value": 7,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 8,
+            "displayName": "Corners"
+          },
+          {
+            "value": 0,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 336,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 4,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 10,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 435,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 4,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 15,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 1,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 6,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 286720,
+          "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+          "name": "Jagiellonia"
+        },
+        "statistics": [
+          {
+            "value": 1.94,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 2,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 91,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 14,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.62,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 4,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 15,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 223,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 229,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 26,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 67,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 17,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 7,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 72,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 79,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 3,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 12,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 9,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 14,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 31,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 26,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 48,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 10,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 23,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.42,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 107,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.5,
+            "displayName": "Possession"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 3,
+            "displayName": "Corners"
+          },
+          {
+            "value": 1,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 330,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 3,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 8,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 437,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 5,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 11,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 2,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1392528677,
+    "round": "League Stage - 5",
+    "date": "2026-11-26T20:00:00.000Z",
+    "country": {
+      "code": "World",
+      "name": "World",
+      "logo": "https://highlightly.net/soccer/images/countries/World.png"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 286720,
+      "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+      "name": "Jagiellonia",
+      "topPlayers": [
+        {
+          "name": "Nik Prelec",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.06
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Kamil Jozwiak",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 1.1
+            },
+            {
+              "name": "Shots On Target",
+              "value": 2
+            },
+            {
+              "name": "Minutes",
+              "value": 86
+            }
+          ]
+        },
+        {
+          "name": "Norbert Wojtuszek",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 1
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 25
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "8'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right",
+          "playerName": "Bernardo Vital"
+        },
+        {
+          "time": "12'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Kajetan Szmyt"
+        },
+        {
+          "time": "16'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Right",
+          "playerName": "Nik Prelec"
+        },
+        {
+          "time": "40'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Anders Klynge"
+        },
+        {
+          "time": "40'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Eryk Kozlowski"
+        },
+        {
+          "time": "42'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Kajetan Szmyt"
+        },
+        {
+          "time": "52'",
+          "outcome": "Goal",
+          "goalTarget": "Low Centre",
+          "playerName": "Kamil Jozwiak"
+        },
+        {
+          "time": "60'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Kamil Jozwiak"
+        },
+        {
+          "time": "61'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right",
+          "playerName": "Nik Prelec"
+        },
+        {
+          "time": "79'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Jesús Imaz"
+        },
+        {
+          "time": "90 + 1'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Jeremy Agbonifo"
+        },
+        {
+          "time": "90 + 3'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Jeremy Agbonifo"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 635630,
+      "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+      "name": "Sunderland",
+      "topPlayers": [
+        {
+          "name": "Timur Tuterov",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 1.1
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 76
+            }
+          ]
+        },
+        {
+          "name": "Enzo Le Fee",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.05
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 64
+            }
+          ]
+        },
+        {
+          "name": "Kevin Danso",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 0
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "1'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Chris Rigg"
+        },
+        {
+          "time": "6'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Enzo Le Fee"
+        },
+        {
+          "time": "14'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right",
+          "playerName": "Timur Tuterov"
+        },
+        {
+          "time": "18'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Malick Fofana"
+        },
+        {
+          "time": "29'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Trai Hume"
+        },
+        {
+          "time": "30'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Nilson Angulo"
+        },
+        {
+          "time": "30'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Reinildo Mandava"
+        },
+        {
+          "time": "45 + 2'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Trai Hume"
+        },
+        {
+          "time": "47'",
+          "outcome": "Goal",
+          "goalTarget": "Low Centre",
+          "playerName": "Timur Tuterov"
+        },
+        {
+          "time": "66'",
+          "outcome": "Saved",
+          "goalTarget": "High Left",
+          "playerName": "Malick Fofana"
+        },
+        {
+          "time": "74'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Thomas Meunier"
+        },
+        {
+          "time": "76'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Chris Rigg"
+        },
+        {
+          "time": "81'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Wilson Isidor"
+        },
+        {
+          "time": "81'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Jules Ahoka"
+        },
+        {
+          "time": "82'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Nilson Angulo"
+        },
+        {
+          "time": "90 + 1'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Reinildo Mandava"
+        }
+      ]
+    },
+    "league": {
+      "id": 3337,
+      "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+      "name": "UEFA Europa League",
+      "season": 2026
+    },
+    "news": [
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/cr9309kx91gpo",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2ede/live/e8086450-e9e6-11f1-ab41-f1f84c0c758a.jpg",
+        "title": "Analysis: Familiar frustrations for Black Cats",
+        "datePublished": "2026-11-26T22:16:57Z"
+      },
+      {
+        "url": "https://www.dailymail.com/sport/football/article-16325217/marseille-levski-sofia-besiktas-sunderland-europe.html",
+        "image": "https://i.dailymail.com/1s/2026/11/26/22/112752035-0-image-m-55_1795730448599.jpg",
+        "title": "Europa Fight League! Marseille hooligans descend on Levski Sofia end after 'Nazi salute' - while Besiktas match is SUSPENDED due to pro-Palestine propaganda... and away fans infiltrate Sunderland",
+        "datePublished": "2026-11-26T21:06:54Z"
+      },
+      {
+        "url": "https://www.skysports.com/football/sunderland-vs-jagiellonia-bialystok/report/577827",
+        "image": "https://e1.365dm.com/26/11/1920x1080/skysports-timur-tutierov-sunderland_7417480.jpg?20261126220852",
+        "title": "Sunderland held by Jagiellonia as banned travelling fans ejected",
+        "datePublished": "2026-11-26T09:48:00Z"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw99zxvyzj04o",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c5c7/live/e5a471f0-c2fd-11f1-b8c6-6d610e41a5d9.jpg",
+        "title": "The Portuguese second-tier team hosting Celtic in Europe",
+        "datePublished": "2026-11-26T07:26:12Z"
+      }
+    ]
+  }
+]

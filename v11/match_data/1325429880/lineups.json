@@ -1,0 +1,282 @@
+{
+  "homeTeam": {
+    "formation": "4-3-1-2",
+    "substitutes": [
+      {
+        "name": "R. Bentancur",
+        "number": 30,
+        "position": "Midfielder",
+        "id": 139097
+      },
+      {
+        "name": "M. Senesi",
+        "number": 5,
+        "position": "Defender",
+        "id": 1064364
+      },
+      {
+        "name": "A. Robertson",
+        "number": 3,
+        "position": "Defender",
+        "id": 46683
+      },
+      {
+        "name": "T. Adarabioyo",
+        "number": 4,
+        "position": "Defender",
+        "id": 3082499
+      },
+      {
+        "name": "M. Dúbravka",
+        "number": 39,
+        "position": "Goalkeeper",
+        "id": 3040800
+      },
+      {
+        "name": "L. Bergvall",
+        "number": 15,
+        "position": "Midfielder",
+        "id": 55918030
+      },
+      {
+        "name": "M. Kudus",
+        "number": 20,
+        "position": "Midfielder",
+        "id": 2561825
+      },
+      {
+        "name": "D. Kulusevski",
+        "number": 21,
+        "position": "Midfielder",
+        "id": 4900189
+      },
+      {
+        "name": "D. Solanke",
+        "number": 19,
+        "position": "Forward",
+        "id": 3040317
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "A. Kinský",
+          "number": 31,
+          "position": "Goalkeeper",
+          "id": 42798140
+        }
+      ],
+      [
+        {
+          "name": "D. Udogie",
+          "number": 13,
+          "position": "Defender",
+          "id": 32850433
+        },
+        {
+          "name": "M. van de Ven",
+          "number": 37,
+          "position": "Defender",
+          "id": 24608843
+        },
+        {
+          "name": "J. van Hecke",
+          "number": 6,
+          "position": "Defender",
+          "id": 6230049
+        },
+        {
+          "name": "Pedro Porro",
+          "number": 23,
+          "position": "Defender",
+          "id": 7650713
+        }
+      ],
+      [
+        {
+          "name": "Mateus Fernandes",
+          "number": 18,
+          "position": "Midfielder",
+          "id": 54190339
+        },
+        {
+          "name": "S. Tonali",
+          "number": 16,
+          "position": "Midfielder",
+          "id": 5014660
+        },
+        {
+          "name": "A. Gray",
+          "number": 14,
+          "position": "Midfielder",
+          "id": 52822483
+        }
+      ],
+      [
+        {
+          "name": "C. Gallagher",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 10943646
+        }
+      ],
+      [
+        {
+          "name": "L. Williams-Barnett",
+          "number": 68,
+          "position": "Forward",
+          "id": 74915064
+        },
+        {
+          "name": "Omar Marmoush",
+          "number": 22,
+          "position": "Forward",
+          "id": 13133407
+        }
+      ]
+    ],
+    "id": 40781,
+    "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+    "name": "Tottenham"
+  },
+  "awayTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "César Palacios",
+        "number": 8,
+        "position": "Midfielder",
+        "id": 62195420
+      },
+      {
+        "name": "Manuel Ángel",
+        "number": 20,
+        "position": "Midfielder",
+        "id": 50420041
+      },
+      {
+        "name": "H. Larsson",
+        "number": 15,
+        "position": "Midfielder",
+        "id": 53950288
+      },
+      {
+        "name": "T. Cairney",
+        "number": 10,
+        "position": "Midfielder",
+        "id": 3063179
+      },
+      {
+        "name": "Jorge Cuenca",
+        "number": 4,
+        "position": "Defender",
+        "id": 21245
+      },
+      {
+        "name": "T. Castagne",
+        "number": 21,
+        "position": "Defender",
+        "id": 470274
+      },
+      {
+        "name": "Gonzalo García",
+        "number": 7,
+        "position": "Forward",
+        "id": 54210625
+      },
+      {
+        "name": "Dino Kaiser",
+        "number": 37,
+        "position": "Goalkeeper",
+        "id": null
+      },
+      {
+        "name": "M. Zepa",
+        "number": 35,
+        "position": "Forward",
+        "id": 89753307
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "B. Leno",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 231672
+        }
+      ],
+      [
+        {
+          "name": "A. Robinson",
+          "number": 33,
+          "position": "Defender",
+          "id": 3147543
+        },
+        {
+          "name": "C. Bassey",
+          "number": 3,
+          "position": "Defender",
+          "id": 24627841
+        },
+        {
+          "name": "D. Affengruber",
+          "number": 22,
+          "position": "Defender",
+          "id": 20389194
+        },
+        {
+          "name": "K. Tete",
+          "number": 2,
+          "position": "Defender",
+          "id": 105931
+        }
+      ],
+      [
+        {
+          "name": "S. Charles",
+          "number": 19,
+          "position": "Midfielder",
+          "id": 45781470
+        },
+        {
+          "name": "S. Berge",
+          "number": 16,
+          "position": "Midfielder",
+          "id": 311528
+        }
+      ],
+      [
+        {
+          "name": "A. Iwobi",
+          "number": 17,
+          "position": "Midfielder",
+          "id": 234409
+        },
+        {
+          "name": "Joshua King",
+          "number": 24,
+          "position": "Midfielder",
+          "id": 62679869
+        },
+        {
+          "name": "R. Sessegnon",
+          "number": 30,
+          "position": "Midfielder",
+          "id": 3064306
+        }
+      ],
+      [
+        {
+          "name": "Rodrigo Muniz",
+          "number": 9,
+          "position": "Forward",
+          "id": 31412220
+        }
+      ]
+    ],
+    "id": 31420,
+    "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+    "name": "Fulham"
+  }
+}

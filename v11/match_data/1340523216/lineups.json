@@ -1,0 +1,280 @@
+{
+  "homeTeam": {
+    "formation": "3-5-2",
+    "substitutes": [
+      {
+        "name": "F. Asllani",
+        "number": 11,
+        "position": "Forward",
+        "id": 32602815
+      },
+      {
+        "name": "Natnael Abraha",
+        "number": 29,
+        "position": "Defender",
+        "id": 102669210
+      },
+      {
+        "name": "A. Hložek",
+        "number": 10,
+        "position": "Forward",
+        "id": 10629213
+      },
+      {
+        "name": "Cajetan Benjamin Lenz",
+        "number": 32,
+        "position": "Midfielder",
+        "id": 67441122
+      },
+      {
+        "name": "K. Gjasula",
+        "number": 52,
+        "position": "Midfielder",
+        "id": 3996657
+      },
+      {
+        "name": "Bernardo",
+        "number": 13,
+        "position": "Defender",
+        "id": 3053358
+      },
+      {
+        "name": "V. Lässig",
+        "number": 47,
+        "position": "Defender",
+        "id": 32679290
+      },
+      {
+        "name": "Max Moerstedt",
+        "number": 9,
+        "position": "Forward",
+        "id": 62463807
+      },
+      {
+        "name": "L. Philipp",
+        "number": 37,
+        "position": "Goalkeeper",
+        "id": 26253780
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "O. Baumann",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 113176
+        }
+      ],
+      [
+        {
+          "name": "M. Rots",
+          "number": 39,
+          "position": "Defender",
+          "id": 65825487
+        },
+        {
+          "name": "K. Machida",
+          "number": 28,
+          "position": "Defender",
+          "id": 5323941
+        },
+        {
+          "name": "V. Coufal",
+          "number": 34,
+          "position": "Defender",
+          "id": 198345
+        }
+      ],
+      [
+        {
+          "name": "A. Daghim",
+          "number": 14,
+          "position": "Midfielder",
+          "id": 58372958
+        },
+        {
+          "name": "A. Prass",
+          "number": 22,
+          "position": "Midfielder",
+          "id": 1179801
+        },
+        {
+          "name": "L. Avdullahu",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 62884500
+        },
+        {
+          "name": "P. Wimmer",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 20389516
+        },
+        {
+          "name": "B. Conté",
+          "number": 20,
+          "position": "Midfielder",
+          "id": 45064859
+        }
+      ],
+      [
+        {
+          "name": "A. Kramarić",
+          "number": 27,
+          "position": "Forward",
+          "id": 117040
+        },
+        {
+          "name": "T. Lemperle",
+          "number": 19,
+          "position": "Forward",
+          "id": 32689594
+        }
+      ]
+    ],
+    "id": 142901,
+    "logo": "https://highlightly.net/soccer/images/teams/142901.png",
+    "name": "1899 Hoffenheim"
+  },
+  "awayTeam": {
+    "formation": "3-4-2-1",
+    "substitutes": [
+      {
+        "name": "Loris Husic",
+        "number": 38,
+        "position": "Midfielder",
+        "id": null
+      },
+      {
+        "name": "A. Ibrahimović",
+        "number": 21,
+        "position": "Midfielder",
+        "id": 52791571
+      },
+      {
+        "name": "M. Kömür",
+        "number": 10,
+        "position": "Midfielder",
+        "id": 56171122
+      },
+      {
+        "name": "N. Labrović",
+        "number": 22,
+        "position": "Goalkeeper",
+        "id": 2343187
+      },
+      {
+        "name": "U. Ogundu",
+        "number": 39,
+        "position": "Forward",
+        "id": 80418849
+      },
+      {
+        "name": "Rodrigo Ribeiro",
+        "number": 9,
+        "position": "Forward",
+        "id": 55004355
+      },
+      {
+        "name": "T. Schnitzer",
+        "number": 37,
+        "position": "Midfielder",
+        "id": 94293185
+      },
+      {
+        "name": "Seol Young-Woo",
+        "number": 7,
+        "position": "Defender",
+        "id": 31875739
+      },
+      {
+        "name": "K. Suso",
+        "number": 8,
+        "position": "Midfielder",
+        "id": 55248753
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "F. Dahmen",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 4170537
+        }
+      ],
+      [
+        {
+          "name": "C. Brackelmann",
+          "number": 2,
+          "position": "Defender",
+          "id": 28723037
+        },
+        {
+          "name": "Y. Keitel",
+          "number": 14,
+          "position": "Defender",
+          "id": 28673127
+        },
+        {
+          "name": "Abdulay Bah",
+          "number": 35,
+          "position": "Defender",
+          "id": 72371103
+        }
+      ],
+      [
+        {
+          "name": "Hennes Behrens",
+          "number": 16,
+          "position": "Midfielder",
+          "id": 56856177
+        },
+        {
+          "name": "F. Rieder",
+          "number": 32,
+          "position": "Midfielder",
+          "id": 26248306
+        },
+        {
+          "name": "R. Fellhauer",
+          "number": 19,
+          "position": "Midfielder",
+          "id": 23156945
+        },
+        {
+          "name": "M. Wolf",
+          "number": 27,
+          "position": "Midfielder",
+          "id": 4340
+        }
+      ],
+      [
+        {
+          "name": "A. Claude-Maurice",
+          "number": 20,
+          "position": "Midfielder",
+          "id": 3322228
+        },
+        {
+          "name": "A. Kade",
+          "number": 30,
+          "position": "Midfielder",
+          "id": 45079027
+        }
+      ],
+      [
+        {
+          "name": "M. Gregoritsch",
+          "number": 11,
+          "position": "Forward",
+          "id": 4072971
+        }
+      ]
+    ],
+    "id": 145454,
+    "logo": "https://highlightly.net/soccer/images/teams/145454.png",
+    "name": "FC Augsburg"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1319227792,
+  "round": "Regular Season - 13",
+  "date": "2026-11-30T19:45:00.000Z",
+  "country": {
+    "code": "IT",
+    "name": "Italy",
+    "logo": "https://highlightly.net/soccer/images/countries/IT.svg"
+  },
+  "state": {
+    "clock": 90,
+    "score": {
+      "current": "0 - 1",
+      "penalties": null
+    },
+    "description": "Finished"
+  },
+  "awayTeam": {
+    "id": 416923,
+    "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+    "name": "AC Milan"
+  },
+  "homeTeam": {
+    "id": 417774,
+    "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+    "name": "Cagliari"
+  },
+  "league": {
+    "id": 115669,
+    "logo": "https://highlightly.net/soccer/images/leagues/115669.png",
+    "name": "Serie A",
+    "season": 2026
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "homeTeam": {
+    "formation": "3-4-3",
+    "substitutes": [
+      {
+        "name": "M. Tuka",
+        "number": 42,
+        "position": "Defender",
+        "id": 99822086
+      },
+      {
+        "name": "S. Acquah",
+        "number": 15,
+        "position": "Defender",
+        "id": 80314360
+      },
+      {
+        "name": "P. Amoako",
+        "number": 10,
+        "position": "Forward",
+        "id": 82684924
+      },
+      {
+        "name": "V. Berthelsen",
+        "number": 29,
+        "position": "Midfielder",
+        "id": 80314199
+      },
+      {
+        "name": "M. Brink",
+        "number": 6,
+        "position": "Midfielder",
+        "id": 2547979
+      },
+      {
+        "name": "J. Busk",
+        "number": 16,
+        "position": "Goalkeeper",
+        "id": 3998750
+      },
+      {
+        "name": "C. Eriksson",
+        "number": 22,
+        "position": "Goalkeeper",
+        "id": 7681464
+      },
+      {
+        "name": "M. Heyde",
+        "number": 21,
+        "position": "Midfielder",
+        "id": 71551613
+      },
+      {
+        "name": "R. Norheim",
+        "number": 23,
+        "position": "Defender",
+        "id": 44846865
+      },
+      {
+        "name": "H. Boe Rasmussen",
+        "number": 40,
+        "position": "Midfielder",
+        "id": 82620202
+      },
+      {
+        "name": "V. Rutkjaer",
+        "number": 35,
+        "position": "Defender",
+        "id": 88687809
+      },
+      {
+        "name": "W. Faber",
+        "number": 49,
+        "position": "Forward",
+        "id": 107499854
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "A. Hansen",
+          "number": 13,
+          "position": "Goalkeeper",
+          "id": 2593059
+        }
+      ],
+      [
+        {
+          "name": "Noah Markmann",
+          "number": 4,
+          "position": "Defender",
+          "id": 68558784
+        },
+        {
+          "name": "V. Nelsson",
+          "number": 25,
+          "position": "Defender",
+          "id": 2561986
+        },
+        {
+          "name": "P. Ankersen",
+          "number": 2,
+          "position": "Defender",
+          "id": 206717
+        }
+      ],
+      [
+        {
+          "name": "J. LÃ¤hteenmÃ¤ki",
+          "number": 5,
+          "position": "Midfielder",
+          "id": 58188935
+        },
+        {
+          "name": "N. Røjkjær",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 2570841
+        },
+        {
+          "name": "Justin Janssen",
+          "number": 18,
+          "position": "Midfielder",
+          "id": 76538588
+        },
+        {
+          "name": "M. Walker",
+          "number": 28,
+          "position": "Midfielder",
+          "id": 80314038
+        }
+      ],
+      [
+        {
+          "name": "Ibrahim Adel",
+          "number": 14,
+          "position": "Forward",
+          "id": 11356289
+        },
+        {
+          "name": "A. Lind",
+          "number": 11,
+          "position": "Forward",
+          "id": 29138256
+        },
+        {
+          "name": "Lamine Sadio",
+          "number": 37,
+          "position": "Forward",
+          "id": 101611279
+        }
+      ]
+    ],
+    "id": 339482,
+    "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+    "name": "FC Nordsjaelland"
+  },
+  "awayTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "E. Palmer-Brown",
+        "number": 14,
+        "position": "Defender",
+        "id": 6229566
+      },
+      {
+        "name": "V. Taborda",
+        "number": 20,
+        "position": "Forward",
+        "id": 52129539
+      },
+      {
+        "name": "I. Louza",
+        "number": 26,
+        "position": "Midfielder",
+        "id": 3397254
+      },
+      {
+        "name": "V. Kristiansen",
+        "number": 34,
+        "position": "Defender",
+        "id": 25552464
+      },
+      {
+        "name": "K. Kotsaris",
+        "number": 70,
+        "position": "Goalkeeper",
+        "id": 4303845
+      },
+      {
+        "name": "L. García",
+        "number": 99,
+        "position": "Forward",
+        "id": 14982653
+      },
+      {
+        "name": "C. Dessers",
+        "number": 9,
+        "position": "Forward",
+        "id": 5987100
+      },
+      {
+        "name": "Pedro Chirivella",
+        "number": 4,
+        "position": "Midfielder",
+        "id": 15081185
+      },
+      {
+        "name": "S. Terzis",
+        "number": 47,
+        "position": "Forward",
+        "id": null
+      },
+      {
+        "name": "S. Kontouris",
+        "number": 18,
+        "position": "Midfielder",
+        "id": 72386237
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "Iñaki Peña",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 20440
+        }
+      ],
+      [
+        {
+          "name": "D. Calabria",
+          "number": 2,
+          "position": "Defender",
+          "id": 262101
+        },
+        {
+          "name": "R. van Drongelen",
+          "number": 55,
+          "position": "Defender",
+          "id": 4004707
+        },
+        {
+          "name": "Georgios Marios Katris",
+          "number": 3,
+          "position": "Defender",
+          "id": 63201670
+        },
+        {
+          "name": "T. Tsapras",
+          "number": 19,
+          "position": "Defender",
+          "id": 32890844
+        }
+      ],
+      [
+        {
+          "name": "K. Kangwa",
+          "number": 42,
+          "position": "Midfielder",
+          "id": 19711062
+        },
+        {
+          "name": "E. Camara",
+          "number": 22,
+          "position": "Midfielder",
+          "id": 47839533
+        }
+      ],
+      [
+        {
+          "name": "F. Pellistri",
+          "number": 28,
+          "position": "Midfielder",
+          "id": 11282712
+        },
+        {
+          "name": "Adriano Jagušić",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 68807207
+        },
+        {
+          "name": "A. Tetteh",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 55209952
+        }
+      ],
+      [
+        {
+          "name": "E. Rastoder",
+          "number": 74,
+          "position": "Forward",
+          "id": 44741410
+        }
+      ]
+    ],
+    "id": 525851,
+    "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+    "name": "Panathinaikos"
+  }
+}

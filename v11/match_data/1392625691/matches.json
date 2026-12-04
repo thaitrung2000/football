@@ -1,0 +1,1151 @@
+[
+  {
+    "venue": {
+      "city": "Farum",
+      "name": "Right to Dream Park",
+      "country": "Denmark",
+      "capacity": "10300"
+    },
+    "referee": {
+      "name": "Weinberger, Julian",
+      "nationality": "Austria"
+    },
+    "forecast": {
+      "status": "cloudy",
+      "temperature": "-0.45°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "36",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Adriano Jagusic",
+        "playerId": 68807207,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "45",
+        "type": "Goal",
+        "assist": "Elmin Rastoder",
+        "player": "Adriano Jagusic",
+        "playerId": 68807207,
+        "substituted": null,
+        "assistingPlayerId": 44741410
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Markus Walker",
+        "playerId": 80314038,
+        "substituted": "Mark Brink",
+        "assistingPlayerId": 2547979
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Lamine Sadio",
+        "playerId": 101611279,
+        "substituted": "Hjalte Rasmussen",
+        "assistingPlayerId": 82620202
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "55",
+        "type": "Goal",
+        "assist": "Adriano Jagusic",
+        "player": "Elmin Rastoder",
+        "playerId": 44741410,
+        "substituted": null,
+        "assistingPlayerId": 68807207
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "61",
+        "type": "Goal",
+        "assist": "Ibrahim Adel",
+        "player": "Alexander Lind",
+        "playerId": 29138256,
+        "substituted": null,
+        "assistingPlayerId": 11356289
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "63",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Andrews Tetteh",
+        "playerId": 55209952,
+        "substituted": "Levi García",
+        "assistingPlayerId": 14982653
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "63",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Adriano Jagusic",
+        "playerId": 68807207,
+        "substituted": "Vicente Taborda",
+        "assistingPlayerId": 52129539
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "63",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Kings Kangwa",
+        "playerId": 19711062,
+        "substituted": "Imrân Louza",
+        "assistingPlayerId": 3397254
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "71",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Nicklas Rojkjaer",
+        "playerId": 2570841,
+        "substituted": "Runar Robinsonn Norheim",
+        "assistingPlayerId": 44846865
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "75",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Justin Janssen",
+        "playerId": 76538588,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "75",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Facundo Pellistri",
+        "playerId": 11282712,
+        "substituted": "Victor Kristiansen",
+        "assistingPlayerId": 25552464
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "78",
+        "type": "Own Goal",
+        "assist": null,
+        "player": "Victor Kristiansen",
+        "playerId": 25552464,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "80",
+        "type": "Goal",
+        "assist": "Hjalte Rasmussen",
+        "player": "Alexander Lind",
+        "playerId": 29138256,
+        "substituted": null,
+        "assistingPlayerId": 82620202
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "81",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Triantafyllos Tsapras",
+        "playerId": 32890844,
+        "substituted": "Cyriel Dessers",
+        "assistingPlayerId": 5987100
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "82",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Hjalte Rasmussen",
+        "playerId": 82620202,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "time": "90+1",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Ibrahim Adel",
+        "playerId": 11356289,
+        "substituted": "Malte Heyde",
+        "assistingPlayerId": 71551613
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "time": "90+2",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Vicente Taborda",
+        "playerId": 52129539,
+        "substituted": null,
+        "assistingPlayerId": null
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Nordsjaelland is most likely to win the game against Panathinaikos.",
+          "generatedAt": "2026-11-26T20:11:46.029Z",
+          "probabilities": {
+            "away": "31.67%",
+            "draw": "27.01%",
+            "home": "41.32%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Nordsjaelland is most likely to win the game against Panathinaikos.",
+          "generatedAt": "2026-11-26T20:21:35.568Z",
+          "probabilities": {
+            "away": "31.24%",
+            "draw": "28.48%",
+            "home": "40.27%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Nordsjaelland is most likely to win the game against Panathinaikos.",
+          "generatedAt": "2026-11-26T20:31:21.259Z",
+          "probabilities": {
+            "away": "30.57%",
+            "draw": "29.88%",
+            "home": "39.55%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Nordsjaelland is most likely to win the game against Panathinaikos.",
+          "generatedAt": "2026-11-26T20:41:31.185Z",
+          "probabilities": {
+            "away": "30.43%",
+            "draw": "32.25%",
+            "home": "37.32%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-26T20:51:32.052Z",
+          "probabilities": {
+            "away": "57.20%",
+            "draw": "26.20%",
+            "home": "16.59%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-26T21:01:11.353Z",
+          "probabilities": {
+            "away": "57.02%",
+            "draw": "26.31%",
+            "home": "16.67%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-26T21:11:13.394Z",
+          "probabilities": {
+            "away": "58.17%",
+            "draw": "26.53%",
+            "home": "15.30%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-26T21:21:34.972Z",
+          "probabilities": {
+            "away": "62.76%",
+            "draw": "25.89%",
+            "home": "11.34%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-26T21:31:33.401Z",
+          "probabilities": {
+            "away": "69.21%",
+            "draw": "23.68%",
+            "home": "7.11%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Nordsjaelland is most likely to win the game against Panathinaikos.",
+          "generatedAt": "2026-11-26T21:41:22.910Z",
+          "probabilities": {
+            "away": "4.69%",
+            "draw": "29.88%",
+            "home": "65.43%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Nordsjaelland is most likely to win the game against Panathinaikos.",
+          "generatedAt": "2026-11-26T21:51:15.560Z",
+          "probabilities": {
+            "away": "0.64%",
+            "draw": "8.66%",
+            "home": "90.70%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-19T10:37:58.406Z",
+          "probabilities": {
+            "away": "38.96%",
+            "draw": "26.87%",
+            "home": "34.17%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-21T12:10:59.686Z",
+          "probabilities": {
+            "away": "38.90%",
+            "draw": "26.88%",
+            "home": "34.22%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-22T11:11:47.927Z",
+          "probabilities": {
+            "away": "38.86%",
+            "draw": "26.92%",
+            "home": "34.22%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-23T09:19:06.222Z",
+          "probabilities": {
+            "away": "38.03%",
+            "draw": "26.98%",
+            "home": "34.99%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-24T11:47:55.418Z",
+          "probabilities": {
+            "away": "38.34%",
+            "draw": "26.89%",
+            "home": "34.78%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Panathinaikos is most likely to win the game against FC Nordsjaelland.",
+          "generatedAt": "2026-11-25T10:15:34.938Z",
+          "probabilities": {
+            "away": "36.99%",
+            "draw": "26.95%",
+            "home": "36.06%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "FC Nordsjaelland is most likely to win the game against Panathinaikos.",
+          "generatedAt": "2026-11-26T11:41:44.073Z",
+          "probabilities": {
+            "away": "34.32%",
+            "draw": "26.69%",
+            "home": "38.99%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 339482,
+          "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+          "name": "FC Nordsjaelland"
+        },
+        "statistics": [
+          {
+            "value": 1.37,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 3,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 77,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 14,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 1.45,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 2,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 9,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 239,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 173,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 16,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 37,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 11,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 10,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 68,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 63,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 6,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 9,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 6,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 12,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 12,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 3,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 9,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 8,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 15,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.17,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 63,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.41,
+            "displayName": "Possession"
+          },
+          {
+            "value": 2,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 5,
+            "displayName": "Corners"
+          },
+          {
+            "value": 3,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 340,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 6,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 4,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 9,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 403,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 6,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 15,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 2,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 525851,
+          "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+          "name": "Panathinaikos"
+        },
+        "statistics": [
+          {
+            "value": 1.7,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 2,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 104,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 15,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.99,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 5,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 13,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 382,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 209,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 31,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 44,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 13,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 12,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 52,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 96,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 4,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 5,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 11,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 13,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 14,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 6,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 9,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 8,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 15,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.47,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 62,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.59,
+            "displayName": "Possession"
+          },
+          {
+            "value": 8,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 3,
+            "displayName": "Corners"
+          },
+          {
+            "value": 1,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 516,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 4,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 11,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 578,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 1,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 14,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 2,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 6,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1392625691,
+    "round": "League Stage - 4",
+    "date": "2026-11-26T20:00:00.000Z",
+    "country": {
+      "code": "World",
+      "name": "World",
+      "logo": "https://highlightly.net/soccer/images/countries/World.png"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 525851,
+      "logo": "https://highlightly.net/soccer/images/teams/525851.png",
+      "name": "Panathinaikos",
+      "topPlayers": [
+        {
+          "name": "Elmin Rastoder",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.66
+            },
+            {
+              "name": "Shots On Target",
+              "value": 2
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Adriano Jagusic",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.2
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 62
+            }
+          ]
+        },
+        {
+          "name": "Rick van Drongelen",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 0
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "18'",
+          "outcome": "Blocked",
+          "goalTarget": "High Left",
+          "playerName": "Adriano Jagusic"
+        },
+        {
+          "time": "18'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Adriano Jagusic"
+        },
+        {
+          "time": "19'",
+          "outcome": "Missed",
+          "goalTarget": "Close High",
+          "playerName": "Kings Kangwa"
+        },
+        {
+          "time": "22'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Adriano Jagusic"
+        },
+        {
+          "time": "29'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Kings Kangwa"
+        },
+        {
+          "time": "29'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Kings Kangwa"
+        },
+        {
+          "time": "29'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Right",
+          "playerName": "Kings Kangwa"
+        },
+        {
+          "time": "30'",
+          "outcome": "Saved",
+          "goalTarget": "High Centre",
+          "playerName": "Triantafyllos Tsapras"
+        },
+        {
+          "time": "33'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Rick van Drongelen"
+        },
+        {
+          "time": "45'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Adriano Jagusic"
+        },
+        {
+          "time": "54'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Elmin Rastoder"
+        },
+        {
+          "time": "55'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Elmin Rastoder"
+        },
+        {
+          "time": "68'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right",
+          "playerName": "Elmin Rastoder"
+        },
+        {
+          "time": "72'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Levi Garcia"
+        },
+        {
+          "time": "74'",
+          "outcome": "Saved",
+          "goalTarget": "High Centre",
+          "playerName": "Imran Louza"
+        },
+        {
+          "time": "78'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Victor Kristiansen"
+        },
+        {
+          "time": "88'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Cyriel Dessers"
+        },
+        {
+          "time": "89'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Cyriel Dessers"
+        },
+        {
+          "time": "89'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Cyriel Dessers"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 339482,
+      "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+      "name": "FC Nordsjaelland",
+      "topPlayers": [
+        {
+          "name": "Alexander Lind",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.94
+            },
+            {
+              "name": "Shots On Target",
+              "value": 2
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Ibrahim Adel",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.04
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Runar Norheim",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 0
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 20
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "16'",
+          "outcome": "Missed",
+          "goalTarget": "High Right",
+          "playerName": "Peter Ankersen"
+        },
+        {
+          "time": "23'",
+          "outcome": "Post",
+          "goalTarget": null,
+          "playerName": "Lamine Sadio"
+        },
+        {
+          "time": "24'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Lamine Sadio"
+        },
+        {
+          "time": "26'",
+          "outcome": "Missed",
+          "goalTarget": "Close Left And High",
+          "playerName": "Ibrahim Adel"
+        },
+        {
+          "time": "48'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Alexander Lind"
+        },
+        {
+          "time": "48'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Victor Nelsson"
+        },
+        {
+          "time": "52'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Ibrahim Adel"
+        },
+        {
+          "time": "61'",
+          "outcome": "Goal",
+          "goalTarget": "Low Left",
+          "playerName": "Alexander Lind"
+        },
+        {
+          "time": "76'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Hjalte Rasmussen"
+        },
+        {
+          "time": "78'",
+          "outcome": "Post",
+          "goalTarget": null,
+          "playerName": "Alexander Lind"
+        },
+        {
+          "time": "80'",
+          "outcome": "Goal",
+          "goalTarget": "Low Centre",
+          "playerName": "Alexander Lind"
+        },
+        {
+          "time": "87'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Hjalte Rasmussen"
+        }
+      ]
+    },
+    "league": {
+      "id": 722432,
+      "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+      "name": "UEFA Europa Conference League",
+      "season": 2026
+    },
+    "news": []
+  }
+]

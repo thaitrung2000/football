@@ -1,0 +1,1255 @@
+[
+  {
+    "venue": {
+      "city": "Newcastle upon Tyne",
+      "name": "St. James Park",
+      "country": "England",
+      "capacity": "52264"
+    },
+    "referee": {
+      "name": "England, Darren",
+      "nationality": "England"
+    },
+    "forecast": {
+      "status": "clear night",
+      "temperature": "4.68°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "30",
+        "type": "Goal",
+        "assist": "Malick Thiaw",
+        "player": "Harvey Barnes",
+        "playerId": 3023412,
+        "substituted": null,
+        "assistingPlayerId": 26273583
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "37",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "William Osula",
+        "playerId": 50753311,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "40",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Jacob Ramsey",
+        "playerId": 3090066,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Patrick Dorgu",
+        "playerId": 61574926,
+        "substituted": "Bryan Mbeumo",
+        "assistingPlayerId": 3314983
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "47",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Matthijs De Ligt",
+        "playerId": 85806,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "55",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Lewis Hall",
+        "playerId": 45803366,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "61",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Amad Diallo",
+        "playerId": 25437671,
+        "substituted": "Matheus Cunha",
+        "assistingPlayerId": 187719
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "63",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Bruno Fernandes",
+        "playerId": 239239,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "65",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Jacob Ramsey",
+        "playerId": 3090066,
+        "substituted": "Nico González",
+        "assistingPlayerId": 26071367
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "66",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Joe Willock",
+        "playerId": 235697,
+        "substituted": "Jacob Murphy",
+        "assistingPlayerId": 3085397
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "66",
+        "type": "Substitution",
+        "assist": null,
+        "player": "William Osula",
+        "playerId": 50753311,
+        "substituted": "Yoane Wissa",
+        "assistingPlayerId": 3324643
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "75",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Lisandro Martínez",
+        "playerId": 397341,
+        "substituted": "Diogo Dalot",
+        "assistingPlayerId": 142800
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "75",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Youri Tielemans",
+        "playerId": 471240,
+        "substituted": "Andrey Santos",
+        "assistingPlayerId": 49239428
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "81",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Matthijs De Ligt",
+        "playerId": 85806,
+        "substituted": "Ayden Heaven",
+        "assistingPlayerId": 64775123
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "82",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Andrey Santos",
+        "playerId": 49239428,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "85",
+        "type": "Goal",
+        "assist": "Anthony Elanga",
+        "player": "Harvey Barnes",
+        "playerId": 3023412,
+        "substituted": null,
+        "assistingPlayerId": 24702384
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "time": "88",
+        "type": "Goal",
+        "assist": "Bryan Mbeumo",
+        "player": "Luke Shaw",
+        "playerId": 143605,
+        "substituted": null,
+        "assistingPlayerId": 3314983
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "90+2",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Lewis Hall",
+        "playerId": 45803366,
+        "substituted": "Valentino Livramento",
+        "assistingPlayerId": 25549888
+      },
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "time": "90+4",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Anthony Elanga",
+        "playerId": 24702384,
+        "substituted": "Aladji Bamba",
+        "assistingPlayerId": 73060666
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T20:20:54.778Z",
+          "probabilities": {
+            "away": "33.97%",
+            "draw": "26.11%",
+            "home": "39.92%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T20:31:15.052Z",
+          "probabilities": {
+            "away": "35.05%",
+            "draw": "27.41%",
+            "home": "37.54%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T20:41:06.708Z",
+          "probabilities": {
+            "away": "35.04%",
+            "draw": "28.92%",
+            "home": "36.04%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T20:50:50.283Z",
+          "probabilities": {
+            "away": "17.24%",
+            "draw": "24.46%",
+            "home": "58.30%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T21:00:45.118Z",
+          "probabilities": {
+            "away": "15.27%",
+            "draw": "24.56%",
+            "home": "60.16%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T21:11:19.897Z",
+          "probabilities": {
+            "away": "14.63%",
+            "draw": "24.92%",
+            "home": "60.44%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T21:20:54.960Z",
+          "probabilities": {
+            "away": "13.80%",
+            "draw": "24.60%",
+            "home": "61.60%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T21:30:34.341Z",
+          "probabilities": {
+            "away": "10.64%",
+            "draw": "24.13%",
+            "home": "65.24%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T21:40:54.451Z",
+          "probabilities": {
+            "away": "7.98%",
+            "draw": "24.15%",
+            "home": "67.86%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T21:50:54.588Z",
+          "probabilities": {
+            "away": "4.39%",
+            "draw": "21.95%",
+            "home": "73.66%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T22:00:27.545Z",
+          "probabilities": {
+            "away": "0.96%",
+            "draw": "6.60%",
+            "home": "92.44%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Manchester United is most likely to win the game against Newcastle United.",
+          "generatedAt": "2026-11-25T11:09:53.290Z",
+          "probabilities": {
+            "away": "38.40%",
+            "draw": "25.23%",
+            "home": "36.36%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Manchester United is most likely to win the game against Newcastle United.",
+          "generatedAt": "2026-11-26T12:49:17.603Z",
+          "probabilities": {
+            "away": "38.51%",
+            "draw": "25.24%",
+            "home": "36.25%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Manchester United is most likely to win the game against Newcastle United.",
+          "generatedAt": "2026-11-27T10:14:41.274Z",
+          "probabilities": {
+            "away": "38.32%",
+            "draw": "25.17%",
+            "home": "36.50%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Manchester United is most likely to win the game against Newcastle United.",
+          "generatedAt": "2026-11-28T11:30:06.162Z",
+          "probabilities": {
+            "away": "38.29%",
+            "draw": "25.14%",
+            "home": "36.58%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-11-29T11:14:29.260Z",
+          "probabilities": {
+            "away": "34.39%",
+            "draw": "24.90%",
+            "home": "40.71%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-11-30T09:15:15.071Z",
+          "probabilities": {
+            "away": "33.06%",
+            "draw": "24.74%",
+            "home": "42.20%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-01T09:34:50.627Z",
+          "probabilities": {
+            "away": "33.82%",
+            "draw": "24.84%",
+            "home": "41.34%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Newcastle United is most likely to win the game against Manchester United.",
+          "generatedAt": "2026-12-02T09:17:33.876Z",
+          "probabilities": {
+            "away": "34.60%",
+            "draw": "25.49%",
+            "home": "39.91%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 29718,
+          "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+          "name": "Newcastle United"
+        },
+        "statistics": [
+          {
+            "value": 1.77,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 4,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 91,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 11,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 1.12,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 3,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 18,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 128,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 224,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 13,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 62,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 19,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 9,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 77,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 45,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 8,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 10,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 9,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 19,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 24,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 17,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 45,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 5,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 19,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.42,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 101,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.4,
+            "displayName": "Possession"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 4,
+            "displayName": "Corners"
+          },
+          {
+            "value": 3,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 233,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 2,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 11,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 334,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 2,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 15,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 3,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 1,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 28867,
+          "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+          "name": "Manchester United"
+        },
+        "statistics": [
+          {
+            "value": 1.32,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 2,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 91,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 15,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 1,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 1,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 10,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 242,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 279,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 24,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 58,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 22,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 12,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 87,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 103,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 13,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 6,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 15,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 24,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 22,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 28,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 45,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 6,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 13,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.23,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 117,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.6,
+            "displayName": "Possession"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 3,
+            "displayName": "Corners"
+          },
+          {
+            "value": 0,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 394,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 6,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 4,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 8,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 511,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 2,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 11,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 3,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1325429029,
+    "round": "Regular Season - 13",
+    "date": "2026-12-02T20:15:00.000Z",
+    "country": {
+      "code": "GB-ENG",
+      "name": "England",
+      "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 28867,
+      "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+      "name": "Manchester United",
+      "topPlayers": [
+        {
+          "name": "Joshua Zirkzee",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.16
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Youri Tielemans",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.03
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 74
+            }
+          ]
+        },
+        {
+          "name": "Luke Shaw",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 1
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "3'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Bruno Fernandes"
+        },
+        {
+          "time": "6'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Joshua Zirkzee"
+        },
+        {
+          "time": "7'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Joshua Zirkzee"
+        },
+        {
+          "time": "11'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Matthijs de Ligt"
+        },
+        {
+          "time": "33'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Luke Shaw"
+        },
+        {
+          "time": "41'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Bruno Fernandes"
+        },
+        {
+          "time": "57'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right And High",
+          "playerName": "Bryan Mbeumo"
+        },
+        {
+          "time": "60'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Amad Diallo"
+        },
+        {
+          "time": "60'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Bruno Fernandes"
+        },
+        {
+          "time": "64'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Bryan Mbeumo"
+        },
+        {
+          "time": "65'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Youri Tielemans"
+        },
+        {
+          "time": "70'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Kobbie Mainoo"
+        },
+        {
+          "time": "88'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Luke Shaw"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 29718,
+      "logo": "https://highlightly.net/soccer/images/teams/29718.png",
+      "name": "Newcastle United",
+      "topPlayers": [
+        {
+          "name": "Jacob Murphy",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "name": "Harvey Barnes",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 1.2
+            },
+            {
+              "name": "Shots On Target",
+              "value": 3
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Malick Thiaw",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 2
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "24'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Malick Thiaw"
+        },
+        {
+          "time": "26'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Lewis Miley"
+        },
+        {
+          "time": "27'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Right",
+          "playerName": "Joe Willock"
+        },
+        {
+          "time": "30'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Harvey Barnes"
+        },
+        {
+          "time": "50'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Anthony Elanga"
+        },
+        {
+          "time": "51'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Joe Willock"
+        },
+        {
+          "time": "51'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Harvey Barnes"
+        },
+        {
+          "time": "52'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Dan Burn"
+        },
+        {
+          "time": "74'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Yoane Wissa"
+        },
+        {
+          "time": "80'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Harvey Barnes"
+        },
+        {
+          "time": "83'",
+          "outcome": "Missed",
+          "goalTarget": "Close High",
+          "playerName": "Harvey Barnes"
+        },
+        {
+          "time": "85'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Harvey Barnes"
+        }
+      ]
+    },
+    "league": {
+      "id": 33973,
+      "logo": "https://highlightly.net/soccer/images/leagues/33973.png",
+      "name": "Premier League",
+      "season": 2026
+    },
+    "news": [
+      {
+        "url": "https://www.independent.co.uk/sport/football/man-utd-relegation-premier-league-odds-chances-points-b3095946.html",
+        "image": "https://static.independent.co.uk/2026/12/03/08/2307951221..?trim=101,0,101,0&width=1200&height=800&crop=1200:800",
+        "title": "Manchester United relegation tracker: What Premier League history tells us about the unthinkable",
+        "datePublished": "2026-12-03T16:49:04Z"
+      },
+      {
+        "url": "https://metro.co.uk/2026/12/03/david-beckham-names-dream-man-utd-signing-hes-exceptional-player-29834926/",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/10/GettyImages-2285087141-be78.jpg?quality=90&strip=all&crop=0px%2C0px%2C4351px%2C2291px&resize=1200%2C630",
+        "title": "David Beckham names his dream Man Utd signing: ‘He’s an exceptional player’",
+        "datePublished": "2026-12-03T16:28:43Z"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6n83j0vj929o",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fc25/live/79ad3530-ef2c-11f1-99a1-253766e7ad8b.jpg",
+        "title": "Could Man Utd actually get relegated?",
+        "datePublished": "2026-12-03T15:24:54Z"
+      },
+      {
+        "url": "https://www.dailymail.com/sport/football/article-16342353/Man-United-face-staggering-350m-loss-revenue-relegated-Premier-League.html",
+        "image": "https://i.dailymail.com/1s/2026/12/03/14/112881225-0-image-a-10_1796308030497.jpg",
+        "title": "Revealed: Man United face staggering '£350m loss of revenue' if relegated from the Premier League",
+        "datePublished": "2026-12-03T15:09:33Z"
+      },
+      {
+        "url": "https://www.independent.co.uk/sport/football/manchester-united-david-beckham-mauricio-pochettino-b3096192.html",
+        "image": "https://static.independent.co.uk/2026/12/03/08/2307957361..?trim=190,399,517,742&width=1200&height=800&crop=1200:800",
+        "title": "Manchester United legend urges Mauricio Pochettino to restore belief in the team",
+        "datePublished": "2026-12-03T13:35:31Z"
+      },
+      {
+        "url": "https://www.dailymail.com/sport/football/article-16341689/man-united-newcastle-pochettino-shaw-fernandes.html",
+        "image": "https://i.dailymail.com/1s/2026/12/03/11/112877887-0-image-a-13_1796297677424.jpg",
+        "title": "Man United's night of unravelling: Luke Shaw blames team-mates for ignoring orders, Mauricio Pochettino boots water bottles and furious Bruno Fernandes confronts fourth official in miserable Newcastle defeat",
+        "datePublished": "2026-12-03T11:36:10Z"
+      },
+      {
+        "url": "https://www.independent.co.uk/sport/football/man-united-omar-berrada-p45-prank-wilcox-ratcliffe-newcastle-b3096096.html",
+        "image": "https://static.independent.co.uk/2025/09/17/12/09404e9a1c75aa82e4e0caac3519e59fY29udGVudHNlYXJjaGFwaSwxNzU4MTk1ODQy-2.78878636.jpg?width=1200&height=800&crop=1200:800",
+        "title": "Man United CEO reacts angrily to ‘P45’ prank in latest defeat at Newcastle",
+        "datePublished": "2026-12-03T11:29:06Z"
+      },
+      {
+        "url": "https://therepublikofmancunia.com/this-is-not-just-misery-this-is-manchester-united-misery/",
+        "image": "http://therepublikofmancunia.com/wp-content/uploads/2026/12/images.jpg",
+        "title": "This Is Not Just Misery. This Is Manchester United Misery",
+        "datePublished": "2026-12-03T10:52:54Z"
+      },
+      {
+        "url": "https://www.fourfourtwo.com/team/its-not-complicated-the-fans-are-going-to-buy-into-what-we-are-doing-newcastle-united-star-harvey-barnes-on-the-magpies-miraculous-turnaround-in-form",
+        "image": "https://cdn.mos.cms.futurecdn.net/PRAZoVxBzrWVipSppjTAM3-2560-80.jpg",
+        "title": "'It's not complicated: the fans are going to buy into what we are doing' Newcastle United star Harvey Barnes on the Magpies' miraculous turnaround in form",
+        "datePublished": "2026-12-03T10:35:18Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/03/lazio-keen-on-keeping-oliver-provstgaard-in-january-summer-deal-likelier/",
+        "image": "https://media.thehardtackle.com/uploads/2026/12/imago1086344598h-scaled.jpg",
+        "title": "Lazio keen on keeping Oliver Provstgaard in January, summer deal likelier",
+        "datePublished": "2026-12-03T10:15:46Z"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/videos/cmze7jnjp0l7o",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/746f/live/a33bfc30-eefd-11f1-a094-5fdc692f3e33.jpg",
+        "title": "Newcastle fan says Jaissle on verge of Magpies 'folklore'",
+        "datePublished": "2026-12-03T09:42:23Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/03/eli-junior-kroupi-tells-agent-to-seal-barcelona-move-amid-arsenal-manchester-united-links/",
+        "image": "https://media.thehardtackle.com/uploads/2026/06/imago1077874379-scaled.jpg",
+        "title": "Eli Junior Kroupi tells agent to seal Barcelona move amid Arsenal, Manchester United links",
+        "datePublished": "2026-12-03T09:16:49Z"
+      },
+      {
+        "url": "https://www.independent.co.uk/sport/football/luke-shaw-man-united-newcastle-mauricio-pochettino-b3095990.html",
+        "image": "https://static.independent.co.uk/2026/12/03/09/2307923704..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+        "title": "Luke Shaw puts Man Utd team-mates on blast as he questions their fight",
+        "datePublished": "2026-12-03T09:06:26Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/03/psg-bayern-munich-in-transfer-tussle-to-sign-marcus-rashford-mauricio-pochettino-stance-emerges/",
+        "image": "https://media.thehardtackle.com/uploads/2026/08/imago1081257794-scaled.jpg",
+        "title": "PSG, Bayern Munich in transfer tussle to sign Marcus Rashford, Mauricio Pochettino stance emerges",
+        "datePublished": "2026-12-03T08:52:43Z"
+      },
+      {
+        "url": "https://www.dailymail.com/sport/football/article-16341489/Man-United-chief-Omar-Berrada-P45-prankster-fan-Newcastle.html",
+        "image": "https://i.dailymail.com/1s/2026/12/03/08/112873867-0-image-m-31_1796285915681.jpg",
+        "title": "Man United chief exec Omar Berrada throws back his 'P45' at prankster who mocked him in their latest defeat away at Newcastle - days after his right-hand man Jason Wilcox was sacked",
+        "datePublished": "2026-12-03T08:25:38Z"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq2e81711vlko",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d7cc/live/c7f07dd0-eeee-11f1-99a1-253766e7ad8b.jpg",
+        "title": "'What Pochettino is working with at Man Utd isn't good enough'",
+        "datePublished": "2026-12-03T07:56:58Z"
+      },
+      {
+        "url": "https://www.dailymail.com/sport/football/article-16338653/Mauricio-Pochettino-benching-Matheus-Cunha-Bryan-Mbeumo-soft-insipid-Man-United-display-Lewis-Hall-shows-Red-Devils-desperate-sign-writes-CRAIG-HOPE.html",
+        "image": "https://i.dailymail.com/1s/2026/12/02/23/112868565-0-image-m-17_1796254929789.jpg",
+        "title": "Mauricio Pochettino can't keep picking a player of half-time competition quality: CRAIG HOPE on Man United's woeful effort, little aggression - and Lewis Hall showing what they miss",
+        "datePublished": "2026-12-03T07:45:48Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/03/bologna-join-race-to-sign-joshua-zirkzee-salary-an-issue/",
+        "image": "https://media.thehardtackle.com/uploads/2026/07/imago1077016252-scaled.jpg",
+        "title": "Bologna join race to sign Joshua Zirkzee, salary an issue",
+        "datePublished": "2026-12-03T07:24:45Z"
+      },
+      {
+        "url": "https://thehardtackle.com/news/2026/12/03/dougie-freedman-in-contact-with-manchester-united-to-replace-jason-wilcox/",
+        "image": "https://media.thehardtackle.com/uploads/2026/12/imago1005961301h-scaled.jpg",
+        "title": "Dougie Freedman in contact with Manchester United to replace Jason Wilcox",
+        "datePublished": "2026-12-03T06:14:44Z"
+      }
+    ]
+  }
+]

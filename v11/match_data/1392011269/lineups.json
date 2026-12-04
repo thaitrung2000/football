@@ -1,0 +1,310 @@
+{
+  "homeTeam": {
+    "formation": "4-3-3",
+    "substitutes": [
+      {
+        "name": "Ibrahima Ba",
+        "number": 55,
+        "position": "Defender",
+        "id": 71939301
+      },
+      {
+        "name": "J. Derry",
+        "number": 28,
+        "position": "Forward",
+        "id": 67242287
+      },
+      {
+        "name": "N. Irankunda",
+        "number": 19,
+        "position": "Forward",
+        "id": 54420408
+      },
+      {
+        "name": "Pedro Lima",
+        "number": 21,
+        "position": "Midfielder",
+        "id": 45048276
+      },
+      {
+        "name": "Rui Silva",
+        "number": 1,
+        "position": "Goalkeeper",
+        "id": 7514346
+      },
+      {
+        "name": "F. Ioannidis",
+        "number": 7,
+        "position": "Forward",
+        "id": 4341519
+      },
+      {
+        "name": "João Simões",
+        "number": 8,
+        "position": "Midfielder",
+        "id": 64482103
+      },
+      {
+        "name": "Flávio Gonçalves",
+        "number": 58,
+        "position": "Forward",
+        "id": 79012353
+      },
+      {
+        "name": "Eduardo Felicíssimo",
+        "number": 73,
+        "position": "Midfielder",
+        "id": 72389940
+      },
+      {
+        "name": "Diego Callai",
+        "number": 41,
+        "position": "Goalkeeper",
+        "id": 53177810
+      },
+      {
+        "name": "G. Vagiannidis",
+        "number": 13,
+        "position": "Defender",
+        "id": 21870233
+      },
+      {
+        "name": "R. Zalazar",
+        "number": 17,
+        "position": "Midfielder",
+        "id": 17478797
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "Kaique",
+          "number": 30,
+          "position": "Goalkeeper",
+          "id": 56172571
+        }
+      ],
+      [
+        {
+          "name": "M. Araújo",
+          "number": 20,
+          "position": "Defender",
+          "id": 8336090
+        },
+        {
+          "name": "Gonçalo Inácio",
+          "number": 25,
+          "position": "Defender",
+          "id": 42760949
+        },
+        {
+          "name": "Eduardo Quaresma",
+          "number": 72,
+          "position": "Defender",
+          "id": 42318199
+        },
+        {
+          "name": "Iván Fresneda",
+          "number": 22,
+          "position": "Defender",
+          "id": 55013854
+        }
+      ],
+      [
+        {
+          "name": "I. Doumbia",
+          "number": 77,
+          "position": "Midfielder",
+          "id": 53298560
+        },
+        {
+          "name": "Sergi Altimira",
+          "number": 5,
+          "position": "Midfielder",
+          "id": 46059678
+        },
+        {
+          "name": "S. Andersen",
+          "number": 4,
+          "position": "Midfielder",
+          "id": 55033496
+        }
+      ],
+      [
+        {
+          "name": "Luis Guilherme",
+          "number": 31,
+          "position": "Forward",
+          "id": 65136568
+        },
+        {
+          "name": "L. Suárez",
+          "number": 97,
+          "position": "Forward",
+          "id": 7605311
+        },
+        {
+          "name": "Geny Catamo",
+          "number": 10,
+          "position": "Forward",
+          "id": 24929233
+        }
+      ]
+    ],
+    "id": 194812,
+    "logo": "https://highlightly.net/soccer/images/teams/194812.png",
+    "name": "Sporting CP"
+  },
+  "awayTeam": {
+    "formation": "3-4-2-1",
+    "substitutes": [
+      {
+        "name": "Andrey Santos",
+        "number": 17,
+        "position": "Midfielder",
+        "id": 49239428
+      },
+      {
+        "name": "L. Shaw",
+        "number": 23,
+        "position": "Defender",
+        "id": 143605
+      },
+      {
+        "name": "Diogo Dalot",
+        "number": 2,
+        "position": "Defender",
+        "id": 142800
+      },
+      {
+        "name": "K. Darlow",
+        "number": 12,
+        "position": "Goalkeeper",
+        "id": 3040639
+      },
+      {
+        "name": "M. de Ligt",
+        "number": 4,
+        "position": "Defender",
+        "id": 85806
+      },
+      {
+        "name": "P. Dorgu",
+        "number": 13,
+        "position": "Defender",
+        "id": 61574926
+      },
+      {
+        "name": "A. Heaven",
+        "number": 26,
+        "position": "Defender",
+        "id": 64775123
+      },
+      {
+        "name": "S. Lacey",
+        "number": 31,
+        "position": "Forward",
+        "id": 89751536
+      },
+      {
+        "name": "M. Mount",
+        "number": 7,
+        "position": "Midfielder",
+        "id": 3094574
+      },
+      {
+        "name": "H. Amass",
+        "number": 41,
+        "position": "Defender",
+        "id": 64893458
+      },
+      {
+        "name": "T. Heaton",
+        "number": 22,
+        "position": "Goalkeeper",
+        "id": 472045
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "S. Lammens",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 26164425
+        }
+      ],
+      [
+        {
+          "name": "Lisandro Martínez",
+          "number": 6,
+          "position": "Defender",
+          "id": 397341
+        },
+        {
+          "name": "H. Maguire",
+          "number": 5,
+          "position": "Defender",
+          "id": 472689
+        },
+        {
+          "name": "L. Yoro",
+          "number": 15,
+          "position": "Defender",
+          "id": 55218324
+        }
+      ],
+      [
+        {
+          "name": "N. Mazraoui",
+          "number": 3,
+          "position": "Midfielder",
+          "id": 87899
+        },
+        {
+          "name": "Y. Tielemans",
+          "number": 18,
+          "position": "Midfielder",
+          "id": 471240
+        },
+        {
+          "name": "K. Mainoo",
+          "number": 37,
+          "position": "Midfielder",
+          "id": 45775996
+        },
+        {
+          "name": "A. Diallo",
+          "number": 16,
+          "position": "Midfielder",
+          "id": 25437671
+        }
+      ],
+      [
+        {
+          "name": "Bruno Fernandes",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 239239
+        },
+        {
+          "name": "B. Mbeumo",
+          "number": 19,
+          "position": "Midfielder",
+          "id": 3314983
+        }
+      ],
+      [
+        {
+          "name": "J. Zirkzee",
+          "number": 11,
+          "position": "Forward",
+          "id": 11286254
+        }
+      ]
+    ],
+    "id": 28867,
+    "logo": "https://highlightly.net/soccer/images/teams/28867.png",
+    "name": "Manchester United"
+  }
+}

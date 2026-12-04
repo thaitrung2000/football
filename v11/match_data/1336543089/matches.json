@@ -1,0 +1,1185 @@
+[
+  {
+    "venue": {
+      "city": "Barcelona",
+      "name": "Camp Nou",
+      "country": "Spain",
+      "capacity": "105000"
+    },
+    "referee": {
+      "name": "Munuera Montero, Jose Luis",
+      "nationality": "Spain"
+    },
+    "forecast": {
+      "status": "clear night",
+      "temperature": "11.63°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "27",
+        "type": "Penalty",
+        "assist": null,
+        "player": "Raphael Dias Belloli",
+        "playerId": 241010,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "32",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Lamine Yamal",
+        "playerId": 62279462,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "48",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Gerard Martín",
+        "playerId": 29254015,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "50",
+        "type": "Goal",
+        "assist": "Daniel Olmo Carvajal",
+        "player": "Lamine Yamal",
+        "playerId": 62279462,
+        "substituted": null,
+        "assistingPlayerId": 213157
+      },
+      {
+        "team": {
+          "id": 451814,
+          "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+          "name": "Atlético Madrid"
+        },
+        "time": "53",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Lee Kang-In",
+        "playerId": 149401,
+        "substituted": "Jonathan David",
+        "assistingPlayerId": 1366883
+      },
+      {
+        "team": {
+          "id": 451814,
+          "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+          "name": "Atlético Madrid"
+        },
+        "time": "53",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Pablo Barrios Rivas",
+        "playerId": 54191788,
+        "substituted": "Johnny Cardoso",
+        "assistingPlayerId": 21442939
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "62",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Lamine Yamal",
+        "playerId": 62279462,
+        "substituted": "Karim Adeyemi",
+        "assistingPlayerId": 1180928
+      },
+      {
+        "team": {
+          "id": 451814,
+          "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+          "name": "Atlético Madrid"
+        },
+        "time": "73",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Alejandro Baena Rodríguez",
+        "playerId": 29337413,
+        "substituted": "Arnau Ortiz",
+        "assistingPlayerId": 29615782
+      },
+      {
+        "team": {
+          "id": 451814,
+          "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+          "name": "Atlético Madrid"
+        },
+        "time": "73",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Koke",
+        "playerId": 8204,
+        "substituted": "Rodrigo Mendoza",
+        "assistingPlayerId": 54960885
+      },
+      {
+        "team": {
+          "id": 451814,
+          "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+          "name": "Atlético Madrid"
+        },
+        "time": "77",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Alejandro Grimaldo",
+        "playerId": 90797,
+        "substituted": "Daniel Martinez Moreno",
+        "assistingPlayerId": 62286063
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "80",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Daniel Olmo Carvajal",
+        "playerId": 213157,
+        "substituted": "Pablo Martín Páez Gavira",
+        "assistingPlayerId": 47763541
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "80",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Rodrigo Hernandez Cascante",
+        "playerId": 7238,
+        "substituted": "Andreas Christensen",
+        "assistingPlayerId": 367556
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "86",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Anthony Gordon",
+        "playerId": 22344861,
+        "substituted": "Gabriel Jesus",
+        "assistingPlayerId": 103677
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "86",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Jules Koundé",
+        "playerId": 202531,
+        "substituted": "João Cancelo",
+        "assistingPlayerId": 137809
+      },
+      {
+        "team": {
+          "id": 451814,
+          "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+          "name": "Atlético Madrid"
+        },
+        "time": "88",
+        "type": "Goal",
+        "assist": "Julián Álvarez",
+        "player": "Jonathan David",
+        "playerId": 1366883,
+        "substituted": null,
+        "assistingPlayerId": 967603
+      },
+      {
+        "team": {
+          "id": 451814,
+          "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+          "name": "Atlético Madrid"
+        },
+        "time": "90",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Arnau Ortiz",
+        "playerId": 29615782,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "90",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Pau Cubarsí",
+        "playerId": 63856457,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "time": "90+2",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Hans-Dieter Flick",
+        "playerId": null,
+        "substituted": null,
+        "assistingPlayerId": null
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T20:31:18.407Z",
+          "probabilities": {
+            "away": "15.92%",
+            "draw": "17.50%",
+            "home": "66.58%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T20:41:11.552Z",
+          "probabilities": {
+            "away": "15.90%",
+            "draw": "18.76%",
+            "home": "65.34%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T20:50:55.604Z",
+          "probabilities": {
+            "away": "16.52%",
+            "draw": "20.42%",
+            "home": "63.06%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T21:00:49.386Z",
+          "probabilities": {
+            "away": "8.47%",
+            "draw": "15.76%",
+            "home": "75.78%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T21:11:25.782Z",
+          "probabilities": {
+            "away": "6.93%",
+            "draw": "14.89%",
+            "home": "78.18%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T21:20:59.556Z",
+          "probabilities": {
+            "away": "6.89%",
+            "draw": "16.14%",
+            "home": "76.97%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T21:30:39.299Z",
+          "probabilities": {
+            "away": "6.83%",
+            "draw": "16.08%",
+            "home": "77.09%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T21:41:02.510Z",
+          "probabilities": {
+            "away": "6.94%",
+            "draw": "16.87%",
+            "home": "76.19%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T21:50:59.985Z",
+          "probabilities": {
+            "away": "1.81%",
+            "draw": "6.71%",
+            "home": "91.48%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T22:00:31.988Z",
+          "probabilities": {
+            "away": "1.23%",
+            "draw": "5.41%",
+            "home": "93.37%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T22:10:24.298Z",
+          "probabilities": {
+            "away": "0.82%",
+            "draw": "4.18%",
+            "home": "95.00%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T22:20:46.444Z",
+          "probabilities": {
+            "away": "0.87%",
+            "draw": "8.41%",
+            "home": "90.72%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T22:30:41.015Z",
+          "probabilities": {
+            "away": "0.43%",
+            "draw": "5.90%",
+            "home": "93.67%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-11-25T11:10:06.469Z",
+          "probabilities": {
+            "away": "14.70%",
+            "draw": "17.19%",
+            "home": "68.12%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-11-26T12:49:33.540Z",
+          "probabilities": {
+            "away": "14.55%",
+            "draw": "17.10%",
+            "home": "68.35%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-11-27T10:14:51.788Z",
+          "probabilities": {
+            "away": "15.01%",
+            "draw": "17.22%",
+            "home": "67.77%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-11-28T11:30:17.715Z",
+          "probabilities": {
+            "away": "15.11%",
+            "draw": "17.21%",
+            "home": "67.68%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-11-29T11:14:39.607Z",
+          "probabilities": {
+            "away": "15.15%",
+            "draw": "17.13%",
+            "home": "67.72%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-11-30T09:15:25.486Z",
+          "probabilities": {
+            "away": "14.99%",
+            "draw": "17.20%",
+            "home": "67.81%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-01T09:35:00.952Z",
+          "probabilities": {
+            "away": "15.05%",
+            "draw": "17.14%",
+            "home": "67.80%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Barcelona is most likely to win the game against Atlético Madrid.",
+          "generatedAt": "2026-12-02T09:17:46.878Z",
+          "probabilities": {
+            "away": "14.51%",
+            "draw": "17.15%",
+            "home": "68.34%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 450963,
+          "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+          "name": "Barcelona"
+        },
+        "statistics": [
+          {
+            "value": 2.2,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 6,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 108,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 10,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.98,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 1,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 5,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 242,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 383,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 17,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 32,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 18,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 11,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 122,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 86,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 1,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 6,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 12,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 16,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 32,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 8,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 13,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 15,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 34,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.54,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 71,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.57,
+            "displayName": "Possession"
+          },
+          {
+            "value": 7,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 5,
+            "displayName": "Corners"
+          },
+          {
+            "value": 1,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 549,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 1,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 9,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 620,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 4,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 10,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 3,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 451814,
+          "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+          "name": "Atlético Madrid"
+        },
+        "statistics": [
+          {
+            "value": 0.42,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 1,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 65,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 10,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.42,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 3,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 13,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 269,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 203,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 27,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 56,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 16,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 8,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 78,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 95,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 6,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 15,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 16,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 29,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 13,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 5,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 13,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 6,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 12,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.5,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 77,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.43,
+            "displayName": "Possession"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 7,
+            "displayName": "Corners"
+          },
+          {
+            "value": 3,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 382,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 1,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 459,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 5,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 11,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 1,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1336543089,
+    "round": "Regular Season - 23",
+    "date": "2026-12-02T20:30:00.000Z",
+    "country": {
+      "code": "ES",
+      "name": "Spain",
+      "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 451814,
+      "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+      "name": "Atlético Madrid",
+      "topPlayers": [
+        {
+          "name": "Julian Alvarez",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.1
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Pablo Barrios",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 52
+            }
+          ]
+        },
+        {
+          "name": "Robin Le Normand",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 4
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "20'",
+          "outcome": "Missed",
+          "goalTarget": "Close Right",
+          "playerName": "Julian Alvarez"
+        },
+        {
+          "time": "22'",
+          "outcome": "Saved",
+          "goalTarget": "High Centre",
+          "playerName": "Giuliano Simeone"
+        },
+        {
+          "time": "43'",
+          "outcome": "Post",
+          "goalTarget": null,
+          "playerName": "Robin Le Normand"
+        },
+        {
+          "time": "43'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Álex Baena"
+        },
+        {
+          "time": "47'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Julian Alvarez"
+        },
+        {
+          "time": "48'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Right",
+          "playerName": "Robin Le Normand"
+        },
+        {
+          "time": "60'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Julian Alvarez"
+        },
+        {
+          "time": "83'",
+          "outcome": "Saved",
+          "goalTarget": "High Left",
+          "playerName": "Arnau Ortiz"
+        },
+        {
+          "time": "85'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Johnny Cardoso"
+        },
+        {
+          "time": "88'",
+          "outcome": "Goal",
+          "goalTarget": "High Left",
+          "playerName": "Jonathan David"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 450963,
+      "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+      "name": "Barcelona",
+      "topPlayers": [
+        {
+          "name": "Raphinha",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 1.2
+            },
+            {
+              "name": "Shots On Target",
+              "value": 2
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Lamine Yamal",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.2
+            },
+            {
+              "name": "Shots On Target",
+              "value": 2
+            },
+            {
+              "name": "Minutes",
+              "value": 61
+            }
+          ]
+        },
+        {
+          "name": "Eric Garcia",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 3
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "9'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Pedri"
+        },
+        {
+          "time": "9'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Lamine Yamal"
+        },
+        {
+          "time": "24'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Dani Olmo"
+        },
+        {
+          "time": "27'",
+          "outcome": "Goal",
+          "goalTarget": "Low Left",
+          "playerName": "Raphinha"
+        },
+        {
+          "time": "31'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Dani Olmo"
+        },
+        {
+          "time": "50'",
+          "outcome": "Goal",
+          "goalTarget": "Low Left",
+          "playerName": "Lamine Yamal"
+        },
+        {
+          "time": "54'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Lamine Yamal"
+        },
+        {
+          "time": "63'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Raphinha"
+        },
+        {
+          "time": "63'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Anthony Gordon"
+        },
+        {
+          "time": "65'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Dani Olmo"
+        },
+        {
+          "time": "71'",
+          "outcome": "Missed",
+          "goalTarget": "Close High",
+          "playerName": "Pedri"
+        },
+        {
+          "time": "90 + 5'",
+          "outcome": "Missed",
+          "goalTarget": "Close Left And High",
+          "playerName": "Karim Adeyemi"
+        },
+        {
+          "time": "90 + 6'",
+          "outcome": "Saved",
+          "goalTarget": "Low Centre",
+          "playerName": "Karim Adeyemi"
+        }
+      ]
+    },
+    "league": {
+      "id": 119924,
+      "logo": "https://highlightly.net/soccer/images/leagues/119924.png",
+      "name": "La Liga",
+      "season": 2026
+    },
+    "news": [
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/03/barcelona-line-up-bosman-move-for-jean-philippe-mateta/",
+        "image": "https://media.thehardtackle.com/uploads/2026/09/imago1079374369h-scaled.jpg",
+        "title": "Barcelona line up Bosman move for Jean-Philippe Mateta",
+        "datePublished": "2026-12-03T11:26:48Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/03/xabi-alonso-pushing-chelsea-to-sign-martin-zubimendi-amid-real-madrid-links/",
+        "image": "https://media.thehardtackle.com/uploads/2026/08/imago1080002478-scaled.jpg",
+        "title": "Xabi Alonso pushing Chelsea to sign Martin Zubimendi amid Real Madrid links",
+        "datePublished": "2026-12-03T10:46:21Z"
+      },
+      {
+        "url": "https://www.skysports.com/watch/video/13619407/fc-barcelona-2-1-atletico-madrid-la-liga-highlights",
+        "image": "https://e1.365dm.com/26/12/1920x1080/skysports-football-la-liga_7423001.jpg?20261202235555",
+        "title": "Lamine Yamal and Raphinha on target as Barca beat Atletico",
+        "datePublished": "2026-12-02T23:48:00Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/02/manchester-united-make-move-to-beat-liverpool-barcelona-in-agustin-giay-race-premier-league-move-possible/",
+        "image": "https://media.thehardtackle.com/uploads/2026/12/imago1086087085h-scaled.jpg",
+        "title": "Manchester United make move to beat Liverpool, Barcelona in Agustin Giay race, Premier League move possible",
+        "datePublished": "2026-12-02T12:36:58Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/02/estevao-willian-increasingly-frustrated-by-chelsea-situation-amid-barcelona-links/",
+        "image": "https://media.thehardtackle.com/uploads/2026/09/imago1083750596h-scaled.jpg",
+        "title": "Estevao Willian increasingly frustrated by Chelsea situation amid Barcelona links",
+        "datePublished": "2026-12-02T11:47:37Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/02/barcelona-contact-josko-gvardiol-for-january-move-deal-practically-impossible/",
+        "image": "https://media.thehardtackle.com/uploads/2026/11/imago1083985082h-scaled.jpg",
+        "title": "Barcelona contact Josko Gvardiol for January move, deal practically impossible",
+        "datePublished": "2026-12-02T10:46:59Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/02/barcelona-rule-out-lisandro-martinez-move-player-deemed-not-good-enough/",
+        "image": "https://media.thehardtackle.com/uploads/2026/08/imago1080175550-scaled.jpg",
+        "title": "Barcelona rule out Lisandro Martinez move, player deemed not good enough",
+        "datePublished": "2026-12-02T07:00:07Z"
+      },
+      {
+        "url": "https://thehardtackle.com/transfer-news/2026/12/02/manchester-united-line-up-january-move-for-renato-veiga/",
+        "image": "https://media.thehardtackle.com/uploads/2026/12/imago1086082404h-scaled.jpg",
+        "title": "Manchester United line up January move for Renato Veiga",
+        "datePublished": "2026-12-02T05:46:22Z"
+      }
+    ]
+  }
+]

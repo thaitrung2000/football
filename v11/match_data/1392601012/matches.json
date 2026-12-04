@@ -1,0 +1,963 @@
+[
+  {
+    "venue": {
+      "city": "Encamp",
+      "name": "Estadi de la FAF",
+      "country": "Andorra",
+      "capacity": "5108"
+    },
+    "referee": {
+      "name": "Degabriele, Matthew",
+      "nationality": "Malta"
+    },
+    "forecast": {
+      "status": "partly cloudy night",
+      "temperature": "-2.24°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 2844826,
+          "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+          "name": "Inter Club d'Escaldes"
+        },
+        "time": "19",
+        "type": "Goal",
+        "assist": null,
+        "player": "David López",
+        "playerId": 29623993,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Viktor Dadason",
+        "playerId": 68632522,
+        "substituted": "Geovanni Vianney Ndjee",
+        "assistingPlayerId": 101928610
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Hunor Nemeth",
+        "playerId": 67553661,
+        "substituted": "Robert Silva",
+        "assistingPlayerId": 68067573
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "time": "45",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Maher Carrizo",
+        "playerId": 72328921,
+        "substituted": "Thapelo Maseko",
+        "assistingPlayerId": 57127945
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "time": "46",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Thomas Delaney",
+        "playerId": 2569,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "time": "54",
+        "type": "Red Card",
+        "assist": null,
+        "player": "Thomas Delaney",
+        "playerId": 2569,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 2844826,
+          "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+          "name": "Inter Club d'Escaldes"
+        },
+        "time": "56",
+        "type": "VAR Penalty",
+        "assist": null,
+        "player": "Anwar Hernandez",
+        "playerId": 94773287,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "time": "57",
+        "type": "Red Card",
+        "assist": null,
+        "player": "Akos Markgraf",
+        "playerId": 71459843,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 2844826,
+          "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+          "name": "Inter Club d'Escaldes"
+        },
+        "time": "59",
+        "type": "Penalty",
+        "assist": null,
+        "player": "Faysal Chouaib Hassany",
+        "playerId": 29415176,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "time": "60",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Mohamed Elyounoussi",
+        "playerId": 3050460,
+        "substituted": "Felix Beijmo",
+        "assistingPlayerId": 4075386
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "time": "75",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Alex Král",
+        "playerId": 198828,
+        "substituted": "Birger Meling",
+        "assistingPlayerId": 189007
+      },
+      {
+        "team": {
+          "id": 2844826,
+          "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+          "name": "Inter Club d'Escaldes"
+        },
+        "time": "78",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Soule Sidibe",
+        "playerId": 30301159,
+        "substituted": "Borja Arellano",
+        "assistingPlayerId": 93564499
+      },
+      {
+        "team": {
+          "id": 2844826,
+          "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+          "name": "Inter Club d'Escaldes"
+        },
+        "time": "83",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Pablo Molina Serafín",
+        "playerId": 53503030,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 2844826,
+          "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+          "name": "Inter Club d'Escaldes"
+        },
+        "time": "87",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Pablo Molina Serafín",
+        "playerId": 53503030,
+        "substituted": "Mamadou Lamine Diaby",
+        "assistingPlayerId": 98205163
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-26T20:12:03.808Z",
+          "probabilities": {
+            "away": "66.57%",
+            "draw": "22.33%",
+            "home": "11.09%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-26T20:22:03.571Z",
+          "probabilities": {
+            "away": "48.93%",
+            "draw": "29.08%",
+            "home": "22.00%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-26T20:31:42.959Z",
+          "probabilities": {
+            "away": "42.06%",
+            "draw": "30.22%",
+            "home": "27.72%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-26T20:42:03.039Z",
+          "probabilities": {
+            "away": "39.16%",
+            "draw": "31.21%",
+            "home": "29.63%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-26T20:51:50.900Z",
+          "probabilities": {
+            "away": "36.92%",
+            "draw": "31.43%",
+            "home": "31.65%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-26T21:01:34.545Z",
+          "probabilities": {
+            "away": "37.16%",
+            "draw": "31.27%",
+            "home": "31.57%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Inter Club d'Escaldes is most likely to win the game against FC Copenhagen.",
+          "generatedAt": "2026-11-26T21:11:31.616Z",
+          "probabilities": {
+            "away": "18.49%",
+            "draw": "30.39%",
+            "home": "51.12%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Inter Club d'Escaldes is most likely to win the game against FC Copenhagen.",
+          "generatedAt": "2026-11-26T21:21:54.032Z",
+          "probabilities": {
+            "away": "1.75%",
+            "draw": "6.78%",
+            "home": "91.47%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Inter Club d'Escaldes is most likely to win the game against FC Copenhagen.",
+          "generatedAt": "2026-11-26T21:31:55.567Z",
+          "probabilities": {
+            "away": "0.86%",
+            "draw": "4.09%",
+            "home": "95.05%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Inter Club d'Escaldes is most likely to win the game against FC Copenhagen.",
+          "generatedAt": "2026-11-26T21:41:43.437Z",
+          "probabilities": {
+            "away": "0.67%",
+            "draw": "3.52%",
+            "home": "95.81%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Inter Club d'Escaldes is most likely to win the game against FC Copenhagen.",
+          "generatedAt": "2026-11-26T21:51:33.555Z",
+          "probabilities": {
+            "away": "0.58%",
+            "draw": "3.33%",
+            "home": "96.09%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-19T10:38:25.700Z",
+          "probabilities": {
+            "away": "74.58%",
+            "draw": "16.00%",
+            "home": "9.42%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-21T12:11:28.970Z",
+          "probabilities": {
+            "away": "74.35%",
+            "draw": "16.05%",
+            "home": "9.60%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-22T11:12:14.130Z",
+          "probabilities": {
+            "away": "74.22%",
+            "draw": "16.24%",
+            "home": "9.54%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-23T09:19:38.062Z",
+          "probabilities": {
+            "away": "73.22%",
+            "draw": "16.84%",
+            "home": "9.94%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-24T11:48:24.394Z",
+          "probabilities": {
+            "away": "74.12%",
+            "draw": "16.46%",
+            "home": "9.41%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-25T10:16:06.134Z",
+          "probabilities": {
+            "away": "76.62%",
+            "draw": "15.24%",
+            "home": "8.14%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "FC Copenhagen is most likely to win the game against Inter Club d'Escaldes.",
+          "generatedAt": "2026-11-26T11:42:18.138Z",
+          "probabilities": {
+            "away": "75.73%",
+            "draw": "16.20%",
+            "home": "8.07%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 2844826,
+          "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+          "name": "Inter Club d'Escaldes"
+        },
+        "statistics": [
+          {
+            "value": 0.85,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 1,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 92,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 15,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.13,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 1,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 8,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 494,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 233,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 53,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 91,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 11,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 1,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 39,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 102,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 5,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 7,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 7,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 11,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 14,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 15,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 29,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 4,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 6,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.5,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 76,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.7,
+            "displayName": "Possession"
+          },
+          {
+            "value": 2,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 1,
+            "displayName": "Corners"
+          },
+          {
+            "value": 1,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 643,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 2,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 0,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 2,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 719,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 2,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 10,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 1,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 2,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 341184,
+          "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+          "name": "FC Copenhagen"
+        },
+        "statistics": [
+          {
+            "value": 0.39,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 2,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 100,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 10,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.41,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 5,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 12,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 113,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 200,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 26,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 58,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 14,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 5,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 64,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 42,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 1,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 12,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 9,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 9,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 9,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 14,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 29,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 8,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 12,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.29,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 79,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.3,
+            "displayName": "Possession"
+          },
+          {
+            "value": 2,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 5,
+            "displayName": "Corners"
+          },
+          {
+            "value": 1,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 222,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 2,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 2,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 301,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 15,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 1,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 1,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1392601012,
+    "round": "League Stage - 4",
+    "date": "2026-11-26T20:00:00.000Z",
+    "country": {
+      "code": "World",
+      "name": "World",
+      "logo": "https://highlightly.net/soccer/images/countries/World.png"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 341184,
+      "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+      "name": "FC Copenhagen",
+      "topPlayers": [
+        {
+          "name": "Robert",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "name": "Mohamed Elyounoussi",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.04
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 59
+            }
+          ]
+        },
+        {
+          "name": "Birger Meling",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 0
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 16
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "30'",
+          "outcome": "Saved",
+          "goalTarget": "High Left",
+          "playerName": "Viktor Dadason"
+        },
+        {
+          "time": "31'",
+          "outcome": "Saved",
+          "goalTarget": "High Right",
+          "playerName": "Thomas Delaney"
+        },
+        {
+          "time": "36'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Hunor Németh"
+        },
+        {
+          "time": "38'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Viktor Dadason"
+        },
+        {
+          "time": "39'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Mohamed Elyounoussi"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 2844826,
+      "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+      "name": "Inter Club d'Escaldes",
+      "topPlayers": [
+        {
+          "name": "Faysal Chouaib",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.79
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "David López",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.01
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Anwar Hernández",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 1
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "1'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Soule Sidibe"
+        },
+        {
+          "time": "19'",
+          "outcome": "Goal",
+          "goalTarget": "High Right",
+          "playerName": "David López"
+        },
+        {
+          "time": "24'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Soule Sidibe"
+        },
+        {
+          "time": "59'",
+          "outcome": "Goal",
+          "goalTarget": "Low Right",
+          "playerName": "Faysal Chouaib"
+        }
+      ]
+    },
+    "league": {
+      "id": 722432,
+      "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+      "name": "UEFA Europa Conference League",
+      "season": 2026
+    },
+    "news": []
+  }
+]

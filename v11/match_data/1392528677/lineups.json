@@ -1,0 +1,310 @@
+{
+  "homeTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "Jenson Jones",
+        "number": 48,
+        "position": "Defender",
+        "id": 61343408
+      },
+      {
+        "name": "Jules Ahoka",
+        "number": 29,
+        "position": "Midfielder",
+        "id": 106660722
+      },
+      {
+        "name": "T. Meunier",
+        "number": 12,
+        "position": "Defender",
+        "id": 42658
+      },
+      {
+        "name": "S. Moore",
+        "number": 21,
+        "position": "Goalkeeper",
+        "id": 3073483
+      },
+      {
+        "name": "N. Mukiele",
+        "number": 20,
+        "position": "Defender",
+        "id": 184660
+      },
+      {
+        "name": "L. O&apos;Nien",
+        "number": 13,
+        "position": "Defender",
+        "id": 3205825
+      },
+      {
+        "name": "T. Proctor",
+        "number": 77,
+        "position": null,
+        "id": 89749282
+      },
+      {
+        "name": "T. Ogunsuyi",
+        "number": 47,
+        "position": "Forward",
+        "id": 64519133
+      },
+      {
+        "name": "C. Talbi",
+        "number": 7,
+        "position": "Forward",
+        "id": 54202253
+      },
+      {
+        "name": "J. Whittaker",
+        "number": 40,
+        "position": "Midfielder",
+        "id": 58405480
+      },
+      {
+        "name": "Joe Cowan",
+        "number": 60,
+        "position": "Goalkeeper",
+        "id": null
+      },
+      {
+        "name": "W. Isidor",
+        "number": 18,
+        "position": "Forward",
+        "id": 13538161
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "R. Roefs",
+          "number": 22,
+          "position": "Goalkeeper",
+          "id": 31320450
+        }
+      ],
+      [
+        {
+          "name": "Reinildo",
+          "number": 17,
+          "position": "Defender",
+          "id": 3578379
+        },
+        {
+          "name": "O. Alderete",
+          "number": 15,
+          "position": "Defender",
+          "id": 993202
+        },
+        {
+          "name": "K. Danso",
+          "number": 4,
+          "position": "Defender",
+          "id": 4071361
+        },
+        {
+          "name": "T. Hume",
+          "number": 32,
+          "position": "Defender",
+          "id": 19178635
+        }
+      ],
+      [
+        {
+          "name": "N. Sadiki",
+          "number": 27,
+          "position": "Midfielder",
+          "id": 58818445
+        },
+        {
+          "name": "M. Fofana",
+          "number": 39,
+          "position": "Forward",
+          "id": 58177182
+        }
+      ],
+      [
+        {
+          "name": "N. Angulo",
+          "number": 10,
+          "position": "Forward",
+          "id": 50158577
+        },
+        {
+          "name": "E. Le Fée",
+          "number": 28,
+          "position": "Midfielder",
+          "id": 3322872
+        },
+        {
+          "name": "C. Rigg",
+          "number": 11,
+          "position": "Midfielder",
+          "id": 54611515
+        }
+      ],
+      [
+        {
+          "name": "Timur Tuterov",
+          "number": 57,
+          "position": "Forward",
+          "id": 64405467
+        }
+      ]
+    ],
+    "id": 635630,
+    "logo": "https://highlightly.net/soccer/images/teams/635630.png",
+    "name": "Sunderland"
+  },
+  "awayTeam": {
+    "formation": "4-3-3",
+    "substitutes": [
+      {
+        "name": "H. Finndell",
+        "number": 14,
+        "position": "Midfielder",
+        "id": 7735560
+      },
+      {
+        "name": "N. Wojtuszek",
+        "number": 15,
+        "position": "Midfielder",
+        "id": 23936990
+      },
+      {
+        "name": "B. Wdowik",
+        "number": 20,
+        "position": "Defender",
+        "id": 19683853
+      },
+      {
+        "name": "Y. Sylla",
+        "number": 17,
+        "position": "Forward",
+        "id": 47900874
+      },
+      {
+        "name": "D. Stojinović",
+        "number": 3,
+        "position": "Defender",
+        "id": 17671836
+      },
+      {
+        "name": "O. Sow",
+        "number": 30,
+        "position": "Midfielder",
+        "id": 63560378
+      },
+      {
+        "name": "M. Perchel",
+        "number": 1,
+        "position": "Goalkeeper",
+        "id": 76267947
+      },
+      {
+        "name": "Sergio Lozano",
+        "number": 21,
+        "position": "Forward",
+        "id": 29326304
+      },
+      {
+        "name": "A. Konstantopoulos",
+        "number": 44,
+        "position": "Defender",
+        "id": 42569681
+      },
+      {
+        "name": "Jesús Imaz",
+        "number": 11,
+        "position": "Midfielder",
+        "id": 6518239
+      },
+      {
+        "name": "J. Agbonifo",
+        "number": 10,
+        "position": "Forward",
+        "id": 62283326
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "S. Abramowicz",
+          "number": 50,
+          "position": "Goalkeeper",
+          "id": 54961529
+        }
+      ],
+      [
+        {
+          "name": "Guilherme Manuel Serrão Montóia",
+          "number": 23,
+          "position": "Defender",
+          "id": 62196064
+        },
+        {
+          "name": "Y. Kobayashi",
+          "number": 4,
+          "position": "Defender",
+          "id": 5351150
+        },
+        {
+          "name": "Bernardo Vital",
+          "number": 5,
+          "position": "Defender",
+          "id": 44623880
+        },
+        {
+          "name": "Rodrigo Conceição",
+          "number": 27,
+          "position": "Defender",
+          "id": 6692280
+        }
+      ],
+      [
+        {
+          "name": "A. Klynge",
+          "number": 19,
+          "position": "Midfielder",
+          "id": 42615566
+        },
+        {
+          "name": "T. Romanczuk",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 6517756
+        },
+        {
+          "name": "Eryk Kozlowski",
+          "number": 85,
+          "position": "Midfielder",
+          "id": 79126824
+        }
+      ],
+      [
+        {
+          "name": "K. Szmyt",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 6578292
+        },
+        {
+          "name": "N. Prelec",
+          "number": 99,
+          "position": "Forward",
+          "id": 32852848
+        },
+        {
+          "name": "K. Jóźwiak",
+          "number": 72,
+          "position": "Forward",
+          "id": 6530153
+        }
+      ]
+    ],
+    "id": 286720,
+    "logo": "https://highlightly.net/soccer/images/teams/286720.png",
+    "name": "Jagiellonia"
+  }
+}

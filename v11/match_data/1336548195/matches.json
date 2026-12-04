@@ -1,0 +1,1186 @@
+[
+  {
+    "venue": {
+      "city": "San Sebastian",
+      "name": "Reale Arena",
+      "country": "Spain",
+      "capacity": "32000"
+    },
+    "referee": {
+      "name": "Sanchez Martinez, Jose Maria",
+      "nationality": "Spain"
+    },
+    "forecast": {
+      "status": "cloudy",
+      "temperature": "11.11°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "time": "36",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Hector Fort",
+        "playerId": 62284453,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "51",
+        "type": "Goal",
+        "assist": "Yan Diomande",
+        "player": "Eduardo Camavinga",
+        "playerId": 355481,
+        "substituted": null,
+        "assistingPlayerId": 82718090
+      },
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "time": "59",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Aihen Muñoz",
+        "playerId": 7615937,
+        "substituted": "Sergio Gómez",
+        "assistingPlayerId": 3857
+      },
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "time": "59",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Hector Fort",
+        "playerId": 62284453,
+        "substituted": "Igor Zubeldia",
+        "assistingPlayerId": 7617708
+      },
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "time": "59",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Pablo Marin",
+        "playerId": 46707220,
+        "substituted": "Gonçalo Guedes",
+        "assistingPlayerId": 149079
+      },
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "time": "59",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Igor Zubeldia",
+        "playerId": 7617708,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "65",
+        "type": "Goal",
+        "assist": "Arda Güler",
+        "player": "Antonio Rüdiger",
+        "playerId": 368039,
+        "substituted": null,
+        "assistingPlayerId": 47006358
+      },
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "time": "68",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Jon Martin",
+        "playerId": 65216907,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "71",
+        "type": "Goal",
+        "assist": null,
+        "player": "Arda Güler",
+        "playerId": 47006358,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "76",
+        "type": "Goal",
+        "assist": "Arda Güler",
+        "player": "Vinícius",
+        "playerId": 122836,
+        "substituted": null,
+        "assistingPlayerId": 47006358
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "80",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Yan Diomande",
+        "playerId": 82718090,
+        "substituted": "Denzel Dumfries",
+        "assistingPlayerId": 36540
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "80",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Arda Güler",
+        "playerId": 47006358,
+        "substituted": "Bernardo Silva",
+        "assistingPlayerId": 102550
+      },
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "time": "80",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Mikel Oyarzabal",
+        "playerId": 7619157,
+        "substituted": "Arsen Zakharyan",
+        "assistingPlayerId": 43302714
+      },
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "time": "80",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Benat Turrientes",
+        "playerId": 29582938,
+        "substituted": "Alex Lebarbier",
+        "assistingPlayerId": 56935228
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "82",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Dean Huijsen",
+        "playerId": 58201171,
+        "substituted": "Éder Militão",
+        "assistingPlayerId": 60046
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "82",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Marc Cucurella",
+        "playerId": 7628334,
+        "substituted": "Álvaro Fernández Carreras",
+        "assistingPlayerId": 45772454
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "83",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Kylian Mbappé",
+        "playerId": 44912,
+        "substituted": "Carlos Espí",
+        "assistingPlayerId": 72530171
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "time": "90+3",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Aurelien Tchouameni",
+        "playerId": 204785,
+        "substituted": null,
+        "assistingPlayerId": null
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T18:00:33.726Z",
+          "probabilities": {
+            "away": "69.22%",
+            "draw": "17.16%",
+            "home": "13.62%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T18:10:15.170Z",
+          "probabilities": {
+            "away": "67.17%",
+            "draw": "17.98%",
+            "home": "14.85%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T18:20:19.366Z",
+          "probabilities": {
+            "away": "66.04%",
+            "draw": "19.26%",
+            "home": "14.70%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T18:30:38.367Z",
+          "probabilities": {
+            "away": "64.99%",
+            "draw": "20.60%",
+            "home": "14.42%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T18:40:37.657Z",
+          "probabilities": {
+            "away": "63.69%",
+            "draw": "22.50%",
+            "home": "13.81%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T18:50:18.753Z",
+          "probabilities": {
+            "away": "60.36%",
+            "draw": "25.31%",
+            "home": "14.32%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T19:00:21.061Z",
+          "probabilities": {
+            "away": "60.33%",
+            "draw": "25.57%",
+            "home": "14.10%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T19:10:41.371Z",
+          "probabilities": {
+            "away": "75.27%",
+            "draw": "18.80%",
+            "home": "5.92%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T19:20:43.389Z",
+          "probabilities": {
+            "away": "81.31%",
+            "draw": "14.89%",
+            "home": "3.80%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T19:30:19.988Z",
+          "probabilities": {
+            "away": "93.84%",
+            "draw": "5.06%",
+            "home": "1.10%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T19:40:45.821Z",
+          "probabilities": {
+            "away": "94.29%",
+            "draw": "4.69%",
+            "home": "1.01%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T19:51:01.785Z",
+          "probabilities": {
+            "away": "93.66%",
+            "draw": "5.24%",
+            "home": "1.10%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-11-25T11:10:00.739Z",
+          "probabilities": {
+            "away": "65.55%",
+            "draw": "18.41%",
+            "home": "16.03%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-11-26T12:49:27.163Z",
+          "probabilities": {
+            "away": "65.66%",
+            "draw": "18.33%",
+            "home": "16.01%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-11-27T10:14:46.924Z",
+          "probabilities": {
+            "away": "66.63%",
+            "draw": "18.01%",
+            "home": "15.37%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-11-28T11:30:12.265Z",
+          "probabilities": {
+            "away": "66.69%",
+            "draw": "17.90%",
+            "home": "15.40%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-11-29T11:14:34.493Z",
+          "probabilities": {
+            "away": "65.10%",
+            "draw": "18.65%",
+            "home": "16.26%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-11-30T09:15:20.311Z",
+          "probabilities": {
+            "away": "64.77%",
+            "draw": "18.62%",
+            "home": "16.60%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-01T09:34:55.832Z",
+          "probabilities": {
+            "away": "65.50%",
+            "draw": "18.29%",
+            "home": "16.20%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Real Madrid is most likely to win the game against Real Sociedad.",
+          "generatedAt": "2026-12-02T09:17:39.414Z",
+          "probabilities": {
+            "away": "67.82%",
+            "draw": "17.23%",
+            "home": "14.95%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 467132,
+          "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+          "name": "Real Sociedad"
+        },
+        "statistics": [
+          {
+            "value": 0.25,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 0,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 86,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 9,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.24,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 1,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 6,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 218,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 224,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 19,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 35,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 12,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 7,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 74,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 72,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 9,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 12,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 7,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 21,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 20,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 6,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 9,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 7,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 13,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.38,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 54,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.44,
+            "displayName": "Possession"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 4,
+            "displayName": "Corners"
+          },
+          {
+            "value": 2,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 382,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 1,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 4,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 436,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 4,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 10,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 3,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 461175,
+          "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+          "name": "Real Madrid"
+        },
+        "statistics": [
+          {
+            "value": 1.74,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 2,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 89,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 10,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 1.16,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 4,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 17,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 238,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 335,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 34,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 53,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 16,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 14,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 140,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 84,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 7,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 13,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 10,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 14,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 7,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 3,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 9,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 10,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 26,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.56,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 53,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.56,
+            "displayName": "Possession"
+          },
+          {
+            "value": 9,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 12,
+            "displayName": "Corners"
+          },
+          {
+            "value": 4,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 503,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 2,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 11,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 556,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 3,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 9,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 1,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1336548195,
+    "round": "Regular Season - 23",
+    "date": "2026-12-02T18:00:00.000Z",
+    "country": {
+      "code": "ES",
+      "name": "Spain",
+      "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 4",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 461175,
+      "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+      "name": "Real Madrid",
+      "topPlayers": [
+        {
+          "name": "Kylian Mbappe",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.27
+            },
+            {
+              "name": "Shots On Target",
+              "value": 3
+            },
+            {
+              "name": "Minutes",
+              "value": 82
+            }
+          ]
+        },
+        {
+          "name": "Arda Güler",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.07
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 79
+            }
+          ]
+        },
+        {
+          "name": "Antonio Rüdiger",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 0
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "17'",
+          "outcome": "Saved",
+          "goalTarget": "High Centre",
+          "playerName": "Vinicius Júnior"
+        },
+        {
+          "time": "20'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Yan Diomande"
+        },
+        {
+          "time": "22'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Yan Diomande"
+        },
+        {
+          "time": "25'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Right",
+          "playerName": "Vinicius Júnior"
+        },
+        {
+          "time": "25'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Kylian Mbappe"
+        },
+        {
+          "time": "28'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Aurélien Tchouaméni"
+        },
+        {
+          "time": "33'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Kylian Mbappe"
+        },
+        {
+          "time": "40'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Federico Valverde"
+        },
+        {
+          "time": "46'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Vinicius Júnior"
+        },
+        {
+          "time": "51'",
+          "outcome": "Goal",
+          "goalTarget": "High Right",
+          "playerName": "Eduardo Camavinga"
+        },
+        {
+          "time": "63'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Aurélien Tchouaméni"
+        },
+        {
+          "time": "64'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Kylian Mbappe"
+        },
+        {
+          "time": "65'",
+          "outcome": "Goal",
+          "goalTarget": "High Centre",
+          "playerName": "Antonio Rüdiger"
+        },
+        {
+          "time": "66'",
+          "outcome": "Missed",
+          "goalTarget": "High Right",
+          "playerName": "Kylian Mbappe"
+        },
+        {
+          "time": "71'",
+          "outcome": "Goal",
+          "goalTarget": "Low Left",
+          "playerName": "Arda Güler"
+        },
+        {
+          "time": "77'",
+          "outcome": "Goal",
+          "goalTarget": "Low Left",
+          "playerName": "Vinicius Júnior"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 467132,
+      "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+      "name": "Real Sociedad",
+      "topPlayers": [
+        {
+          "name": "Mikel Oyarzabal",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.06
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 79
+            }
+          ]
+        },
+        {
+          "name": "Luka Sučić",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        },
+        {
+          "name": "Mamadou Sarr",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 2
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "7'",
+          "outcome": "Missed",
+          "goalTarget": "High Right",
+          "playerName": "Beñat Turrientes"
+        },
+        {
+          "time": "27'",
+          "outcome": "Saved",
+          "goalTarget": "High Left",
+          "playerName": "Héctor Fort"
+        },
+        {
+          "time": "49'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Pablo Marín"
+        },
+        {
+          "time": "49'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Mikel Oyarzabal"
+        },
+        {
+          "time": "67'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Beñat Turrientes"
+        },
+        {
+          "time": "73'",
+          "outcome": "Saved",
+          "goalTarget": "High Centre",
+          "playerName": "Mikel Oyarzabal"
+        },
+        {
+          "time": "76'",
+          "outcome": "Saved",
+          "goalTarget": "High Right",
+          "playerName": "Goncalo Guedes"
+        },
+        {
+          "time": "79'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Beñat Turrientes"
+        }
+      ]
+    },
+    "league": {
+      "id": 119924,
+      "logo": "https://highlightly.net/soccer/images/leagues/119924.png",
+      "name": "La Liga",
+      "season": 2026
+    },
+    "news": [
+      {
+        "url": "https://www.goal.com/en/news/endrick-chooses-ac-milan-january-deal-possible-their-offer-and-proposed-terms-with-real-madrid/blt48b7f3d91bff8bc0",
+        "image": "https://assets.goal.com/images/v3/getty-2306369089/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2306369089.jpg",
+        "title": "Endrick chooses AC Milan, January deal possible: their offer and proposed terms with Real Madrid",
+        "datePublished": "2026-12-03T15:54:03Z"
+      },
+      {
+        "url": "https://www.goal.com/en/news/spanish-referees-decide-on-mourinho-complaint-after-hidden-cats-remark/bltc00f6c45366a8ef1",
+        "image": "https://assets.goal.com/images/v3/getty-2307883457/crop/MM5DIOBRGY5DENZQHE5G433XMU5DAORYG4======/GettyImages-2307883457.jpg",
+        "title": "Spanish referees decide on Mourinho complaint after 'hidden cats' remark",
+        "datePublished": "2026-12-03T14:44:04Z"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/20bf/live/a27a99e0-eeae-11f1-99b6-a35a62fa4264.jpg",
+        "title": "Real Madrid thrash Real Sociedad to keep pressure on Barcelona",
+        "datePublished": "2026-12-03T00:14:42Z"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4a2e/live/6ca5f120-ee68-11f1-96aa-933bdc599977.jpg",
+        "title": "Innocent Bellingham 'in prison' after losing appeal - Mourinho",
+        "datePublished": "2026-12-02T22:27:57Z"
+      },
+      {
+        "url": "https://www.skysports.com/watch/video/13619343/real-sociedad-0-4-real-madrid-la-liga-highlights",
+        "image": "https://e2.365dm.com/26/12/1920x1080/skysports-football-la-liga_7422868.jpg?20261202222130",
+        "title": "Vinicius Jr strikes as Real Madrid thrash Real Sociedad",
+        "datePublished": "2026-12-02T22:14:00Z"
+      },
+      {
+        "url": "https://www.goal.com/en/news/mourinho-hidden-cats-stopped-bellingham-and-tried-to-finish-us-off/blt9158c25831f05f05",
+        "image": "https://assets.goal.com/images/v3/getty-2307365439/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORYG4======/GettyImages-2307365439.jpg",
+        "title": "Mourinho: 'Hidden cats' stopped Bellingham and tried to finish us off",
+        "datePublished": "2026-12-02T21:35:29Z"
+      },
+      {
+        "url": "https://www.goal.com/en/news/vinicius-produces-unusual-reaction-to-boos/blt00955ee3a7b3f8cc",
+        "image": "https://assets.goal.com/images/v3/getty-2307886362/crop/MM5DGNZUGQ5DEMJQGY5G433XMU5DAORRHE3A====/GettyImages-2307886362.jpg",
+        "title": "Vinicius produces unusual reaction to boos",
+        "datePublished": "2026-12-02T19:21:26Z"
+      },
+      {
+        "url": "https://www.goal.com/en/news/real-madrid-wonderkid-endrick-eur70m-san-siro-kaka-luka-modric-rossoneri-roma-january-deal/blt38c205f4367c304e",
+        "image": "https://assets.goal.com/images/v3/getty-2306369089/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/GettyImages-2306369089.jpg",
+        "title": "Real Madrid wonderkid Endrick pushes for €70m San Siro switch as Kaka & Luka Modric help Rossoneri beat Roma to January deal",
+        "datePublished": "2026-12-02T18:16:12Z"
+      },
+      {
+        "url": "https://sports.yahoo.com/soccer/articles/just-bellingham-not-play-vs-130600609.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/d08548a8cf3ef83769b9a69eba9815c509039cc0efcc109fd0c82f491fa63bc3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmadrid_universal_articles_561%2F4470b4b0aac56c19f4a7cef3eb9d9f38.jpg",
+        "title": "Just in: Bellingham will not play vs Real Sociedad as Real Madrid’s latest appeal rejected",
+        "datePublished": "2026-12-02T14:48:22Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,312 @@
+{
+  "homeTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "Dani Díaz",
+        "number": 30,
+        "position": "Forward",
+        "id": 66450972
+      },
+      {
+        "name": "Gorka Carrera",
+        "number": 27,
+        "position": "Forward",
+        "id": 64973475
+      },
+      {
+        "name": "Gonçalo Guedes",
+        "number": 11,
+        "position": "Forward",
+        "id": 149079
+      },
+      {
+        "name": "Jon Gorrotxategi",
+        "number": 4,
+        "position": "Midfielder",
+        "id": 46312448
+      },
+      {
+        "name": "Sergio Gómez",
+        "number": 17,
+        "position": "Forward",
+        "id": 3857
+      },
+      {
+        "name": "T. Kubo",
+        "number": 14,
+        "position": "Forward",
+        "id": 5290936
+      },
+      {
+        "name": "A. Lebarbier",
+        "number": 28,
+        "position": "Midfielder",
+        "id": 56935228
+      },
+      {
+        "name": "Unai Marrero",
+        "number": 13,
+        "position": "Goalkeeper",
+        "id": 30563106
+      },
+      {
+        "name": "Jon Pacheco",
+        "number": 16,
+        "position": "Defender",
+        "id": 29390060
+      },
+      {
+        "name": "A. Zakharyan",
+        "number": 23,
+        "position": "Midfielder",
+        "id": 43302714
+      },
+      {
+        "name": "Zubeldia",
+        "number": 5,
+        "position": "Defender",
+        "id": 7617708
+      },
+      {
+        "name": "Luken Beitia",
+        "number": 34,
+        "position": "Defender",
+        "id": 56199297
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "Álex Remiro",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 7610463
+        }
+      ],
+      [
+        {
+          "name": "Aihen Muñoz",
+          "number": 3,
+          "position": "Defender",
+          "id": 7615937
+        },
+        {
+          "name": "M. Sarr",
+          "number": 19,
+          "position": "Defender",
+          "id": 44465778
+        },
+        {
+          "name": "Jon Martín",
+          "number": 6,
+          "position": "Defender",
+          "id": 65216907
+        },
+        {
+          "name": "Héctor Fort",
+          "number": 22,
+          "position": "Defender",
+          "id": 62284453
+        }
+      ],
+      [
+        {
+          "name": "Carlos Soler",
+          "number": 18,
+          "position": "Midfielder",
+          "id": 149884
+        },
+        {
+          "name": "Beñat Turrientes",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 29582938
+        }
+      ],
+      [
+        {
+          "name": "J. Ochieng",
+          "number": 12,
+          "position": "Midfielder",
+          "id": 62329533
+        },
+        {
+          "name": "L. Sučić",
+          "number": 24,
+          "position": "Midfielder",
+          "id": 1180606
+        },
+        {
+          "name": "Pablo Marín",
+          "number": 15,
+          "position": "Midfielder",
+          "id": 46707220
+        }
+      ],
+      [
+        {
+          "name": "Mikel Oyarzabal",
+          "number": 10,
+          "position": "Forward",
+          "id": 7619157
+        }
+      ]
+    ],
+    "id": 467132,
+    "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+    "name": "Real Sociedad"
+  },
+  "awayTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "Carlos Espí",
+        "number": 19,
+        "position": "Forward",
+        "id": 72530171
+      },
+      {
+        "name": "Brahim Díaz",
+        "number": 21,
+        "position": "Midfielder",
+        "id": 119938
+      },
+      {
+        "name": "T. Alexander-Arnold",
+        "number": 12,
+        "position": "Defender",
+        "id": 45717
+      },
+      {
+        "name": "D. Dumfries",
+        "number": 24,
+        "position": "Defender",
+        "id": 36540
+      },
+      {
+        "name": "Álvaro Fernández",
+        "number": 18,
+        "position": "Defender",
+        "id": 45772454
+      },
+      {
+        "name": "A. Lunin",
+        "number": 13,
+        "position": "Goalkeeper",
+        "id": 7631554
+      },
+      {
+        "name": "F. Mendy",
+        "number": 23,
+        "position": "Defender",
+        "id": 105287
+      },
+      {
+        "name": "Sergio Mestre",
+        "number": 26,
+        "position": "Goalkeeper",
+        "id": 62286546
+      },
+      {
+        "name": "Éder Militão",
+        "number": 3,
+        "position": "Defender",
+        "id": 60046
+      },
+      {
+        "name": "Bernardo Silva",
+        "number": 20,
+        "position": "Midfielder",
+        "id": 102550
+      },
+      {
+        "name": "Thiago Pitarch",
+        "number": 27,
+        "position": "Midfielder",
+        "id": 82024824
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "T. Courtois",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 117684
+        }
+      ],
+      [
+        {
+          "name": "Marc Cucurella",
+          "number": 17,
+          "position": "Defender",
+          "id": 7628334
+        },
+        {
+          "name": "D. Huijsen",
+          "number": 4,
+          "position": "Defender",
+          "id": 58201171
+        },
+        {
+          "name": "A. Rüdiger",
+          "number": 22,
+          "position": "Defender",
+          "id": 368039
+        },
+        {
+          "name": "F. Valverde",
+          "number": 8,
+          "position": "Defender",
+          "id": 121870
+        }
+      ],
+      [
+        {
+          "name": "E. Camavinga",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 355481
+        },
+        {
+          "name": "A. Tchouaméni",
+          "number": 14,
+          "position": "Midfielder",
+          "id": 204785
+        }
+      ],
+      [
+        {
+          "name": "Vinícius Júnior",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 122836
+        },
+        {
+          "name": "A. Güler",
+          "number": 15,
+          "position": "Midfielder",
+          "id": 47006358
+        },
+        {
+          "name": "Y. Diomande",
+          "number": 25,
+          "position": "Midfielder",
+          "id": 82718090
+        }
+      ],
+      [
+        {
+          "name": "Kylian Mbappé",
+          "number": 10,
+          "position": "Forward",
+          "id": 44912
+        }
+      ]
+    ],
+    "id": 461175,
+    "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+    "name": "Real Madrid"
+  }
+}

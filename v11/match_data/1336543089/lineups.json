@@ -1,0 +1,310 @@
+{
+  "homeTeam": {
+    "formation": "4-2-3-1",
+    "substitutes": [
+      {
+        "name": "K. Adeyemi",
+        "number": 14,
+        "position": "Forward",
+        "id": 1180928
+      },
+      {
+        "name": "W. Szczęsny",
+        "number": 13,
+        "position": "Goalkeeper",
+        "id": 137165
+      },
+      {
+        "name": "Alejandro Balde",
+        "number": 3,
+        "position": "Defender",
+        "id": 26070562
+      },
+      {
+        "name": "A. Campos",
+        "number": 41,
+        "position": "Defender",
+        "id": 91447993
+      },
+      {
+        "name": "João Cancelo",
+        "number": 2,
+        "position": "Defender",
+        "id": 137809
+      },
+      {
+        "name": "A. Christensen",
+        "number": 15,
+        "position": "Defender",
+        "id": 367556
+      },
+      {
+        "name": "B. Farinas",
+        "number": 4,
+        "position": "Midfielder",
+        "id": 92542793
+      },
+      {
+        "name": "Gabriel Jesus",
+        "number": 9,
+        "position": "Forward",
+        "id": 103677
+      },
+      {
+        "name": "Gavi",
+        "number": 6,
+        "position": "Midfielder",
+        "id": 47763541
+      },
+      {
+        "name": "O. Goren",
+        "number": 32,
+        "position": "Midfielder",
+        "id": 91448476
+      },
+      {
+        "name": "D. Livaković",
+        "number": 25,
+        "position": "Goalkeeper",
+        "id": 210259
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "Joan García",
+          "number": 1,
+          "position": "Goalkeeper",
+          "id": 29417752
+        }
+      ],
+      [
+        {
+          "name": "Gerard Martín",
+          "number": 18,
+          "position": "Defender",
+          "id": 29254015
+        },
+        {
+          "name": "Eric García",
+          "number": 24,
+          "position": "Defender",
+          "id": 99813
+        },
+        {
+          "name": "Pau Cubarsí Paredes",
+          "number": 5,
+          "position": "Defender",
+          "id": 63856457
+        },
+        {
+          "name": "J. Koundé",
+          "number": 23,
+          "position": "Defender",
+          "id": 202531
+        }
+      ],
+      [
+        {
+          "name": "Pedri",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 21511203
+        },
+        {
+          "name": "Rodri",
+          "number": 16,
+          "position": "Midfielder",
+          "id": 7238
+        }
+      ],
+      [
+        {
+          "name": "A. Gordon",
+          "number": 17,
+          "position": "Midfielder",
+          "id": 22344861
+        },
+        {
+          "name": "Dani Olmo",
+          "number": 20,
+          "position": "Midfielder",
+          "id": 213157
+        },
+        {
+          "name": "Lamine Yamal",
+          "number": 10,
+          "position": "Midfielder",
+          "id": 62279462
+        }
+      ],
+      [
+        {
+          "name": "Raphinha",
+          "number": 11,
+          "position": "Forward",
+          "id": 241010
+        }
+      ]
+    ],
+    "id": 450963,
+    "logo": "https://highlightly.net/soccer/images/teams/450963.png",
+    "name": "Barcelona"
+  },
+  "awayTeam": {
+    "formation": "4-4-2",
+    "substitutes": [
+      {
+        "name": "J. Musso",
+        "number": 1,
+        "position": "Goalkeeper",
+        "id": 397019
+      },
+      {
+        "name": "Rodrigo Mendoza",
+        "number": 4,
+        "position": "Midfielder",
+        "id": 54960885
+      },
+      {
+        "name": "Dani MartÃ­nez",
+        "number": 30,
+        "position": "Defender",
+        "id": 62286063
+      },
+      {
+        "name": "R. Hueso",
+        "number": 26,
+        "position": "Defender",
+        "id": 88355183
+      },
+      {
+        "name": "M. Hjulmand",
+        "number": 23,
+        "position": "Midfielder",
+        "id": 1241786
+      },
+      {
+        "name": "Javier Gil",
+        "number": 45,
+        "position": "Defender",
+        "id": 70345079
+      },
+      {
+        "name": "Salvador Esquivel",
+        "number": 25,
+        "position": "Goalkeeper",
+        "id": 63305032
+      },
+      {
+        "name": "J. David",
+        "number": 15,
+        "position": "Forward",
+        "id": 1366883
+      },
+      {
+        "name": "J. Castillo",
+        "number": 46,
+        "position": "Midfielder",
+        "id": 88355344
+      },
+      {
+        "name": "J. Cardoso",
+        "number": 5,
+        "position": "Midfielder",
+        "id": 21442939
+      },
+      {
+        "name": "Arnau Ortiz",
+        "number": 16,
+        "position": "Forward",
+        "id": 29615782
+      },
+      {
+        "name": "O. Vargas",
+        "number": 3,
+        "position": "Midfielder",
+        "id": 50454817
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "J. Oblak",
+          "number": 13,
+          "position": "Goalkeeper",
+          "id": 4823
+        }
+      ],
+      [
+        {
+          "name": "Álex Grimaldo",
+          "number": 22,
+          "position": "Defender",
+          "id": 90797
+        },
+        {
+          "name": "D. Hancko",
+          "number": 17,
+          "position": "Defender",
+          "id": 4894393
+        },
+        {
+          "name": "Robin Le Normand",
+          "number": 24,
+          "position": "Defender",
+          "id": 7615615
+        },
+        {
+          "name": "M. Llorente",
+          "number": 14,
+          "position": "Defender",
+          "id": 88341981
+        }
+      ],
+      [
+        {
+          "name": "Álex Baena",
+          "number": 10,
+          "position": "Midfielder",
+          "id": 29337413
+        },
+        {
+          "name": "Koke",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 8204
+        },
+        {
+          "name": "Pablo Barrios",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 54191788
+        },
+        {
+          "name": "G. Simeone",
+          "number": 20,
+          "position": "Midfielder",
+          "id": 52153689
+        }
+      ],
+      [
+        {
+          "name": "J. Álvarez",
+          "number": 19,
+          "position": "Forward",
+          "id": 967603
+        },
+        {
+          "name": "Lee Kang-In",
+          "number": 7,
+          "position": "Forward",
+          "id": 149401
+        }
+      ]
+    ],
+    "id": 451814,
+    "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+    "name": "Atlético Madrid"
+  }
+}

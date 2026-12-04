@@ -1,0 +1,292 @@
+{
+  "homeTeam": {
+    "formation": "4-3-3",
+    "substitutes": [
+      {
+        "name": "B. Arellano",
+        "number": 70,
+        "position": "Forward",
+        "id": 93564499
+      },
+      {
+        "name": "L. Diaby",
+        "number": 23,
+        "position": "Defender",
+        "id": 98205163
+      },
+      {
+        "name": "Rafinha",
+        "number": 99,
+        "position": "Forward",
+        "id": 30140320
+      },
+      {
+        "name": "Robin Hugues Lafarge",
+        "number": 18,
+        "position": "Defender",
+        "id": null
+      },
+      {
+        "name": "Marc Jurado",
+        "number": 21,
+        "position": "Defender",
+        "id": 94414740
+      },
+      {
+        "name": "Pol Freixanet",
+        "number": 1,
+        "position": "Goalkeeper",
+        "id": null
+      },
+      {
+        "name": "R. Rosaria",
+        "number": 27,
+        "position": "Goalkeeper",
+        "id": 91493717
+      },
+      {
+        "name": "A. Prelado",
+        "number": 44,
+        "position": "Forward",
+        "id": 91474719
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "Javi Díaz",
+          "number": 13,
+          "position": "Goalkeeper",
+          "id": 327628
+        }
+      ],
+      [
+        {
+          "name": "J. Torres",
+          "number": 3,
+          "position": "Defender",
+          "id": 19761294
+        },
+        {
+          "name": "Habib Hernandez Anwar",
+          "number": 2,
+          "position": "Defender",
+          "id": 94773287
+        },
+        {
+          "name": "Álex Sánchez",
+          "number": 4,
+          "position": "Defender",
+          "id": 43546468
+        },
+        {
+          "name": "M. Pochettino",
+          "number": 24,
+          "position": "Defender",
+          "id": 24923276
+        }
+      ],
+      [
+        {
+          "name": "Pablo Serafín",
+          "number": 19,
+          "position": "Midfielder",
+          "id": 53503030
+        },
+        {
+          "name": "Víctor Alonso",
+          "number": 6,
+          "position": "Midfielder",
+          "id": 19741330
+        },
+        {
+          "name": "David López",
+          "number": 8,
+          "position": "Midfielder",
+          "id": 29623993
+        }
+      ],
+      [
+        {
+          "name": "S. Sidibe",
+          "number": 31,
+          "position": "Forward",
+          "id": 30301159
+        },
+        {
+          "name": "Faysal Chouaib",
+          "number": 9,
+          "position": "Forward",
+          "id": 29415176
+        },
+        {
+          "name": "Juan Cámara",
+          "number": 7,
+          "position": "Forward",
+          "id": 6482980
+        }
+      ]
+    ],
+    "id": 2844826,
+    "logo": "https://highlightly.net/soccer/images/teams/2844826.png",
+    "name": "Inter Club d'Escaldes"
+  },
+  "awayTeam": {
+    "formation": "3-4-2-1",
+    "substitutes": [
+      {
+        "name": "G. Olsen",
+        "number": 45,
+        "position": "Forward",
+        "id": 91440909
+      },
+      {
+        "name": "G. Vianney",
+        "number": 44,
+        "position": "Forward",
+        "id": 101928610
+      },
+      {
+        "name": "T. Breum-Harild",
+        "number": 51,
+        "position": "Goalkeeper",
+        "id": 91509656
+      },
+      {
+        "name": "F. Beijmo",
+        "number": 2,
+        "position": "Defender",
+        "id": 4075386
+      },
+      {
+        "name": "B. Meling",
+        "number": 24,
+        "position": "Defender",
+        "id": 189007
+      },
+      {
+        "name": "T. Maseko",
+        "number": 12,
+        "position": "Forward",
+        "id": 57127945
+      },
+      {
+        "name": "R. Huescas",
+        "number": 13,
+        "position": "Defender",
+        "id": 49942193
+      },
+      {
+        "name": "W. Clem",
+        "number": 36,
+        "position": "Midfielder",
+        "id": 56223286
+      },
+      {
+        "name": "G. Rasmussen",
+        "number": 61,
+        "position": "Goalkeeper",
+        "id": 91521248
+      },
+      {
+        "name": "H. Haraldsen",
+        "number": 40,
+        "position": "Defender",
+        "id": 93692977
+      },
+      {
+        "name": "K. Myrie",
+        "number": 18,
+        "position": "Defender",
+        "id": 81177642
+      },
+      {
+        "name": "Robert",
+        "number": 16,
+        "position": "Midfielder",
+        "id": 68067573
+      }
+    ],
+    "initialLineup": [
+      [
+        {
+          "name": "R. Rúnarsson",
+          "number": 31,
+          "position": "Goalkeeper",
+          "id": 448378
+        }
+      ],
+      [
+        {
+          "name": "A. Markgráf",
+          "number": 6,
+          "position": "Defender",
+          "id": 71459843
+        },
+        {
+          "name": "T. Delaney",
+          "number": 27,
+          "position": "Defender",
+          "id": 2569
+        },
+        {
+          "name": "J. Suzuki",
+          "number": 20,
+          "position": "Defender",
+          "id": 56513408
+        }
+      ],
+      [
+        {
+          "name": "M. López",
+          "number": 15,
+          "position": "Midfielder",
+          "id": 391545
+        },
+        {
+          "name": "M. Emil Madsen",
+          "number": 21,
+          "position": "Midfielder",
+          "id": 2565528
+        },
+        {
+          "name": "A. Král",
+          "number": 33,
+          "position": "Midfielder",
+          "id": 198828
+        },
+        {
+          "name": "M. Carrizo",
+          "number": 7,
+          "position": "Midfielder",
+          "id": 72328921
+        }
+      ],
+      [
+        {
+          "name": "M. Elyounoussi",
+          "number": 10,
+          "position": "Midfielder",
+          "id": 3050460
+        },
+        {
+          "name": "Hunor Vajk Németh",
+          "number": 28,
+          "position": "Midfielder",
+          "id": 67553661
+        }
+      ],
+      [
+        {
+          "name": "V. Dadason",
+          "number": 39,
+          "position": "Forward",
+          "id": 68632522
+        }
+      ]
+    ],
+    "id": 341184,
+    "logo": "https://highlightly.net/soccer/images/teams/341184.png",
+    "name": "FC Copenhagen"
+  }
+}

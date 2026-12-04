@@ -1,0 +1,1014 @@
+[
+  {
+    "venue": {
+      "city": "London",
+      "name": "Stamford Bridge",
+      "country": "England",
+      "capacity": "40044"
+    },
+    "referee": {
+      "name": "Oliver, Michael",
+      "nationality": "England"
+    },
+    "forecast": {
+      "status": "cloudy",
+      "temperature": "5°C"
+    },
+    "events": [
+      {
+        "team": {
+          "id": 520745,
+          "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+          "name": "Fenerbahce"
+        },
+        "time": "19",
+        "type": "VAR Goal Cancelled",
+        "assist": null,
+        "player": "Vedat Muriqi",
+        "playerId": 8057882,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 520745,
+          "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+          "name": "Fenerbahce"
+        },
+        "time": "53",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Ismail Yüksek",
+        "playerId": 34528697,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 468834,
+          "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+          "name": "Shakhtar Donetsk"
+        },
+        "time": "55",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Marlon Gomes",
+        "playerId": 60271470,
+        "substituted": "Isaque",
+        "assistingPlayerId": 74702222
+      },
+      {
+        "team": {
+          "id": 520745,
+          "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+          "name": "Fenerbahce"
+        },
+        "time": "56",
+        "type": "Goal",
+        "assist": null,
+        "player": "Vedat Muriqi",
+        "playerId": 8057882,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 468834,
+          "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+          "name": "Shakhtar Donetsk"
+        },
+        "time": "69",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Valeriy Bondar",
+        "playerId": 108990,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 520745,
+          "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+          "name": "Fenerbahce"
+        },
+        "time": "69",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Kerem Aktürkoğlu",
+        "playerId": 23016553,
+        "substituted": "İrfan Can Kahveci",
+        "assistingPlayerId": 8027131
+      },
+      {
+        "team": {
+          "id": 468834,
+          "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+          "name": "Shakhtar Donetsk"
+        },
+        "time": "73",
+        "type": "Yellow Card",
+        "assist": null,
+        "player": "Pedro Henrique",
+        "playerId": 48288079,
+        "substituted": null,
+        "assistingPlayerId": null
+      },
+      {
+        "team": {
+          "id": 520745,
+          "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+          "name": "Fenerbahce"
+        },
+        "time": "78",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Mason Greenwood",
+        "playerId": 144571,
+        "substituted": "Mattéo Guendouzi",
+        "assistingPlayerId": 234248
+      },
+      {
+        "team": {
+          "id": 468834,
+          "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+          "name": "Shakhtar Donetsk"
+        },
+        "time": "82",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Vinícius Tobias",
+        "playerId": 45046666,
+        "substituted": "Irakli Azarov",
+        "assistingPlayerId": 3960271
+      },
+      {
+        "team": {
+          "id": 468834,
+          "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+          "name": "Shakhtar Donetsk"
+        },
+        "time": "82",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Lassina Traore",
+        "playerId": 89509,
+        "substituted": "Luca Meirelles",
+        "assistingPlayerId": 80515288
+      },
+      {
+        "team": {
+          "id": 520745,
+          "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+          "name": "Fenerbahce"
+        },
+        "time": "86",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Vedat Muriqi",
+        "playerId": 8057882,
+        "substituted": "Romelu Lukaku",
+        "assistingPlayerId": 146181
+      },
+      {
+        "team": {
+          "id": 468834,
+          "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+          "name": "Shakhtar Donetsk"
+        },
+        "time": "89",
+        "type": "Substitution",
+        "assist": null,
+        "player": "Egor Nazaryna",
+        "playerId": 1361892,
+        "substituted": "Prosper Obah",
+        "assistingPlayerId": 68930211
+      }
+    ],
+    "predictions": {
+      "live": [
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T20:10:48.621Z",
+          "probabilities": {
+            "away": "36.37%",
+            "draw": "28.58%",
+            "home": "35.05%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T20:21:17.532Z",
+          "probabilities": {
+            "away": "37.31%",
+            "draw": "30.37%",
+            "home": "32.32%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T20:30:50.931Z",
+          "probabilities": {
+            "away": "37.71%",
+            "draw": "32.81%",
+            "home": "29.48%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T20:40:50.977Z",
+          "probabilities": {
+            "away": "36.43%",
+            "draw": "35.35%",
+            "home": "28.22%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-11-25T20:50:51.224Z",
+          "probabilities": {
+            "away": "35.26%",
+            "draw": "38.45%",
+            "home": "26.29%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-11-25T21:01:14.134Z",
+          "probabilities": {
+            "away": "35.55%",
+            "draw": "38.53%",
+            "home": "25.92%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "The match will most likely result in a draw.",
+          "generatedAt": "2026-11-25T21:11:16.906Z",
+          "probabilities": {
+            "away": "35.26%",
+            "draw": "40.17%",
+            "home": "24.57%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T21:20:58.650Z",
+          "probabilities": {
+            "away": "70.36%",
+            "draw": "22.64%",
+            "home": "7.00%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T21:30:56.172Z",
+          "probabilities": {
+            "away": "74.89%",
+            "draw": "20.44%",
+            "home": "4.68%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T21:41:23.957Z",
+          "probabilities": {
+            "away": "82.57%",
+            "draw": "15.41%",
+            "home": "2.02%"
+          }
+        },
+        {
+          "type": "live",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T21:51:19.999Z",
+          "probabilities": {
+            "away": "90.38%",
+            "draw": "9.02%",
+            "home": "0.60%"
+          }
+        }
+      ],
+      "prematch": [
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-18T10:40:22.557Z",
+          "probabilities": {
+            "away": "36.59%",
+            "draw": "27.27%",
+            "home": "36.14%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-19T10:33:20.430Z",
+          "probabilities": {
+            "away": "36.55%",
+            "draw": "27.33%",
+            "home": "36.12%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-21T12:04:39.232Z",
+          "probabilities": {
+            "away": "36.62%",
+            "draw": "27.33%",
+            "home": "36.05%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-22T11:05:04.775Z",
+          "probabilities": {
+            "away": "36.64%",
+            "draw": "27.20%",
+            "home": "36.15%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-23T09:11:40.276Z",
+          "probabilities": {
+            "away": "36.66%",
+            "draw": "27.22%",
+            "home": "36.11%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-24T11:38:27.665Z",
+          "probabilities": {
+            "away": "36.67%",
+            "draw": "27.27%",
+            "home": "36.06%"
+          }
+        },
+        {
+          "type": "prematch",
+          "modelType": "three-way",
+          "description": "Fenerbahce is most likely to win the game against Shakhtar Donetsk.",
+          "generatedAt": "2026-11-25T10:03:01.838Z",
+          "probabilities": {
+            "away": "38.30%",
+            "draw": "27.40%",
+            "home": "34.30%"
+          }
+        }
+      ]
+    },
+    "statistics": [
+      {
+        "team": {
+          "id": 468834,
+          "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+          "name": "Shakhtar Donetsk"
+        },
+        "statistics": [
+          {
+            "value": 0.5,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 1,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 82,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 14,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.61,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 1,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 12,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 246,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 247,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 15,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 31,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 15,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 6,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 86,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 84,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 8,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 5,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 12,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 18,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 22,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 13,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 27,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 8,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 18,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.25,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 55,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.54,
+            "displayName": "Possession"
+          },
+          {
+            "value": 2,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 3,
+            "displayName": "Corners"
+          },
+          {
+            "value": 0,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 426,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 1,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 3,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 481,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 4,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 12,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 2,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": 520745,
+          "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+          "name": "Fenerbahce"
+        },
+        "statistics": [
+          {
+            "value": 1.69,
+            "displayName": "Expected Goals"
+          },
+          {
+            "value": 3,
+            "displayName": "Big Chances Created"
+          },
+          {
+            "value": 85,
+            "displayName": "Attacks"
+          },
+          {
+            "value": 12,
+            "displayName": "Free Kicks"
+          },
+          {
+            "value": 0.53,
+            "displayName": "Expected Assists"
+          },
+          {
+            "value": 7,
+            "displayName": "Successful Crosses"
+          },
+          {
+            "value": 22,
+            "displayName": "Crosses"
+          },
+          {
+            "value": 213,
+            "displayName": "Passes Own Half"
+          },
+          {
+            "value": 202,
+            "displayName": "Passes Opposition Half"
+          },
+          {
+            "value": 33,
+            "displayName": "Successful Long Passes"
+          },
+          {
+            "value": 54,
+            "displayName": "Long Passes"
+          },
+          {
+            "value": 9,
+            "displayName": "Throw-Ins"
+          },
+          {
+            "value": 9,
+            "displayName": "Key Passes"
+          },
+          {
+            "value": 60,
+            "displayName": "Passes Into Final Third"
+          },
+          {
+            "value": 64,
+            "displayName": "Backward Passes"
+          },
+          {
+            "value": 9,
+            "displayName": "Goal Kicks"
+          },
+          {
+            "value": 6,
+            "displayName": "Interceptions"
+          },
+          {
+            "value": 17,
+            "displayName": "Successful Tackles"
+          },
+          {
+            "value": 22,
+            "displayName": "Tackles"
+          },
+          {
+            "value": 18,
+            "displayName": "Clearances"
+          },
+          {
+            "value": 14,
+            "displayName": "Successful Aerial Duels"
+          },
+          {
+            "value": 27,
+            "displayName": "Aerial Duels"
+          },
+          {
+            "value": 7,
+            "displayName": "Successful Dribbles"
+          },
+          {
+            "value": 13,
+            "displayName": "Dribbles"
+          },
+          {
+            "value": 0.38,
+            "displayName": "Shots accuracy"
+          },
+          {
+            "value": 55,
+            "displayName": "Failed passes"
+          },
+          {
+            "value": 0.46,
+            "displayName": "Possession"
+          },
+          {
+            "value": 5,
+            "displayName": "Shots on target"
+          },
+          {
+            "value": 5,
+            "displayName": "Corners"
+          },
+          {
+            "value": 2,
+            "displayName": "Offsides"
+          },
+          {
+            "value": 338,
+            "displayName": "Successful passes"
+          },
+          {
+            "value": 0,
+            "displayName": "Red cards"
+          },
+          {
+            "value": 6,
+            "displayName": "Shots off target"
+          },
+          {
+            "value": 2,
+            "displayName": "Blocked shots"
+          },
+          {
+            "value": 9,
+            "displayName": "Shots within penalty area"
+          },
+          {
+            "value": 393,
+            "displayName": "Total passes"
+          },
+          {
+            "value": 2,
+            "displayName": "Goalkeeper saves"
+          },
+          {
+            "value": 14,
+            "displayName": "Fouls"
+          },
+          {
+            "value": 1,
+            "displayName": "Yellow cards"
+          },
+          {
+            "value": 4,
+            "displayName": "Shots outside penalty area"
+          }
+        ]
+      }
+    ],
+    "id": 1392001908,
+    "round": "League Stage - 5",
+    "date": "2026-11-25T20:00:00.000Z",
+    "country": {
+      "code": "World",
+      "name": "World",
+      "logo": "https://highlightly.net/soccer/images/countries/World.png"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 520745,
+      "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+      "name": "Fenerbahce",
+      "topPlayers": [
+        {
+          "name": "Vedat Muriqi",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.94
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 85
+            }
+          ]
+        },
+        {
+          "name": "Mason Greenwood",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.1
+            },
+            {
+              "name": "Shots On Target",
+              "value": 2
+            },
+            {
+              "name": "Minutes",
+              "value": 77
+            }
+          ]
+        },
+        {
+          "name": "Milan Skriniar",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 0
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 90
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "14'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Centre",
+          "playerName": "Vedat Muriqi"
+        },
+        {
+          "time": "23'",
+          "outcome": "Missed",
+          "goalTarget": "Close High",
+          "playerName": "Vedat Muriqi"
+        },
+        {
+          "time": "27'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Mason Greenwood"
+        },
+        {
+          "time": "41'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Oğuz Aydin"
+        },
+        {
+          "time": "41'",
+          "outcome": "Missed",
+          "goalTarget": "Close High",
+          "playerName": "Vedat Muriqi"
+        },
+        {
+          "time": "55'",
+          "outcome": "Missed",
+          "goalTarget": "Close High",
+          "playerName": "Vedat Muriqi"
+        },
+        {
+          "time": "56'",
+          "outcome": "Saved",
+          "goalTarget": "Low Left",
+          "playerName": "Mason Greenwood"
+        },
+        {
+          "time": "56'",
+          "outcome": "Goal",
+          "goalTarget": "Low Centre",
+          "playerName": "Vedat Muriqi"
+        },
+        {
+          "time": "70'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Mason Greenwood"
+        },
+        {
+          "time": "85'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Vedat Muriqi"
+        },
+        {
+          "time": "88'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Nelson Semedo"
+        },
+        {
+          "time": "90 + 2'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Romelu Lukaku"
+        },
+        {
+          "time": "90 + 3'",
+          "outcome": "Missed",
+          "goalTarget": "High Left",
+          "playerName": "Irfan Kahveci"
+        }
+      ]
+    },
+    "homeTeam": {
+      "id": 468834,
+      "logo": "https://highlightly.net/soccer/images/teams/468834.png",
+      "name": "Shakhtar Donetsk",
+      "topPlayers": [
+        {
+          "name": "Lassina Traore",
+          "position": "Attacker",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0
+            },
+            {
+              "name": "Shots On Target",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 81
+            }
+          ]
+        },
+        {
+          "name": "Yegor Nazaryna",
+          "position": "Midfielder",
+          "statistics": [
+            {
+              "name": "Expected Goals",
+              "value": 0.07
+            },
+            {
+              "name": "Shots On Target",
+              "value": 1
+            },
+            {
+              "name": "Minutes",
+              "value": 88
+            }
+          ]
+        },
+        {
+          "name": "Vinicius Tobias",
+          "position": "Defender",
+          "statistics": [
+            {
+              "name": "Interceptions",
+              "value": 0
+            },
+            {
+              "name": "Tackles",
+              "value": 0
+            },
+            {
+              "name": "Minutes",
+              "value": 81
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "time": "2'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Alisson Santana"
+        },
+        {
+          "time": "3'",
+          "outcome": "Missed",
+          "goalTarget": null,
+          "playerName": "Yegor Nazaryna"
+        },
+        {
+          "time": "31'",
+          "outcome": "Missed",
+          "goalTarget": "Close High",
+          "playerName": "Alisson Santana"
+        },
+        {
+          "time": "40'",
+          "outcome": "Saved",
+          "goalTarget": "Low Right",
+          "playerName": "Alisson Santana"
+        },
+        {
+          "time": "60'",
+          "outcome": "Missed",
+          "goalTarget": "CloseLeft",
+          "playerName": "Yegor Nazaryna"
+        },
+        {
+          "time": "67'",
+          "outcome": "Saved",
+          "goalTarget": "High Right",
+          "playerName": "Yegor Nazaryna"
+        },
+        {
+          "time": "68'",
+          "outcome": "Missed",
+          "goalTarget": "High Right",
+          "playerName": "Newerton Martins"
+        },
+        {
+          "time": "75'",
+          "outcome": "Blocked",
+          "goalTarget": "Low Left",
+          "playerName": "Newerton Martins"
+        }
+      ]
+    },
+    "league": {
+      "id": 2486,
+      "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+      "name": "UEFA Champions League",
+      "season": 2026
+    },
+    "news": [
+      {
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6ly51452xe7o",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0815/live/f4273cf0-e925-11f1-a094-5fdc692f3e33.jpg",
+        "title": "Fenerbahce squeeze past Shakhtar to seal back-to-back wins",
+        "datePublished": "2026-11-25T23:16:18Z"
+      }
+    ]
+  }
+]

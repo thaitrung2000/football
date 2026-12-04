@@ -1,0 +1,34 @@
+{
+  "id": 1325429880,
+  "round": "Regular Season - 13",
+  "date": "2026-12-03T20:00:00.000Z",
+  "country": {
+    "code": "GB-ENG",
+    "name": "England",
+    "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+  },
+  "state": {
+    "clock": 90,
+    "score": {
+      "current": "1 - 1",
+      "penalties": null
+    },
+    "description": "Finished"
+  },
+  "awayTeam": {
+    "id": 31420,
+    "logo": "https://highlightly.net/soccer/images/teams/31420.png",
+    "name": "Fulham"
+  },
+  "homeTeam": {
+    "id": 40781,
+    "logo": "https://highlightly.net/soccer/images/teams/40781.png",
+    "name": "Tottenham"
+  },
+  "league": {
+    "id": 33973,
+    "logo": "https://highlightly.net/soccer/images/leagues/33973.png",
+    "name": "Premier League",
+    "season": 2026
+  }
+}
