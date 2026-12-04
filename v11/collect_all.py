@@ -34,7 +34,12 @@ matches = sorted(
 used = 0
 saved = 0
 failed = 0
-remaining = None
+quota_file = Path("v11/quota_runtime.txt")
+remaining = (
+    int(quota_file.read_text())
+    if quota_file.exists()
+    else None
+)
 
 ENDPOINTS = ["matches", "lineups", "box-score"]
 
