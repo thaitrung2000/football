@@ -1,0 +1,105 @@
+name: V11 Basic Handicap Telegram
+
+on:
+  schedule:
+    - cron: "30 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: football-database
+  cancel-in-progress: false
+
+jobs:
+  v11-basic:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: |
+          pip install requests python-dotenv pandas numpy scipy scikit-learn joblib
+
+      - name: Build V11 database
+        run: |
+          python v11/build_database.py
+          python v11/build_form.py
+          python v11/build_standings.py
+          python v11/build_strength.py
+
+      - name: Predict V11 Basic
+        run: python v11/predict_basic.py
+
+      - name: Fetch SBOBET main odds
+        env:
+          ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
+        run: python v11/fetch_basic_odds.py
+
+      - name: Fetch fixtures
+        env:
+          ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
+        run: |
+          sleep 60
+          python v11/fetch_basic_fixtures.py
+
+      - name: Match SBOBET odds
+        run: python v11/match_basic_odds.py
+
+      - name: Check odds freshness
+        run: |
+          python - <<'PY'
+          import pandas as pd
+
+          p = "v11/basic_matched.csv"
+          d = pd.read_csv(p)
+          now = pd.Timestamp.now(tz="UTC")
+
+          timestamps = pd.to_datetime(
+              d["raw_odds"].str.split(",").str[10].astype(int),
+              unit="s", utc=True
+          )
+
+          age = (now - timestamps).dt.total_seconds() / 3600
+          d = d[(age >= 0) & (age <= 4)]
+
+          d.to_csv(p, index=False)
+          print("VALID ODDS:", len(d))
+          PY
+
+      - name: Calculate Handicap signals
+        run: |
+          if [ "$(wc -l < v11/basic_matched.csv)" -gt 1 ]; then
+            python v11/basic_signals.py
+          else
+            echo "match_id,kickoff,league,home,away,side,line,odds,win_probability,loss_probability,push_probability,ev" > v11/basic_signals.csv
+          fi
+
+      - name: Send V11 Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEND_TELEGRAM: "1"
+        run: python v11/telegram_basic.py
+
+      - name: Save alert history
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -f v11/basic_alerts.db ]; then
+            git add -f v11/basic_alerts.db
+            if ! git diff --cached --quiet; then
+              git commit -m "Save V11 Telegram alert history"
+              git push origin HEAD:main
+            fi
+          fi
