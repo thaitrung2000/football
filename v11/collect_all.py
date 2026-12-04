@@ -25,11 +25,49 @@ for f in Path("v11/fixtures").glob("*.json"):
         ):
             fixtures[m["id"]] = m
 
+DOMESTIC = {
+    33973,
+    119924,
+    67162,
+    115669,
+    52695
+}
+
+def round_number(m):
+    try:
+        return int(m.get("round", "").split(" - ")[-1])
+    except (ValueError, TypeError):
+        return 0
+
+latest_round = {}
+
+for m in fixtures.values():
+    lid = m["league"]["id"]
+
+    if lid in DOMESTIC:
+        latest_round[lid] = max(
+            latest_round.get(lid, 0),
+            round_number(m)
+        )
+
+def priority(m):
+    lid = m["league"]["id"]
+    rnd = round_number(m)
+
+    if lid in DOMESTIC:
+        if rnd >= latest_round.get(lid, 0) - 4:
+            return 0
+        return 1
+
+    return 2
+
 matches = sorted(
     fixtures.values(),
     key=lambda m: m["date"],
     reverse=True
 )
+
+matches.sort(key=priority)
 
 used = 0
 saved = 0
@@ -54,10 +92,14 @@ def valid(path):
 def main():
     global used, saved, failed, remaining
 
-    for endpoint in ENDPOINTS:
-        print("\n=== THU THAP", endpoint, "===")
+    if remaining is None:
+        print("QUOTA CHUA XAC DINH - DUNG")
+        return
 
-        for m in matches:
+    for m in matches:
+        print("\n=== TRAN", m["id"], "===")
+
+        for endpoint in ENDPOINTS:
             folder = OUT / str(m["id"])
             folder.mkdir(exist_ok=True)
 
@@ -90,8 +132,9 @@ def main():
                     "x-ratelimit-requests-remaining"
                 )
 
-                if q is not None:
-                    remaining = int(q)
+                remaining = (
+                    int(q) if q is not None else None
+                )
 
                 print(
                     used, endpoint,
@@ -101,7 +144,9 @@ def main():
                     "| Quota:", remaining
                 )
 
-                if r.status_code in [401, 403, 429]:
+                if not r.ok:
+                    failed += 1
+                    print("LOI HTTP - DUNG")
                     return
 
                 if r.ok and r.json():

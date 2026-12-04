@@ -57,7 +57,13 @@ def main():
         for m in rows:
             status = m.get("state", {}).get("description")
 
-            if status == "Finished":
+            if status in {
+                "Finished",
+                "Finished after extra time",
+                "Finished after penalties",
+                "Abandoned",
+                "Cancelled"
+            }:
                 continue
 
             date = m.get("date", "")[:10]
@@ -100,6 +106,7 @@ def main():
                       "| Quota:", remaining)
 
                 if not r.ok:
+                    remaining = None
                     print("LOI API - DUNG")
                     return
 
@@ -152,10 +159,12 @@ def main():
                     return
 
             except Exception as e:
+                remaining = None
                 print("LOI:", e)
                 return
 
 if __name__ == "__main__":
+    QUOTA_FILE.unlink(missing_ok=True)
     main()
 
     print("\n=== V11 UPDATE FIXTURES ===")
@@ -165,3 +174,6 @@ if __name__ == "__main__":
     print("Quota con lai:", remaining)
     if remaining is not None:
         QUOTA_FILE.write_text(str(remaining))
+    else:
+        QUOTA_FILE.unlink(missing_ok=True)
+        print("QUOTA KHONG HOP LE - DUNG COLLECT ALL")
