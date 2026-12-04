@@ -45,6 +45,39 @@ jobs:
             echo "Quota unknown - skip collection"
           fi
 
+      - name: Build V11 database
+        run: python v11/build_database.py
+
+      - name: Import V11 statistics
+        run: python v11/import_statistics.py
+
+      - name: Build V11 features
+        run: |
+          python v11/build_form.py
+          python v11/build_standings.py
+          python v11/build_strength.py
+          python v11/build_performance.py
+          python v11/build_players.py
+
+      - name: Validate V11 database
+        run: |
+          python - <<'PYTHON'
+          import sqlite3
+          c = sqlite3.connect("v11/football_v11.db")
+          result = c.execute("PRAGMA integrity_check").fetchone()[0]
+          assert result == "ok", result
+          assert not c.execute("PRAGMA foreign_key_check").fetchall()
+          print("V11 DATABASE OK")
+          c.close()
+          PYTHON
+
+      - name: Upload V11 database
+        uses: actions/upload-artifact@v4
+        with:
+          name: football-v11-database
+          path: v11/football_v11.db
+          retention-days: 7
+
       - name: Save V11 data
         run: |
           git config user.name "Football Bot"
