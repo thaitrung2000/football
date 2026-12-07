@@ -1,0 +1,5816 @@
+[
+  {
+    "id": 1365032867,
+    "round": "Regular Season - 8",
+    "date": "2027-01-10T12:10:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365111159,
+    "round": "Regular Season - 18",
+    "date": "2027-01-06T15:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365110308,
+    "round": "Regular Season - 18",
+    "date": "2027-01-06T12:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365109457,
+    "round": "Regular Season - 18",
+    "date": "2027-01-06T12:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365118818,
+    "round": "Regular Season - 19",
+    "date": "2027-01-05T14:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365108606,
+    "round": "Regular Season - 18",
+    "date": "2027-01-05T14:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365117967,
+    "round": "Regular Season - 19",
+    "date": "2027-01-05T12:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365117116,
+    "round": "Regular Season - 19",
+    "date": "2027-01-05T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365107755,
+    "round": "Regular Season - 18",
+    "date": "2027-01-05T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365106904,
+    "round": "Regular Season - 18",
+    "date": "2027-01-05T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365116265,
+    "round": "Regular Season - 19",
+    "date": "2027-01-04T15:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365115414,
+    "round": "Regular Season - 19",
+    "date": "2027-01-04T14:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365114563,
+    "round": "Regular Season - 19",
+    "date": "2027-01-04T12:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365106053,
+    "round": "Regular Season - 18",
+    "date": "2027-01-04T12:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365105202,
+    "round": "Regular Season - 18",
+    "date": "2027-01-04T12:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365104351,
+    "round": "Regular Season - 18",
+    "date": "2027-01-04T12:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365113712,
+    "round": "Regular Season - 19",
+    "date": "2027-01-03T15:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365112861,
+    "round": "Regular Season - 19",
+    "date": "2027-01-03T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365112010,
+    "round": "Regular Season - 19",
+    "date": "2027-01-03T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365103500,
+    "round": "Regular Season - 17",
+    "date": "2026-12-30T14:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365102649,
+    "round": "Regular Season - 17",
+    "date": "2026-12-30T12:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365101798,
+    "round": "Regular Season - 17",
+    "date": "2026-12-30T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365100947,
+    "round": "Regular Season - 17",
+    "date": "2026-12-29T15:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365100096,
+    "round": "Regular Season - 17",
+    "date": "2026-12-29T12:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365099245,
+    "round": "Regular Season - 17",
+    "date": "2026-12-29T12:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365098394,
+    "round": "Regular Season - 17",
+    "date": "2026-12-28T14:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365097543,
+    "round": "Regular Season - 17",
+    "date": "2026-12-28T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365096692,
+    "round": "Regular Season - 17",
+    "date": "2026-12-28T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365095841,
+    "round": "Regular Season - 16",
+    "date": "2026-12-23T14:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365094990,
+    "round": "Regular Season - 16",
+    "date": "2026-12-23T12:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365093288,
+    "round": "Regular Season - 16",
+    "date": "2026-12-23T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365094139,
+    "round": "Regular Season - 16",
+    "date": "2026-12-22T15:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365092437,
+    "round": "Regular Season - 16",
+    "date": "2026-12-22T12:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365089033,
+    "round": "Regular Season - 16",
+    "date": "2026-12-22T12:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365091586,
+    "round": "Regular Season - 16",
+    "date": "2026-12-21T14:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365090735,
+    "round": "Regular Season - 16",
+    "date": "2026-12-21T12:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365089884,
+    "round": "Regular Season - 16",
+    "date": "2026-12-21T12:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365083927,
+    "round": "Regular Season - 15",
+    "date": "2026-12-16T15:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365087331,
+    "round": "Regular Season - 15",
+    "date": "2026-12-16T14:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365083076,
+    "round": "Regular Season - 15",
+    "date": "2026-12-16T12:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365082225,
+    "round": "Regular Season - 15",
+    "date": "2026-12-16T12:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365081374,
+    "round": "Regular Season - 15",
+    "date": "2026-12-16T12:10:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365086480,
+    "round": "Regular Season - 15",
+    "date": "2026-12-15T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365084778,
+    "round": "Regular Season - 15",
+    "date": "2026-12-15T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365088182,
+    "round": "Regular Season - 15",
+    "date": "2026-12-14T14:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365085629,
+    "round": "Regular Season - 15",
+    "date": "2026-12-14T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365026910,
+    "round": "Regular Season - 7",
+    "date": "2026-12-11T14:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365025208,
+    "round": "Regular Season - 7",
+    "date": "2026-12-11T12:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365035420,
+    "round": "Regular Season - 9",
+    "date": "2026-12-11T12:10:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365080523,
+    "round": "Regular Season - 14",
+    "date": "2026-12-08T14:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365073715,
+    "round": "Regular Season - 14",
+    "date": "2026-12-08T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365077970,
+    "round": "Regular Season - 14",
+    "date": "2026-12-08T12:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365079672,
+    "round": "Regular Season - 14",
+    "date": "2026-12-07T14:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365078821,
+    "round": "Regular Season - 14",
+    "date": "2026-12-07T12:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": null,
+      "score": {
+        "current": null,
+        "penalties": null
+      },
+      "description": "Not started"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365077119,
+    "round": "Regular Season - 14",
+    "date": "2026-12-06T15:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365075417,
+    "round": "Regular Season - 14",
+    "date": "2026-12-06T12:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "4 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365074566,
+    "round": "Regular Season - 14",
+    "date": "2026-12-06T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365076268,
+    "round": "Regular Season - 14",
+    "date": "2026-12-06T12:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365072864,
+    "round": "Regular Season - 13",
+    "date": "2026-12-01T14:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365068609,
+    "round": "Regular Season - 13",
+    "date": "2026-12-01T12:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365072013,
+    "round": "Regular Season - 13",
+    "date": "2026-12-01T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365071162,
+    "round": "Regular Season - 13",
+    "date": "2026-12-01T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365070311,
+    "round": "Regular Season - 13",
+    "date": "2026-11-30T15:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365069460,
+    "round": "Regular Season - 13",
+    "date": "2026-11-30T12:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365067758,
+    "round": "Regular Season - 13",
+    "date": "2026-11-30T12:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365066907,
+    "round": "Regular Season - 13",
+    "date": "2026-11-29T14:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365066056,
+    "round": "Regular Season - 13",
+    "date": "2026-11-29T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365065205,
+    "round": "Regular Season - 12",
+    "date": "2026-11-25T15:10:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365064354,
+    "round": "Regular Season - 12",
+    "date": "2026-11-25T12:10:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 4",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365063503,
+    "round": "Regular Season - 12",
+    "date": "2026-11-25T12:10:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365062652,
+    "round": "Regular Season - 12",
+    "date": "2026-11-24T14:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365061801,
+    "round": "Regular Season - 12",
+    "date": "2026-11-24T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365060950,
+    "round": "Regular Season - 12",
+    "date": "2026-11-24T12:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365058397,
+    "round": "Regular Season - 12",
+    "date": "2026-11-24T12:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365060099,
+    "round": "Regular Season - 12",
+    "date": "2026-11-23T15:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365059248,
+    "round": "Regular Season - 12",
+    "date": "2026-11-23T14:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365050738,
+    "round": "Regular Season - 11",
+    "date": "2026-11-18T14:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365057546,
+    "round": "Regular Season - 11",
+    "date": "2026-11-08T16:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "4 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365055844,
+    "round": "Regular Season - 11",
+    "date": "2026-11-08T15:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365056695,
+    "round": "Regular Season - 11",
+    "date": "2026-11-08T15:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365054993,
+    "round": "Regular Season - 11",
+    "date": "2026-11-08T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365054142,
+    "round": "Regular Season - 11",
+    "date": "2026-11-07T16:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "4 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365053291,
+    "round": "Regular Season - 11",
+    "date": "2026-11-07T15:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365052440,
+    "round": "Regular Season - 11",
+    "date": "2026-11-07T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365051589,
+    "round": "Regular Season - 11",
+    "date": "2026-11-06T14:55:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365049887,
+    "round": "Regular Season - 10",
+    "date": "2026-11-03T15:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365049036,
+    "round": "Regular Season - 10",
+    "date": "2026-11-03T12:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "4 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365048185,
+    "round": "Regular Season - 10",
+    "date": "2026-11-02T14:55:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365047334,
+    "round": "Regular Season - 10",
+    "date": "2026-11-02T14:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365046483,
+    "round": "Regular Season - 10",
+    "date": "2026-11-02T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365043079,
+    "round": "Regular Season - 10",
+    "date": "2026-11-02T12:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365045632,
+    "round": "Regular Season - 10",
+    "date": "2026-11-01T16:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365044781,
+    "round": "Regular Season - 10",
+    "date": "2026-11-01T15:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365043930,
+    "round": "Regular Season - 10",
+    "date": "2026-11-01T14:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365042228,
+    "round": "Regular Season - 9",
+    "date": "2026-10-28T15:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365041377,
+    "round": "Regular Season - 9",
+    "date": "2026-10-28T15:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365040526,
+    "round": "Regular Season - 9",
+    "date": "2026-10-28T12:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365039675,
+    "round": "Regular Season - 9",
+    "date": "2026-10-27T16:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365038824,
+    "round": "Regular Season - 9",
+    "date": "2026-10-27T15:25:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365037973,
+    "round": "Regular Season - 9",
+    "date": "2026-10-27T13:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365037122,
+    "round": "Regular Season - 9",
+    "date": "2026-10-26T16:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365036271,
+    "round": "Regular Season - 9",
+    "date": "2026-10-26T15:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365034569,
+    "round": "Regular Season - 8",
+    "date": "2026-10-21T16:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365033718,
+    "round": "Regular Season - 8",
+    "date": "2026-10-21T15:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365032016,
+    "round": "Regular Season - 8",
+    "date": "2026-10-20T16:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365031165,
+    "round": "Regular Season - 8",
+    "date": "2026-10-20T15:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365030314,
+    "round": "Regular Season - 8",
+    "date": "2026-10-20T14:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 4",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365029463,
+    "round": "Regular Season - 8",
+    "date": "2026-10-19T16:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365028612,
+    "round": "Regular Season - 8",
+    "date": "2026-10-19T15:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "4 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365027761,
+    "round": "Regular Season - 8",
+    "date": "2026-10-19T15:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365023506,
+    "round": "Regular Season - 7",
+    "date": "2026-10-14T17:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365021804,
+    "round": "Regular Season - 7",
+    "date": "2026-10-14T15:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365024357,
+    "round": "Regular Season - 7",
+    "date": "2026-10-13T15:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365020953,
+    "round": "Regular Season - 7",
+    "date": "2026-10-13T15:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365026059,
+    "round": "Regular Season - 7",
+    "date": "2026-10-12T17:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "6 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365022655,
+    "round": "Regular Season - 7",
+    "date": "2026-10-12T15:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365020102,
+    "round": "Regular Season - 7",
+    "date": "2026-10-12T14:55:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365014996,
+    "round": "Regular Season - 6",
+    "date": "2026-10-08T17:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 5",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365019251,
+    "round": "Regular Season - 6",
+    "date": "2026-09-20T17:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365018400,
+    "round": "Regular Season - 6",
+    "date": "2026-09-20T15:55:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365017549,
+    "round": "Regular Season - 6",
+    "date": "2026-09-20T15:55:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365016698,
+    "round": "Regular Season - 6",
+    "date": "2026-09-20T15:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365015847,
+    "round": "Regular Season - 6",
+    "date": "2026-09-19T17:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "4 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365014145,
+    "round": "Regular Season - 6",
+    "date": "2026-09-19T15:35:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365013294,
+    "round": "Regular Season - 6",
+    "date": "2026-09-18T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365012443,
+    "round": "Regular Season - 6",
+    "date": "2026-09-18T15:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365011592,
+    "round": "Regular Season - 5",
+    "date": "2026-09-15T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365010741,
+    "round": "Regular Season - 5",
+    "date": "2026-09-15T15:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365009890,
+    "round": "Regular Season - 5",
+    "date": "2026-09-14T17:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365009039,
+    "round": "Regular Season - 5",
+    "date": "2026-09-14T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "4 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365008188,
+    "round": "Regular Season - 5",
+    "date": "2026-09-14T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365007337,
+    "round": "Regular Season - 5",
+    "date": "2026-09-14T15:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365006486,
+    "round": "Regular Season - 5",
+    "date": "2026-09-13T17:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365005635,
+    "round": "Regular Season - 5",
+    "date": "2026-09-13T15:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365004784,
+    "round": "Regular Season - 5",
+    "date": "2026-09-13T15:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365003933,
+    "round": "Regular Season - 4",
+    "date": "2026-09-09T17:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365003082,
+    "round": "Regular Season - 4",
+    "date": "2026-09-09T16:10:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "4 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365002231,
+    "round": "Regular Season - 4",
+    "date": "2026-09-09T15:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365001380,
+    "round": "Regular Season - 4",
+    "date": "2026-09-08T17:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1365000529,
+    "round": "Regular Season - 4",
+    "date": "2026-09-08T15:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364999678,
+    "round": "Regular Season - 4",
+    "date": "2026-09-08T15:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364998827,
+    "round": "Regular Season - 4",
+    "date": "2026-09-07T17:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364997976,
+    "round": "Regular Season - 4",
+    "date": "2026-09-07T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364997125,
+    "round": "Regular Season - 4",
+    "date": "2026-09-07T15:30:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364996274,
+    "round": "Regular Season - 3",
+    "date": "2026-09-02T17:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364995423,
+    "round": "Regular Season - 3",
+    "date": "2026-09-02T16:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364994572,
+    "round": "Regular Season - 3",
+    "date": "2026-09-02T15:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364993721,
+    "round": "Regular Season - 3",
+    "date": "2026-09-01T17:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364992870,
+    "round": "Regular Season - 3",
+    "date": "2026-09-01T16:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364992019,
+    "round": "Regular Season - 3",
+    "date": "2026-09-01T15:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364991168,
+    "round": "Regular Season - 3",
+    "date": "2026-08-31T17:40:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364990317,
+    "round": "Regular Season - 3",
+    "date": "2026-08-31T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364989466,
+    "round": "Regular Season - 3",
+    "date": "2026-08-31T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364988615,
+    "round": "Regular Season - 2",
+    "date": "2026-08-28T17:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "homeTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364987764,
+    "round": "Regular Season - 2",
+    "date": "2026-08-28T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "homeTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364986913,
+    "round": "Regular Season - 2",
+    "date": "2026-08-28T15:55:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "homeTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364986062,
+    "round": "Regular Season - 2",
+    "date": "2026-08-27T17:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "homeTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364985211,
+    "round": "Regular Season - 2",
+    "date": "2026-08-27T16:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "homeTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364984360,
+    "round": "Regular Season - 2",
+    "date": "2026-08-27T16:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "homeTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364983509,
+    "round": "Regular Season - 2",
+    "date": "2026-08-26T16:10:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364982658,
+    "round": "Regular Season - 2",
+    "date": "2026-08-26T16:05:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "homeTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364981807,
+    "round": "Regular Season - 2",
+    "date": "2026-08-26T15:45:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 4",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "homeTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364980956,
+    "round": "Regular Season - 1",
+    "date": "2026-08-23T18:00:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "3 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2518042,
+      "logo": "https://highlightly.net/soccer/images/teams/2518042.png",
+      "name": "Al Jabalain"
+    },
+    "homeTeam": {
+      "id": 22430591,
+      "logo": null,
+      "name": "Al Ula"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364980105,
+    "round": "Regular Season - 1",
+    "date": "2026-08-23T16:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2516340,
+      "logo": "https://highlightly.net/soccer/images/teams/2516340.png",
+      "name": "Damac"
+    },
+    "homeTeam": {
+      "id": 23386264,
+      "logo": null,
+      "name": "Al Saqer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364979254,
+    "round": "Regular Season - 1",
+    "date": "2026-08-23T15:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 3",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2508681,
+      "logo": "https://highlightly.net/soccer/images/teams/2508681.png",
+      "name": "Jeddah Club"
+    },
+    "homeTeam": {
+      "id": 2509532,
+      "logo": "https://highlightly.net/soccer/images/teams/2509532.png",
+      "name": "Hajer"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364978403,
+    "round": "Regular Season - 1",
+    "date": "2026-08-22T17:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2498469,
+      "logo": "https://highlightly.net/soccer/images/teams/2498469.png",
+      "name": "Al-Raed"
+    },
+    "homeTeam": {
+      "id": 2520595,
+      "logo": "https://highlightly.net/soccer/images/teams/2520595.png",
+      "name": "Al Orubah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364977552,
+    "round": "Regular Season - 1",
+    "date": "2026-08-22T16:20:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2534211,
+      "logo": "https://highlightly.net/soccer/images/teams/2534211.png",
+      "name": "Al Akhdoud"
+    },
+    "homeTeam": {
+      "id": 2504426,
+      "logo": "https://highlightly.net/soccer/images/teams/2504426.png",
+      "name": "Al Taee"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364976701,
+    "round": "Regular Season - 1",
+    "date": "2026-08-22T16:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "2 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8942241,
+      "logo": "https://highlightly.net/soccer/images/teams/8942241.png",
+      "name": "Al Jandal"
+    },
+    "homeTeam": {
+      "id": 2546976,
+      "logo": null,
+      "name": "Al Najma"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364975850,
+    "round": "Regular Season - 1",
+    "date": "2026-08-21T17:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "1 - 1",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 2511234,
+      "logo": "https://highlightly.net/soccer/images/teams/2511234.png",
+      "name": "Al-Adalah"
+    },
+    "homeTeam": {
+      "id": 2500171,
+      "logo": "https://highlightly.net/soccer/images/teams/2500171.png",
+      "name": "Al Wehda Club"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364974999,
+    "round": "Regular Season - 1",
+    "date": "2026-08-21T16:15:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 0",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8938837,
+      "logo": null,
+      "name": "Al Anwar"
+    },
+    "homeTeam": {
+      "id": 2524850,
+      "logo": "https://highlightly.net/soccer/images/teams/2524850.png",
+      "name": "Al Bukayriyah"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  },
+  {
+    "id": 1364974148,
+    "round": "Regular Season - 1",
+    "date": "2026-08-21T15:50:00.000Z",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+    },
+    "state": {
+      "clock": 90,
+      "score": {
+        "current": "0 - 2",
+        "penalties": null
+      },
+      "description": "Finished"
+    },
+    "awayTeam": {
+      "id": 8956708,
+      "logo": null,
+      "name": "Al Zulfi"
+    },
+    "homeTeam": {
+      "id": 2515489,
+      "logo": "https://highlightly.net/soccer/images/teams/2515489.png",
+      "name": "Al Jeel"
+    },
+    "league": {
+      "id": 262892,
+      "logo": "https://highlightly.net/soccer/images/leagues/262892.png",
+      "name": "First Division League (FDL)",
+      "season": 2026
+    }
+  }
+]
