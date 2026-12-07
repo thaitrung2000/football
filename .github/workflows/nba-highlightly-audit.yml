@@ -1,5 +1,4 @@
 name: NBA Highlightly Audit
-
 on:
   workflow_dispatch:
 
@@ -11,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: pip install requests
-      - name: Check NBA Data
+      - name: Check NBA Statistics
         env:
           HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
         run: |
@@ -20,31 +19,29 @@ jobs:
           import requests
           import json
 
-          headers = {
-              "x-rapidapi-key": os.environ["HIGHLIGHTLY_API_KEY"]
-          }
+          r = requests.get(
+              "https://nba.highlightly.net/matches/1913912",
+              headers={
+                  "x-rapidapi-key": os.environ["HIGHLIGHTLY_API_KEY"]
+              },
+              timeout=30
+          )
 
-          tests = [
-              (
-                  "NBA MATCHES",
-                  "https://nba.highlightly.net/matches/1913912",
-                  {}
-              ),
-              (
-                  "BASKETBALL LEAGUES",
-                  "https://basketball.highlightly.net/leagues",
-                  {"leagueName": "NBA"}
-              )
-          ]
+          print("HTTP:", r.status_code)
+          r.raise_for_status()
+          data = r.json()
 
-          for name, url, params in tests:
-              print("\n====", name, "====")
-              r = requests.get(
-                  url,
-                  headers=headers,
-                  params=params,
-                  timeout=30
-              )
-              print("HTTP:", r.status_code)
-              print(r.text[:20000])
+          if isinstance(data, list):
+              data = data[0]
+
+          print("FIELDS:", list(data.keys()))
+
+          for k, v in data.items():
+              print("\n====", k, "====")
+
+              if k in ("events", "predictions"):
+                  print("SKIPPED")
+                  continue
+
+              print(json.dumps(v, indent=2)[:30000])
           PY
