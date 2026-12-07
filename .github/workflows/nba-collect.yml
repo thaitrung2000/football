@@ -2,6 +2,8 @@ name: NBA V1 Collect
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "25 */6 * * *"
 
 permissions:
   contents: write
@@ -19,7 +21,7 @@ jobs:
 
       - run: pip install requests
 
-      - name: Collect NBA Fixtures
+      - name: Collect NBA Statistics
         env:
           HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
         run: python basketball/collect_stats.py
