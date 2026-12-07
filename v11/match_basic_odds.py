@@ -97,6 +97,23 @@ for _, m in pred.iterrows():
 
     if len(candidates) != 1:
         print("KHONG GHEP:", m["home"], "-", m["away"])
+        if int(m["league_id"]) == 262892:
+            print("EXPECTED:", m["home"], m["away"], kickoff)
+            print("CANDIDATES:", len(candidates))
+            for ff in fixtures:
+                if int(ff["leagueId"]) != 15476:
+                    continue
+                tt = pd.to_datetime(
+                    int(ff["matchTime"]), unit="s", utc=True
+                )
+                if abs((tt - kickoff).total_seconds()) <= 86400:
+                    print(
+                        "ISPORTS:", ff["homeName"],
+                        "-", ff["awayName"], tt,
+                        "ODDS COUNT:",
+                        len(odds_map.get(str(ff["matchId"]), []))
+                    )
+
         continue
 
     f = candidates[0]
@@ -105,6 +122,10 @@ for _, m in pred.iterrows():
 
     if len(quotes) != 1:
         print("THIEU HOAC TRUNG ODDS:", m["home"], "-", m["away"])
+        print("MATCH ID:", mid)
+        print("ODDS COUNT:", len(quotes))
+        print("RAW QUOTES:", quotes)
+
         continue
 
     x = quotes[0]
