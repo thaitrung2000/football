@@ -27,8 +27,8 @@ jobs:
           tests = [
               (
                   "NBA MATCHES",
-                  "https://nba.highlightly.net/matches",
-                  {"date": "2026-12-06"}
+                  "https://nba.highlightly.net/matches/1913912",
+                  {}
               ),
               (
                   "BASKETBALL LEAGUES",
