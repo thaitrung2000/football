@@ -18,6 +18,12 @@ LEAGUES = {
 }
 
 ALIASES = {
+    "al zlfe": "al zulfi",
+    "al wehda club": "al wehda",
+    "al jndal": "al jandal",
+    "al najma ksa": "al najma",
+    "al adalh": "al adalah",
+
     "paris st germain": "paris saint germain",
     "deportivo alaves": "alaves",
     "tsg hoffenheim": "hoffenheim",
@@ -41,6 +47,8 @@ ALIASES = {
     "afc bournemouth": "bournemouth",
     "koln": "cologne",
 }
+
+ALIASES.update({'al okhdood': 'al akhdoud', 'al anwar sa': 'al anwar', 'al jndal': 'al jandal', 'al najma ksa': 'al najma', 'al tai': 'al taee', 'al wehda club': 'al wehda', 'al zlfe': 'al zulfi', 'al adalh': 'al adalah', 'al rbeea jeddah': 'jeddah club'})
 
 def norm(s):
     s = unicodedata.normalize("NFKD", str(s))
