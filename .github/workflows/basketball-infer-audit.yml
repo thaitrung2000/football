@@ -11,34 +11,35 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: pip install requests
-      - name: Check Basketball
-        env:
-          INFERSPORTS_API_KEY: ${{ secrets.INFERSPORTS_API_KEY }}
+      - name: Check NBA SBOBET Odds
         run: |
           python - <<'PY'
-          import os
           import requests
           import json
+          import time
 
           base = "https://api.infersports.dev/v1"
-          headers = {
+
+          events = {
+              "evt_M1F3KG7T": "Pacers vs Heat",
+              "evt_YT054DBW": "Raptors vs Hornets",
+              "evt_XZT83HDH": "Bulls vs Nets",
+              "evt_9DBXVCH2": "Pelicans vs Warriors"
           }
 
-          tests = [
-              ("SPORTS", "/sports", {}),
-              ("BOOKMAKERS", "/bookmakers", {}),
-              ("NBA", "/leagues", {"sport": "basketball", "q": "NBA"}),
-              ("EVENTS", "/events", {"sport": "basketball"})
-          ]
-
-          for name, path, params in tests:
+          for eid, name in events.items():
               print("\n====", name, "====")
+
               r = requests.get(
-                  base + path,
-                  headers=headers,
-                  params=params,
+                  f"{base}/events/{eid}/odds",
+                  params={
+                      "bookmakers": "sbobet",
+                      "markets": "asian_handicap,totals"
+                  },
                   timeout=30
               )
+
               print("HTTP:", r.status_code)
-              print(json.dumps(r.json(), ensure_ascii=False)[:10000])
+              print(json.dumps(r.json(), indent=2))
+              time.sleep(2)
           PY
