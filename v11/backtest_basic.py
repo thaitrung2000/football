@@ -16,7 +16,7 @@ BASE = Path(__file__).resolve().parent
 c = sqlite3.connect(BASE / "football_v11.db")
 c.row_factory = sqlite3.Row
 
-LEAGUES = (33973, 119924, 67162, 115669, 52695)
+LEAGUES = (33973, 119924, 67162, 115669, 52695, 160772, 262041)
 
 fixtures = [
     dict(r) for r in c.execute("""

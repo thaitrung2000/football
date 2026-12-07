@@ -6,7 +6,7 @@ conn = sqlite3.connect("v11/football_v11.db")
 conn.row_factory = sqlite3.Row
 
 LEAGUES = {
-    33973, 119924, 67162, 115669, 52695
+    33973, 119924, 67162, 115669, 52695, 160772, 262041
 }
 
 conn.execute("""

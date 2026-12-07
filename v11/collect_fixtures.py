@@ -13,6 +13,8 @@ LEAGUES = {
     "Premier_League": 33973,
     "La_Liga": 119924,
     "Bundesliga": 67162,
+    "A_League": 160772,
+    "Saudi_Pro_League": 262041,
     "Serie_A": 115669,
     "Ligue_1": 52695,
     "Champions_League": 2486,
