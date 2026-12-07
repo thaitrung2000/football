@@ -26,6 +26,30 @@ assert str(d.get("code")) == "0", d.get("message")
 
 rows = d["data"]["handicap"]
 
+target_ids = {
+    "227584039",
+    "337584030",
+    "217584038",
+    "366584032",
+    "347584031",
+}
+
+print("RAW TOTAL AH:", len(rows))
+print("DATA KEYS:", list(d["data"].keys()))
+print("RESPONSE KEYS:", list(d.keys()))
+
+for mid in sorted(target_ids):
+    found = [
+        x for x in rows
+        if x.split(",")[0] == mid
+    ]
+    print("MATCH ID:", mid)
+    print("RAW COUNT:", len(found))
+    for x in found:
+        print("RAW:", x)
+        print("FIELDS:", len(x.split(",")))
+
+
 rows = [
     x for x in rows
     if len(x.split(",")) == 13
