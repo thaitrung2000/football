@@ -25,7 +25,7 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Collect Vietnam and Saudi First Division
+      - name: Collect Saudi First Division
         env:
           HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
         run: |
@@ -38,7 +38,6 @@ jobs:
 
           s = s[:start] + """
           LEAGUES = {
-              "Vietnam_V_League_1": 290124,
               "Saudi_First_Division": 262892
           }
           """ + s[end:]
@@ -53,7 +52,6 @@ jobs:
           from pathlib import Path
 
           for name, lid in [
-              ("Vietnam_V_League_1", 290124),
               ("Saudi_First_Division", 262892)
           ]:
               p = Path(f"v11/fixtures/{name}.json")
@@ -78,10 +76,9 @@ jobs:
         run: |
           git config user.name "Football Bot"
           git config user.email "football-bot@users.noreply.github.com"
-          git add v11/fixtures/Vietnam_V_League_1.json
           git add v11/fixtures/Saudi_First_Division.json
           if ! git diff --cached --quiet; then
-            git commit -m "Collect Vietnam and Saudi First Division 2026 fixtures"
+            git commit -m "Collect Saudi First Division 2026 fixtures"
             git pull --rebase origin main
             git push origin main
           fi
