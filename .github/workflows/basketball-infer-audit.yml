@@ -1,4 +1,4 @@
-name: Basketball InferSports Audit
+name: NBA InferSports Audit
 
 on:
   workflow_dispatch:
@@ -11,35 +11,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: pip install requests
-      - name: Check NBA SBOBET Odds
+
+      - name: Inspect NBA Events and Odds
         run: |
           python - <<'PY'
           import requests
           import json
-          import time
 
           base = "https://api.infersports.dev/v1"
 
-          events = {
-              "evt_M1F3KG7T": "Pacers vs Heat",
-              "evt_YT054DBW": "Raptors vs Hornets",
-              "evt_XZT83HDH": "Bulls vs Nets",
-              "evt_9DBXVCH2": "Pelicans vs Warriors"
-          }
+          r = requests.get(
+              f"{base}/events",
+              params={"sport": "basketball"},
+              timeout=30
+          )
 
-          for eid, name in events.items():
-              print("\n====", name, "====")
+          print("EVENTS HTTP:", r.status_code)
+          r.raise_for_status()
+          print(json.dumps(r.json(), indent=2)[:30000])
 
-              r = requests.get(
-                  f"{base}/events/{eid}/odds",
-                  params={
-                      "bookmakers": "sbobet",
-                      "markets": "asian_handicap,totals"
-                  },
-                  timeout=30
-              )
+          r = requests.get(
+              f"{base}/events/evt_M1F3KG7T/odds",
+              params={
+                  "bookmakers": "sbobet",
+                  "markets": "asian_handicap,totals"
+              },
+              timeout=30
+          )
 
-              print("HTTP:", r.status_code)
-              print(json.dumps(r.json(), indent=2))
-              time.sleep(2)
+          print("\nODDS HTTP:", r.status_code)
+          print(json.dumps(r.json(), indent=2)[:20000])
           PY
