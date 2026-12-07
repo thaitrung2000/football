@@ -1,0 +1,40 @@
+name: NBA V1 Odds
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 */3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nba-odds
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - run: pip install requests
+
+      - name: Collect NBA SBOBET Odds
+        run: python basketball/fetch_odds.py
+
+      - name: Save NBA Odds
+        run: |
+          git config user.name "NBA Bot"
+          git config user.email "nba-bot@users.noreply.github.com"
+          git add basketball/data/nba_odds.db
+          if ! git diff --cached --quiet; then
+            git commit -m "Update NBA SBOBET odds"
+            git pull --rebase origin main
+            git push origin main
+          fi
