@@ -96,6 +96,11 @@ used = 0
 success = 0
 errors = 0
 
+finished = [
+    m for m in finished
+    if m["date"][:19] >= "2026-10-21T00:00:00"
+]
+
 for m in finished:
     mid = m["id"]
 
