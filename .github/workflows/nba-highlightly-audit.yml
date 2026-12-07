@@ -1,0 +1,50 @@
+name: NBA Highlightly Audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install requests
+      - name: Check NBA Data
+        env:
+          HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import requests
+          import json
+
+          headers = {
+              "x-rapidapi-key": os.environ["HIGHLIGHTLY_API_KEY"]
+          }
+
+          tests = [
+              (
+                  "NBA MATCHES",
+                  "https://nba.highlightly.net/matches",
+                  {"date": "2026-12-06"}
+              ),
+              (
+                  "BASKETBALL LEAGUES",
+                  "https://basketball.highlightly.net/leagues",
+                  {"leagueName": "NBA"}
+              )
+          ]
+
+          for name, url, params in tests:
+              print("\n====", name, "====")
+              r = requests.get(
+                  url,
+                  headers=headers,
+                  params=params,
+                  timeout=30
+              )
+              print("HTTP:", r.status_code)
+              print(r.text[:20000])
+          PY
