@@ -28,6 +28,10 @@ jobs:
       - name: Collect NBA SBOBET Odds
         run: python basketball/fetch_odds.py
 
+      - name: Match NBA Odds
+
+        run: python basketball/match_odds.py
+
       - name: Save NBA Odds
         run: |
           git config user.name "NBA Bot"
