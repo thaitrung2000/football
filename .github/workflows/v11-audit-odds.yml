@@ -29,10 +29,9 @@ jobs:
           ]
 
           r = requests.get(
-              "https://api.isportsapi.com/sport/football/odds/main",
+              "https://api.isportsapi.com/sport/football/odds/all",
               params={
                   "api_key": os.environ["ISPORTS_API_KEY"],
-                  "companyId": 31,
                   "matchId": ",".join(ids)
               },
               timeout=30
