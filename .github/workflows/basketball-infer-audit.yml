@@ -22,7 +22,6 @@ jobs:
 
           base = "https://api.infersports.dev/v1"
           headers = {
-              "Authorization": "Bearer " + os.environ["INFERSPORTS_API_KEY"]
           }
 
           tests = [
