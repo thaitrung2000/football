@@ -22,7 +22,7 @@ jobs:
       - name: Collect NBA Fixtures
         env:
           HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
-        run: python basketball/collect_fixtures.py
+        run: python basketball/collect_stats.py
 
       - name: Save NBA Data
         run: |
