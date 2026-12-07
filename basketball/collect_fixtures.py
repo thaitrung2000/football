@@ -78,7 +78,7 @@ while True:
         print("CANH BAO: Phan trang bat thuong")
         break
 
-    if 0 <= remaining <= 10:
+    if 0 <= remaining <= 30:
         print("DUNG DE GIU QUOTA")
         break
 
@@ -119,3 +119,7 @@ print("So doi:", len(teams))
 print("Tai day du:", complete)
 print("Requests:", requests_used)
 print("Da luu:", path)
+
+if not complete:
+    print("INCOMPLETE: Giu nguyen fixtures.json cu")
+    raise SystemExit(1)

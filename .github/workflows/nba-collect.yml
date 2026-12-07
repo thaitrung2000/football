@@ -8,9 +8,16 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: football-database
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
+
+    env:
+      HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
 
     steps:
       - uses: actions/checkout@v4
@@ -21,18 +28,22 @@ jobs:
 
       - run: pip install requests
 
+      - name: Refresh NBA Fixtures and Results
+        run: python basketball/collect_fixtures.py
+
       - name: Collect NBA Statistics
-        env:
-          HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
         run: python basketball/collect_stats.py
 
       - name: Save NBA Data
         run: |
           git config user.name "NBA Bot"
           git config user.email "nba-bot@users.noreply.github.com"
-          git add basketball/data/
+
+          git add basketball/data/fixtures.json
+          git add basketball/data/nba.db
+
           if ! git diff --cached --quiet; then
-            git commit -m "Update NBA fixtures"
+            git commit -m "Update NBA fixtures and statistics"
             git pull --rebase origin main
             git push origin main
           fi

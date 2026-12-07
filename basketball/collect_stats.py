@@ -10,7 +10,7 @@ HEADERS = {
     "x-rapidapi-key": os.environ["HIGHLIGHTLY_API_KEY"]
 }
 
-MAX_REQUESTS = 50
+MAX_REQUESTS = 30
 RESERVE_QUOTA = 30
 
 path = Path("basketball/data")
@@ -110,6 +110,7 @@ for m in finished:
     if used >= MAX_REQUESTS:
         break
 
+    quota = -1
     try:
         used += 1
 
@@ -153,7 +154,9 @@ for m in finished:
                 "Free Throws Attempted",
                 "Offensive Rebounds",
                 "Defensive Rebounds",
-                "3PT Made"
+                "3PT Made",
+                "Total Turnovers",
+                "Free Throws Made"
             }
 
             if not required.issubset(values):
@@ -183,6 +186,9 @@ for m in finished:
     except Exception as e:
         errors += 1
         print("ERROR:", mid, str(e))
+        if 0 <= quota <= RESERVE_QUOTA:
+            print("DUNG DE GIU QUOTA")
+            break
 
 print("\n===== NBA STATS =====")
 print("Fixtures:", len(rows))
