@@ -1,0 +1,38 @@
+name: V11 Discover Saudi Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install requests
+        run: pip install requests
+
+      - name: Discover teams
+        env:
+          ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import requests
+          import json
+
+          r = requests.get(
+              "https://api.isportsapi.com/sport/football/team",
+              params={
+                  "api_key": os.environ["ISPORTS_API_KEY"],
+                  "leagueId": 15476
+              },
+              timeout=60
+          )
+
+          print("HTTP:", r.status_code)
+          r.raise_for_status()
+          d = r.json()
+          print(json.dumps(d, ensure_ascii=False)[:30000])
+          PY
