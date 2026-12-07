@@ -83,7 +83,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SEND_TELEGRAM: "0"
+          SEND_TELEGRAM: "1"
         run: python v11/telegram_basic.py
 
       - name: Save alert history
