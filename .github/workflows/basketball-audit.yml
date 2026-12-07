@@ -1,0 +1,49 @@
+name: Basketball API Audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install requests
+
+      - name: Check Basketball API
+        env:
+          ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import requests
+          from datetime import datetime, timezone
+
+          base = "https://api.isportsapi.com/sport/basketball"
+          key = os.environ["ISPORTS_API_KEY"]
+          today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+          tests = [
+              ("SCHEDULE", "/schedule/basic", {"date": today}),
+              ("ODDS", "/odds/fulltime", {}),
+              ("BOOKMAKERS", "/bookmaker", {})
+          ]
+
+          for name, path, params in tests:
+              print("\n====", name, "====")
+              r = requests.get(
+                  base + path,
+                  params={"api_key": key, **params},
+                  timeout=30
+              )
+              print("HTTP:", r.status_code)
+              try:
+                  d = r.json()
+                  print("CODE:", d.get("code"))
+                  print("MESSAGE:", d.get("message"))
+                  print("DATA SAMPLE:", str(d.get("data"))[:3000])
+              except ValueError:
+                  print("INVALID JSON")
+          PY
