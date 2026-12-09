@@ -136,12 +136,12 @@ jobs:
         run: .venv-v10/bin/python -u v10/settle_window5.py
 
       - name: Send V10 Telegram
-        if: steps.v10_setup.outcome == 'success'
+        if: ${{ false }}
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SEND_TELEGRAM: "1"
+          SEND_TELEGRAM: "0"
         run: .venv-v10/bin/python -u v10/telegram_v10.py
 
       - name: Save database
@@ -171,9 +171,10 @@ jobs:
           fi
 
       - name: Send Telegram summary
+        if: ${{ false }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SEND_TELEGRAM: "1"
+          SEND_TELEGRAM: "0"
         run: python telegram_summary.py
 
