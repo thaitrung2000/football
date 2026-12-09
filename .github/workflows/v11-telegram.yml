@@ -51,6 +51,9 @@ jobs:
           sleep 60
           python v11/fetch_basic_fixtures.py
 
+      - name: Collect team IDs
+        run: python v11/collect_team_ids.py
+
       - name: Match SBOBET odds
         run: python v11/match_basic_odds.py
 
@@ -101,10 +104,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if [ -f v11/basic_alerts.db ]; then
-            git add -f v11/basic_alerts.db
-            if ! git diff --cached --quiet; then
-              git commit -m "Save V11 Telegram alert history"
-              git push origin HEAD:main
+          for file in v11/basic_alerts.db v11/isports_teams.json; do
+            if [ -f "$file" ]; then
+              git add -f "$file"
             fi
+          done
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Save V11 alert history and team IDs"
+            git push origin HEAD:main
           fi

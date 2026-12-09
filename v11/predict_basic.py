@@ -199,6 +199,8 @@ c = sqlite3.connect(BASE / "football_v11.db")
 
 names = pd.read_sql_query("""
     SELECT f.match_id, f.league, f.league_id,
+           f.home_id AS home_id,
+           f.away_id AS away_id,
            h.name AS home, a.name AS away
     FROM fixtures f
     JOIN teams h ON h.team_id=f.home_id
@@ -211,7 +213,7 @@ out = test.merge(names, on="match_id")
 
 out = out[[
     "match_id", "league_id", "league",
-    "kickoff", "home", "away",
+    "kickoff", "home", "away", "home_id", "away_id",
     "pred_home_score", "pred_away_score"
 ]]
 
