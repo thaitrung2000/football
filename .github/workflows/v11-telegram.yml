@@ -58,7 +58,16 @@ jobs:
         run: |
           python - <<'PYTHON'
           import pandas as pd
-          d = pd.read_csv("v11/basic_matched.csv")
+          try:
+              d = pd.read_csv("v11/basic_matched.csv")
+          except pd.errors.EmptyDataError:
+              print("TOTAL MATCHED: 0")
+              print("NO MATCHED ODDS - SKIP AUDIT")
+              raise SystemExit(0)
+
+          if d.empty:
+              print("TOTAL MATCHED: 0")
+              raise SystemExit(0)
           now = pd.Timestamp.now(tz="UTC")
           ts = pd.to_datetime(
               d["raw_odds"].str.split(",").str[10].astype(int),
