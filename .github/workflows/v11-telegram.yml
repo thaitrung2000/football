@@ -98,6 +98,20 @@ jobs:
           SEND_TELEGRAM: "1"
         run: python v11/telegram_basic.py
 
+      - name: Save V11 audit data
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v11-audit-data
+          path: |
+            v11/basic_prematch.csv
+            v11/basic_fixtures.json
+            v11/basic_odds.json
+            v11/basic_matched.csv
+            v11/isports_teams.json
+          retention-days: 7
+          if-no-files-found: warn
+
       - name: Save alert history
         if: always()
         run: |
