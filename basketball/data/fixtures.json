@@ -1,5 +1,179 @@
 [
   {
+    "id": 2005763,
+    "league": "NBA",
+    "season": 2027,
+    "state": {
+      "clock": 0,
+      "score": {
+        "awayTeam": [],
+        "homeTeam": []
+      },
+      "period": 0,
+      "description": "Scheduled"
+    },
+    "homeTeam": {
+      "id": 30,
+      "displayName": "LA Clippers",
+      "name": "Clippers",
+      "logo": "https://highlightly.net/nba/images/teams/30.png",
+      "abbreviation": "LAC"
+    },
+    "awayTeam": {
+      "id": 4,
+      "displayName": "Los Angeles Lakers",
+      "name": "Lakers",
+      "logo": "https://highlightly.net/nba/images/teams/4.png",
+      "abbreviation": "LAL"
+    },
+    "date": "2027-01-12T03:00:00.000Z"
+  },
+  {
+    "id": 2005762,
+    "league": "NBA",
+    "season": 2027,
+    "state": {
+      "clock": 0,
+      "score": {
+        "awayTeam": [],
+        "homeTeam": []
+      },
+      "period": 0,
+      "description": "Scheduled"
+    },
+    "homeTeam": {
+      "id": 41,
+      "displayName": "Minnesota Timberwolves",
+      "name": "Timberwolves",
+      "logo": "https://highlightly.net/nba/images/teams/41.png",
+      "abbreviation": "MIN"
+    },
+    "awayTeam": {
+      "id": 35,
+      "displayName": "Cleveland Cavaliers",
+      "name": "Cavaliers",
+      "logo": "https://highlightly.net/nba/images/teams/35.png",
+      "abbreviation": "CLE"
+    },
+    "date": "2027-01-12T01:00:00.000Z"
+  },
+  {
+    "id": 2005761,
+    "league": "NBA",
+    "season": 2027,
+    "state": {
+      "clock": 0,
+      "score": {
+        "awayTeam": [],
+        "homeTeam": []
+      },
+      "period": 0,
+      "description": "Scheduled"
+    },
+    "homeTeam": {
+      "id": 26,
+      "displayName": "New York Knicks",
+      "name": "Knicks",
+      "logo": "https://highlightly.net/nba/images/teams/26.png",
+      "abbreviation": "NY"
+    },
+    "awayTeam": {
+      "id": 3,
+      "displayName": "Denver Nuggets",
+      "name": "Nuggets",
+      "logo": "https://highlightly.net/nba/images/teams/3.png",
+      "abbreviation": "DEN"
+    },
+    "date": "2027-01-12T00:30:00.000Z"
+  },
+  {
+    "id": 2005760,
+    "league": "NBA",
+    "season": 2027,
+    "state": {
+      "clock": 0,
+      "score": {
+        "awayTeam": [],
+        "homeTeam": []
+      },
+      "period": 0,
+      "description": "Scheduled"
+    },
+    "homeTeam": {
+      "id": 2,
+      "displayName": "Boston Celtics",
+      "name": "Celtics",
+      "logo": "https://highlightly.net/nba/images/teams/2.png",
+      "abbreviation": "BOS"
+    },
+    "awayTeam": {
+      "id": 28,
+      "displayName": "Houston Rockets",
+      "name": "Rockets",
+      "logo": "https://highlightly.net/nba/images/teams/28.png",
+      "abbreviation": "HOU"
+    },
+    "date": "2027-01-12T00:30:00.000Z"
+  },
+  {
+    "id": 2005759,
+    "league": "NBA",
+    "season": 2027,
+    "state": {
+      "clock": 0,
+      "score": {
+        "awayTeam": [],
+        "homeTeam": []
+      },
+      "period": 0,
+      "description": "Scheduled"
+    },
+    "homeTeam": {
+      "id": 50,
+      "displayName": "Washington Wizards",
+      "name": "Wizards",
+      "logo": "https://highlightly.net/nba/images/teams/50.png",
+      "abbreviation": "WSH"
+    },
+    "awayTeam": {
+      "id": 23,
+      "displayName": "Atlanta Hawks",
+      "name": "Hawks",
+      "logo": "https://highlightly.net/nba/images/teams/23.png",
+      "abbreviation": "ATL"
+    },
+    "date": "2027-01-12T00:00:00.000Z"
+  },
+  {
+    "id": 2005758,
+    "league": "NBA",
+    "season": 2027,
+    "state": {
+      "clock": 0,
+      "score": {
+        "awayTeam": [],
+        "homeTeam": []
+      },
+      "period": 0,
+      "description": "Scheduled"
+    },
+    "homeTeam": {
+      "id": 36,
+      "displayName": "Indiana Pacers",
+      "name": "Pacers",
+      "logo": "https://highlightly.net/nba/images/teams/36.png",
+      "abbreviation": "IND"
+    },
+    "awayTeam": {
+      "id": 49,
+      "displayName": "Brooklyn Nets",
+      "name": "Nets",
+      "logo": "https://highlightly.net/nba/images/teams/49.png",
+      "abbreviation": "BKN"
+    },
+    "date": "2027-01-12T00:00:00.000Z"
+  },
+  {
     "id": 1996986,
     "league": "NBA",
     "season": 2027,
@@ -6612,6 +6786,35 @@
     "date": "2026-12-12T22:00:00.000Z"
   },
   {
+    "id": 2005529,
+    "league": "NBA",
+    "season": 2027,
+    "state": {
+      "clock": 0,
+      "score": {
+        "awayTeam": [],
+        "homeTeam": []
+      },
+      "period": 0,
+      "description": "Scheduled"
+    },
+    "homeTeam": {
+      "id": 2,
+      "displayName": "Boston Celtics",
+      "name": "Celtics",
+      "logo": "https://highlightly.net/nba/images/teams/2.png",
+      "abbreviation": "BOS"
+    },
+    "awayTeam": {
+      "id": 37,
+      "displayName": "San Antonio Spurs",
+      "name": "Spurs",
+      "logo": "https://highlightly.net/nba/images/teams/37.png",
+      "abbreviation": "SA"
+    },
+    "date": "2026-12-12T01:00:00.000Z"
+  },
+  {
     "id": 1913930,
     "league": "NBA",
     "season": 2027,
@@ -6995,11 +7198,21 @@
     "state": {
       "clock": 0,
       "score": {
-        "awayTeam": [],
-        "homeTeam": []
+        "awayTeam": [
+          28,
+          34,
+          26,
+          21
+        ],
+        "homeTeam": [
+          19,
+          30,
+          21,
+          21
+        ]
       },
-      "period": 0,
-      "description": "Scheduled"
+      "period": 4,
+      "description": "Finished"
     },
     "homeTeam": {
       "id": 42,
@@ -7024,11 +7237,21 @@
     "state": {
       "clock": 0,
       "score": {
-        "awayTeam": [],
-        "homeTeam": []
+        "awayTeam": [
+          32,
+          30,
+          27,
+          22
+        ],
+        "homeTeam": [
+          23,
+          22,
+          38,
+          14
+        ]
       },
-      "period": 0,
-      "description": "Scheduled"
+      "period": 4,
+      "description": "Finished"
     },
     "homeTeam": {
       "id": 23,
