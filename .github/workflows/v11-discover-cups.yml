@@ -25,7 +25,7 @@ jobs:
               "https://api.isportsapi.com/sport/football/schedule/basic",
               params={
                   "api_key": os.environ["ISPORTS_API_KEY"],
-                  "date": "2026-12-09"
+                  "date": "2026-12-10"
               },
               timeout=30
           )
