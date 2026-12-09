@@ -1,0 +1,920 @@
+{
+  "1052": {
+    "id": "1052",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Baumit Jablonec"
+    ]
+  },
+  "106": {
+    "id": "106",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Real Sociedad"
+    ]
+  },
+  "1069": {
+    "id": "1069",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "LASK Linz"
+    ]
+  },
+  "1078": {
+    "id": "1078",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "TSG Hoffenheim"
+    ]
+  },
+  "109": {
+    "id": "109",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Atletico Madrid"
+    ]
+  },
+  "114": {
+    "id": "114",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Celta Vigo"
+    ]
+  },
+  "1142": {
+    "id": "1142",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Lech Poznan"
+    ]
+  },
+  "11672": {
+    "id": "11672",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Inter Club Escaldes"
+    ]
+  },
+  "1229": {
+    "id": "1229",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Lugano"
+    ]
+  },
+  "1317": {
+    "id": "1317",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Saint Gilloise"
+    ]
+  },
+  "1352": {
+    "id": "1352",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Slovan Bratislava"
+    ]
+  },
+  "1397": {
+    "id": "1397",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Como"
+    ]
+  },
+  "14": {
+    "id": "14",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Sturm Graz"
+    ]
+  },
+  "140": {
+    "id": "140",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "KAA Gent"
+    ]
+  },
+  "14945": {
+    "id": "14945",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "CS Universitatea Craiova"
+    ]
+  },
+  "150": {
+    "id": "150",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "AC Milan"
+    ]
+  },
+  "152": {
+    "id": "152",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Inter Milan"
+    ]
+  },
+  "153": {
+    "id": "153",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Anderlecht"
+    ]
+  },
+  "154": {
+    "id": "154",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Atalanta"
+    ]
+  },
+  "155": {
+    "id": "155",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "VfB Stuttgart"
+    ]
+  },
+  "156": {
+    "id": "156",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Sint-Truidense"
+    ]
+  },
+  "1576": {
+    "id": "1576",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Omonia Nicosia FC"
+    ]
+  },
+  "1603": {
+    "id": "1603",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Pafos FC"
+    ]
+  },
+  "165": {
+    "id": "165",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Bayer Leverkusen"
+    ]
+  },
+  "166": {
+    "id": "166",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Juventus"
+    ]
+  },
+  "172": {
+    "id": "172",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "SC Freiburg"
+    ]
+  },
+  "19": {
+    "id": "19",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Arsenal"
+    ]
+  },
+  "1910": {
+    "id": "1910",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Faisaly Harmah"
+    ]
+  },
+  "1912": {
+    "id": "1912",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Ittihad"
+    ]
+  },
+  "197": {
+    "id": "197",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Monaco"
+    ]
+  },
+  "1986": {
+    "id": "1986",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "KuPs"
+    ]
+  },
+  "202": {
+    "id": "202",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Lens"
+    ]
+  },
+  "2021": {
+    "id": "2021",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Ahli SFC"
+    ]
+  },
+  "205": {
+    "id": "205",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Lyon"
+    ]
+  },
+  "20675": {
+    "id": "20675",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Kauno Zalgiris"
+    ]
+  },
+  "2091": {
+    "id": "2091",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Mjallby AIF"
+    ]
+  },
+  "211": {
+    "id": "211",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Marseille"
+    ]
+  },
+  "22112": {
+    "id": "22112",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "FC Iberia 1999 Tbilisi"
+    ]
+  },
+  "227": {
+    "id": "227",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "FC Copenhagen"
+    ]
+  },
+  "23055": {
+    "id": "23055",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Riga FC"
+    ]
+  },
+  "231": {
+    "id": "231",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Nordsjaelland"
+    ]
+  },
+  "23131": {
+    "id": "23131",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Lincoln Red Imps FC"
+    ]
+  },
+  "234": {
+    "id": "234",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "AZ Alkmaar"
+    ]
+  },
+  "238": {
+    "id": "238",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Midtjylland"
+    ]
+  },
+  "239": {
+    "id": "239",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "NEC Nijmegen"
+    ]
+  },
+  "247": {
+    "id": "247",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Aarhus AGF"
+    ]
+  },
+  "25": {
+    "id": "25",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Liverpool"
+    ]
+  },
+  "250": {
+    "id": "250",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "FC Twente Enschede"
+    ]
+  },
+  "251": {
+    "id": "251",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Rennes"
+    ]
+  },
+  "253": {
+    "id": "253",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "AFC Ajax"
+    ]
+  },
+  "2534": {
+    "id": "2534",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "FC Viktoria Plzen"
+    ]
+  },
+  "254": {
+    "id": "254",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "PSV Eindhoven"
+    ]
+  },
+  "2556": {
+    "id": "2556",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "FC Kairat Almaty"
+    ]
+  },
+  "266": {
+    "id": "266",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Lille"
+    ]
+  },
+  "3159": {
+    "id": "3159",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Jagiellonia Bialystok"
+    ]
+  },
+  "3405": {
+    "id": "3405",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Abha"
+    ]
+  },
+  "34203": {
+    "id": "34203",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "FC Ararat Armenia"
+    ]
+  },
+  "348": {
+    "id": "348",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "AFC Bournemouth"
+    ]
+  },
+  "35": {
+    "id": "35",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Crystal Palace"
+    ]
+  },
+  "3719": {
+    "id": "3719",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Riyadh"
+    ]
+  },
+  "4038": {
+    "id": "4038",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Egnatia"
+    ]
+  },
+  "430": {
+    "id": "430",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Thun"
+    ]
+  },
+  "4513": {
+    "id": "4513",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Khaleej"
+    ]
+  },
+  "459": {
+    "id": "459",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Sporting Braga"
+    ]
+  },
+  "4614": {
+    "id": "4614",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Borac Banja Luka"
+    ]
+  },
+  "463": {
+    "id": "463",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Benfica"
+    ]
+  },
+  "468": {
+    "id": "468",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "FC Porto"
+    ]
+  },
+  "472": {
+    "id": "472",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Bodo Glimt"
+    ]
+  },
+  "498": {
+    "id": "498",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Brann"
+    ]
+  },
+  "509": {
+    "id": "509",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Lillestrom"
+    ]
+  },
+  "529": {
+    "id": "529",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Besiktas JK"
+    ]
+  },
+  "530": {
+    "id": "530",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Trabzonspor"
+    ]
+  },
+  "537": {
+    "id": "537",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Fenerbahce"
+    ]
+  },
+  "566": {
+    "id": "566",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Panathinaikos"
+    ]
+  },
+  "568": {
+    "id": "568",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Olympiakos Piraeus"
+    ]
+  },
+  "570": {
+    "id": "570",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "OFI Crete"
+    ]
+  },
+  "60": {
+    "id": "60",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Brighton Hove Albion"
+    ]
+  },
+  "612": {
+    "id": "612",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Crvena Zvezda"
+    ]
+  },
+  "617": {
+    "id": "617",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Levski Sofia"
+    ]
+  },
+  "627": {
+    "id": "627",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "CSKA Sofia"
+    ]
+  },
+  "65": {
+    "id": "65",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Sunderland A.F.C"
+    ]
+  },
+  "653": {
+    "id": "653",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Dinamo Zagreb"
+    ]
+  },
+  "657": {
+    "id": "657",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Hajduk Split"
+    ]
+  },
+  "678": {
+    "id": "678",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "AC Sparta Prague"
+    ]
+  },
+  "696": {
+    "id": "696",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "NK Publikum Celje"
+    ]
+  },
+  "6974": {
+    "id": "6974",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "SCU Torreense"
+    ]
+  },
+  "70": {
+    "id": "70",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Celtic FC"
+    ]
+  },
+  "7087": {
+    "id": "7087",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Taawoun"
+    ]
+  },
+  "7089": {
+    "id": "7089",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Feiha"
+    ]
+  },
+  "7101": {
+    "id": "7101",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Draih"
+    ]
+  },
+  "716": {
+    "id": "716",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "FC Shakhtar Donetsk"
+    ]
+  },
+  "726": {
+    "id": "726",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Ferencvarosi TC"
+    ]
+  },
+  "76": {
+    "id": "76",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Heart of Midlothian"
+    ]
+  },
+  "82": {
+    "id": "82",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Real Madrid"
+    ]
+  },
+  "9": {
+    "id": "9",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Red Bull Salzburg"
+    ]
+  },
+  "92": {
+    "id": "92",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Athletic Bilbao"
+    ]
+  },
+  "9200": {
+    "id": "9200",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Neom SC"
+    ]
+  },
+  "955": {
+    "id": "955",
+    "leagues": [
+      13115
+    ],
+    "names": [
+      "Hapoel Beer Sheva"
+    ]
+  },
+  "96": {
+    "id": "96",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Real Betis"
+    ]
+  },
+  "98": {
+    "id": "98",
+    "leagues": [
+      178128
+    ],
+    "names": [
+      "Getafe"
+    ]
+  },
+  "99": {
+    "id": "99",
+    "leagues": [
+      13014
+    ],
+    "names": [
+      "Borussia Dortmund"
+    ]
+  },
+  "994": {
+    "id": "994",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Rayo Vallecano"
+    ]
+  }
+}
