@@ -1,0 +1,54 @@
+name: V11 Discover European Cups
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+
+    steps:
+      - run: pip install requests
+
+      - name: Discover European Cup IDs
+        env:
+          ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import requests
+
+          r = requests.get(
+              "https://api.isportsapi.com/sport/football/schedule/basic",
+              params={
+                  "api_key": os.environ["ISPORTS_API_KEY"],
+                  "date": "2026-12-09"
+              },
+              timeout=30
+          )
+
+          print("HTTP:", r.status_code)
+          r.raise_for_status()
+
+          d = r.json()
+          assert str(d.get("code")) == "0", d.get("message")
+
+          leagues = {}
+
+          for m in d["data"]:
+              lid = m.get("leagueId")
+              leagues[lid] = m
+
+          for lid, m in leagues.items():
+              print("LEAGUE ID:", lid)
+              print("NAME:", m.get("leagueName"))
+              print("SHORT:", m.get("leagueShortName"))
+              print("SAMPLE:", m)
+              print("-" * 50)
+
+          print("TOTAL LEAGUES:", len(leagues))
+          print("TELEGRAM: OFF")
+          PY
