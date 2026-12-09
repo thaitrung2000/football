@@ -108,23 +108,41 @@ for _, m in pred.iterrows():
 
     if len(candidates) != 1:
         print("KHONG GHEP:", m["home"], "-", m["away"])
-        if int(m["league_id"]) == 262892:
-            print("EXPECTED:", m["home"], m["away"], kickoff)
-            print("CANDIDATES:", len(candidates))
-            for ff in fixtures:
-                if int(ff["leagueId"]) != 15476:
-                    continue
-                tt = pd.to_datetime(
-                    int(ff["matchTime"]), unit="s", utc=True
-                )
-                if abs((tt - kickoff).total_seconds()) <= 86400:
-                    print(
-                        "ISPORTS:", ff["homeName"],
-                        "-", ff["awayName"], tt,
-                        "ODDS COUNT:",
-                        len(odds_map.get(str(ff["matchId"]), []))
-                    )
+        print("EXPECTED:", m["home"], "-", m["away"])
+        print("NORMALIZED:", norm(m["home"]), "-", norm(m["away"]))
+        print("LEAGUE:", m["league_id"])
+        print("KICKOFF:", kickoff)
+        print("EXACT CANDIDATES:", len(candidates))
 
+        for ff in fixtures:
+            tt = pd.to_datetime(
+                int(ff["matchTime"]), unit="s", utc=True
+            )
+
+            delta = abs((tt - kickoff).total_seconds())
+
+            same_league = (
+                LEAGUES.get(int(ff["leagueId"]))
+                == int(m["league_id"])
+            )
+
+            same_home = norm(ff["homeName"]) == norm(m["home"])
+            same_away = norm(ff["awayName"]) == norm(m["away"])
+
+            if delta <= 86400 and (
+                same_league or same_home or same_away
+            ):
+                print(
+                    "ISPORTS:", ff["homeName"],
+                    "-", ff["awayName"],
+                    "| NORM:", norm(ff["homeName"]),
+                    "-", norm(ff["awayName"]),
+                    "| LEAGUE:", ff["leagueId"],
+                    "| TIME_DIFF_MIN:", round(delta / 60, 1),
+                    "| ODDS:", len(
+                        odds_map.get(str(ff["matchId"]), [])
+                    )
+                )
         continue
 
     f = candidates[0]
