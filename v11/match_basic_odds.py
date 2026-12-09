@@ -61,6 +61,23 @@ def norm(s):
     s = " ".join(s.split())
     return ALIASES.get(s, s)
 
+TEAM_MAPPING = json.loads(
+    (BASE / "team_id_mapping_candidates.json").read_text(
+        encoding="utf-8"
+    )
+)
+
+assert len(TEAM_MAPPING) == len(set(TEAM_MAPPING.values()))
+
+def team_matches(m, f, side):
+    hid = str(m[side + "_id"])
+    iid = str(f[side + "Id"])
+
+    if hid in TEAM_MAPPING:
+        return TEAM_MAPPING[hid] == iid
+
+    return norm(f[side + "Name"]) == norm(m[side])
+
 pred = pd.read_csv(BASE / "basic_prematch.csv")
 fixtures = json.loads(
     (BASE / "basic_fixtures.json").read_text(encoding="utf-8")
@@ -91,10 +108,10 @@ for _, m in pred.iterrows():
         if LEAGUES.get(int(f["leagueId"])) != int(m["league_id"]):
             continue
 
-        if norm(f["homeName"]) != norm(m["home"]):
+        if not team_matches(m, f, "home"):
             continue
 
-        if norm(f["awayName"]) != norm(m["away"]):
+        if not team_matches(m, f, "away"):
             continue
 
         t = pd.to_datetime(
