@@ -1,0 +1,57 @@
+name: V11 European Cups Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: v11-cups-test
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install requests python-dotenv pandas numpy scipy scikit-learn joblib
+
+      - name: Build database
+        run: |
+          python v11/build_database.py
+          python v11/build_form.py
+          python v11/build_standings.py
+          python v11/build_strength.py
+
+      - name: Predict matches
+        run: python v11/predict_basic.py
+
+      - name: Fetch SBOBET odds
+        env:
+          ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
+        run: python v11/fetch_basic_odds.py
+
+      - name: Fetch fixtures
+        env:
+          ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
+        run: |
+          sleep 60
+          python v11/fetch_basic_fixtures.py
+
+      - name: Match SBOBET odds
+        run: python v11/match_basic_odds.py
+
+      - name: Test signals
+        run: |
+          if [ "$(wc -l < v11/basic_matched.csv)" -gt 1 ]; then
+            python v11/basic_signals.py
+          else
+            echo "KHONG CO ODDS MATCHED"
+          fi
+          echo "TELEGRAM: OFF"
