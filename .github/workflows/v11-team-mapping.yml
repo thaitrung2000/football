@@ -1,0 +1,91 @@
+name: V11 Collect All Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Collect all teams
+        env:
+          ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import time
+          import requests
+          from pathlib import Path
+
+          leagues = {
+              1639: "Premier_League",
+              1437: "Serie_A",
+              1134: "La_Liga",
+              188: "Bundesliga",
+              1112: "Ligue_1",
+              13722: "A_League",
+              12923: "Saudi_Pro_League",
+              15476: "Saudi_First_Division",
+              13014: "Champions_League",
+              13115: "Europa_League",
+              178128: "Conference_League"
+          }
+
+          out = Path("team_inventory")
+          out.mkdir(exist_ok=True)
+
+          for i, (lid, name) in enumerate(leagues.items()):
+              if i:
+                  time.sleep(60)
+
+              r = requests.get(
+                  "https://api.isportsapi.com/sport/football/team",
+                  params={
+                      "api_key": os.environ["ISPORTS_API_KEY"],
+                      "leagueId": lid
+                  },
+                  timeout=60
+              )
+
+              print(name, "HTTP:", r.status_code)
+
+              if r.status_code == 429:
+                  print("RATE LIMIT - STOP")
+                  break
+
+              r.raise_for_status()
+              d = r.json()
+
+              (out / f"{name}.json").write_text(
+                  json.dumps(d, ensure_ascii=False, indent=2),
+                  encoding="utf-8"
+              )
+
+              rows = d.get("data", [])
+              print("CODE:", d.get("code"))
+              print("RECORDS:", len(rows))
+
+              if isinstance(rows, list) and rows:
+                  print("SAMPLE:", json.dumps(
+                      rows[0], ensure_ascii=False
+                  )[:2000])
+
+          print("COLLECTION FINISHED")
+          PY
+
+      - name: Upload team inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isports-all-teams
+          path: team_inventory/
