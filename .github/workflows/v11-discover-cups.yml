@@ -13,7 +13,7 @@ jobs:
     steps:
       - run: pip install requests
 
-      - name: Discover European Cup IDs
+      - name: Discover League IDs
         env:
           ISPORTS_API_KEY: ${{ secrets.ISPORTS_API_KEY }}
         run: |
@@ -22,35 +22,47 @@ jobs:
           import requests
 
           r = requests.get(
-              "https://api.isportsapi.com/sport/football/schedule/basic",
+              "https://api.isportsapi.com/sport/football/league/basic",
               params={
-                  "api_key": os.environ["ISPORTS_API_KEY"],
-                  "date": "2026-12-11"
+                  "api_key": os.environ["ISPORTS_API_KEY"]
               },
               timeout=30
           )
 
           print("HTTP:", r.status_code)
-          r.raise_for_status()
+          if r.status_code != 200:
+              raise SystemExit("HTTP ERROR")
 
           d = r.json()
-          assert str(d.get("code")) == "0", d.get("message")
+          print("CODE:", d.get("code"))
+          print("MESSAGE:", d.get("message"))
 
-          leagues = {}
+          assert str(d.get("code")) == "0"
 
-          for m in d["data"]:
-              if "uefa" not in m.get("leagueName", "").lower():
-                  continue
-              lid = m.get("leagueId")
-              leagues[lid] = m
+          rows = d["data"]
 
-          for lid, m in leagues.items():
-              print("LEAGUE ID:", lid)
-              print("NAME:", m.get("leagueName"))
-              print("SHORT:", m.get("leagueShortName"))
-              print("SAMPLE:", m)
-              print("-" * 50)
+          keywords = [
+              "champions league",
+              "europa league",
+              "conference league",
+              "afc cup",
+              "vietnam",
+              "v.league",
+              "saudi",
+              "a-league"
+          ]
 
-          print("TOTAL LEAGUES:", len(leagues))
+          print("TOTAL LEAGUES:", len(rows))
+          print("=" * 60)
+
+          for m in rows:
+              name = m.get("name", "")
+              if any(k in name.lower() for k in keywords):
+                  print(
+                      m.get("leagueId"),
+                      "|", name,
+                      "|", m.get("shortName")
+                  )
+
           print("TELEGRAM: OFF")
           PY
