@@ -80,6 +80,15 @@
       "Lugano"
     ]
   },
+  "126": {
+    "id": "126",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Elche"
+    ]
+  },
   "1317": {
     "id": "1317",
     "leagues": [
@@ -96,6 +105,15 @@
     ],
     "names": [
       "Slovan Bratislava"
+    ]
+  },
+  "1359": {
+    "id": "1359",
+    "leagues": [
+      1437
+    ],
+    "names": [
+      "Frosinone"
     ]
   },
   "1397": {
@@ -125,6 +143,15 @@
       "KAA Gent"
     ]
   },
+  "14549": {
+    "id": "14549",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Melbourne City"
+    ]
+  },
   "14945": {
     "id": "14945",
     "leagues": [
@@ -141,6 +168,15 @@
     ],
     "names": [
       "AC Milan"
+    ]
+  },
+  "151": {
+    "id": "151",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "Schalke 04"
     ]
   },
   "152": {
@@ -197,6 +233,15 @@
       "Omonia Nicosia FC"
     ]
   },
+  "160": {
+    "id": "160",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "Hamburger SV"
+    ]
+  },
   "1603": {
     "id": "1603",
     "leagues": [
@@ -233,6 +278,15 @@
       "SC Freiburg"
     ]
   },
+  "187": {
+    "id": "187",
+    "leagues": [
+      1437
+    ],
+    "names": [
+      "Udinese"
+    ]
+  },
   "19": {
     "id": "19",
     "leagues": [
@@ -240,6 +294,15 @@
     ],
     "names": [
       "Arsenal"
+    ]
+  },
+  "1909": {
+    "id": "1909",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al Hilal"
     ]
   },
   "1910": {
@@ -330,6 +393,33 @@
     ],
     "names": [
       "Marseille"
+    ]
+  },
+  "215": {
+    "id": "215",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "AJ Auxerre"
+    ]
+  },
+  "216": {
+    "id": "216",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Toulouse"
+    ]
+  },
+  "2205": {
+    "id": "2205",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al Qadsiah"
     ]
   },
   "22112": {
@@ -485,6 +575,24 @@
       "Lille"
     ]
   },
+  "2900": {
+    "id": "2900",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Adelaide United"
+    ]
+  },
+  "2913": {
+    "id": "2913",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Perth Glory"
+    ]
+  },
   "3159": {
     "id": "3159",
     "leagues": [
@@ -528,6 +636,15 @@
     ],
     "names": [
       "Crystal Palace"
+    ]
+  },
+  "35739": {
+    "id": "35739",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al Kholood"
     ]
   },
   "3719": {
@@ -584,6 +701,15 @@
       "Borac Banja Luka"
     ]
   },
+  "46155": {
+    "id": "46155",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "Al Anwar SA"
+    ]
+  },
   "463": {
     "id": "463",
     "leagues": [
@@ -627,6 +753,15 @@
     ],
     "names": [
       "Lillestrom"
+    ]
+  },
+  "51511": {
+    "id": "51511",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "FC Macarthur"
     ]
   },
   "529": {
@@ -800,6 +935,33 @@
       "Al-Feiha"
     ]
   },
+  "7096": {
+    "id": "7096",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "Al-Okhdood"
+    ]
+  },
+  "7097": {
+    "id": "7097",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "Al-Orubah"
+    ]
+  },
+  "7098": {
+    "id": "7098",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "Hajer"
+    ]
+  },
   "7101": {
     "id": "7101",
     "leagues": [
@@ -809,6 +971,15 @@
       "Al-Draih"
     ]
   },
+  "7102": {
+    "id": "7102",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Fateh"
+    ]
+  },
   "716": {
     "id": "716",
     "leagues": [
@@ -816,6 +987,15 @@
     ],
     "names": [
       "FC Shakhtar Donetsk"
+    ]
+  },
+  "71698": {
+    "id": "71698",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "Al Ula FC"
     ]
   },
   "726": {
@@ -845,6 +1025,15 @@
       "Real Madrid"
     ]
   },
+  "86": {
+    "id": "86",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Sevilla"
+    ]
+  },
   "9": {
     "id": "9",
     "leagues": [
@@ -852,6 +1041,15 @@
     ],
     "names": [
       "Red Bull Salzburg"
+    ]
+  },
+  "9197": {
+    "id": "9197",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "AL-jeel"
     ]
   },
   "92": {
