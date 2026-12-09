@@ -54,6 +54,9 @@ jobs:
       - name: Collect team IDs
         run: python v11/collect_team_ids.py
 
+      - name: Update team mapping
+        run: python v11/update_team_mapping.py
+
       - name: Match SBOBET odds
         run: python v11/match_basic_odds.py
 
@@ -118,7 +121,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          for file in v11/basic_alerts.db v11/isports_teams.json; do
+          for file in v11/basic_alerts.db v11/isports_teams.json v11/team_id_mapping_candidates.json; do
             if [ -f "$file" ]; then
               git add -f "$file"
             fi
