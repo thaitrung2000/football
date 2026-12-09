@@ -47,5 +47,12 @@ for i, date in enumerate(dates):
     encoding="utf-8"
 )
 
+if rows:
+    sample = next(iter(rows.values()))
+    print("FIXTURE KEYS:", list(sample.keys()))
+    print("SAMPLE FIXTURE:", json.dumps(
+        sample, ensure_ascii=False
+    ))
+
 print("TOTAL FIXTURES:", len(rows))
 print("DA LUU BASIC FIXTURES")
