@@ -6,7 +6,7 @@ conn = sqlite3.connect("v11/football_v11.db")
 conn.row_factory = sqlite3.Row
 
 LEAGUES = {
-    33973, 119924, 67162, 115669, 52695, 160772, 262041, 262892
+    33973, 119924, 67162, 115669, 52695, 160772, 262041, 262892, 2486, 3337, 722432
 }
 
 conn.execute("""
@@ -65,7 +65,13 @@ rows = conn.execute("""
     FROM fixtures
     WHERE season=2026
       AND kickoff IS NOT NULL
-      AND round LIKE 'Regular Season%'
+      AND (
+                round LIKE 'Regular Season%'
+                OR (
+                    league_id IN (2486, 3337, 722432)
+                    AND round LIKE 'League Stage%'
+                )
+            )
     ORDER BY kickoff, match_id
 """).fetchall()
 
