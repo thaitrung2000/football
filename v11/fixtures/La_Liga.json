@@ -7788,7 +7788,7 @@
   {
     "id": 1336419694,
     "round": "Regular Season - 8",
-    "date": "2026-10-10T12:00:00.000Z",
+    "date": "2026-12-09T19:00:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
@@ -7797,10 +7797,10 @@
     "state": {
       "clock": null,
       "score": {
-        "current": "0 - 0",
-        "penalties": null
+        "current": null,
+        "penalties": "0 - 0"
       },
-      "description": "Abandoned"
+      "description": "Not started"
     },
     "awayTeam": {
       "id": 452665,
