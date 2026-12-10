@@ -5041,12 +5041,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "6 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 456069,
@@ -7795,12 +7795,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
-        "penalties": "0 - 0"
+        "current": "0 - 5",
+        "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 452665,
