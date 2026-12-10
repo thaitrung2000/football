@@ -1,4 +1,31 @@
 {
+  "102": {
+    "id": "102",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Malaga"
+    ]
+  },
+  "103": {
+    "id": "103",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Levante"
+    ]
+  },
+  "104": {
+    "id": "104",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Racing Santander"
+    ]
+  },
   "1052": {
     "id": "1052",
     "leagues": [
@@ -26,6 +53,24 @@
       "LASK Linz"
     ]
   },
+  "107": {
+    "id": "107",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Villarreal"
+    ]
+  },
+  "1076": {
+    "id": "1076",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "SV Elversberg"
+    ]
+  },
   "1078": {
     "id": "1078",
     "leagues": [
@@ -35,6 +80,15 @@
       "TSG Hoffenheim"
     ]
   },
+  "1087": {
+    "id": "1087",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "Union Berlin"
+    ]
+  },
   "109": {
     "id": "109",
     "leagues": [
@@ -42,6 +96,24 @@
     ],
     "names": [
       "Atletico Madrid"
+    ]
+  },
+  "11137": {
+    "id": "11137",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Shabab"
+    ]
+  },
+  "1135": {
+    "id": "1135",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "Augsburg"
     ]
   },
   "114": {
@@ -89,6 +161,15 @@
       "Elche"
     ]
   },
+  "128": {
+    "id": "128",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "Borussia Monchengladbach"
+    ]
+  },
   "1317": {
     "id": "1317",
     "leagues": [
@@ -96,6 +177,15 @@
     ],
     "names": [
       "Saint Gilloise"
+    ]
+  },
+  "13201": {
+    "id": "13201",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "RB Leipzig"
     ]
   },
   "1352": {
@@ -116,10 +206,20 @@
       "Frosinone"
     ]
   },
+  "137": {
+    "id": "137",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "Alaves"
+    ]
+  },
   "1397": {
     "id": "1397",
     "leagues": [
-      13014
+      13014,
+      1437
     ],
     "names": [
       "Como"
@@ -209,7 +309,8 @@
   "155": {
     "id": "155",
     "leagues": [
-      13014
+      13014,
+      188
     ],
     "names": [
       "VfB Stuttgart"
@@ -231,6 +332,15 @@
     ],
     "names": [
       "Omonia Nicosia FC"
+    ]
+  },
+  "158": {
+    "id": "158",
+    "leagues": [
+      1437
+    ],
+    "names": [
+      "Lecce"
     ]
   },
   "160": {
@@ -276,6 +386,42 @@
     ],
     "names": [
       "SC Freiburg"
+    ]
+  },
+  "1720": {
+    "id": "1720",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "SC Paderborn 07"
+    ]
+  },
+  "1796": {
+    "id": "1796",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Paris FC"
+    ]
+  },
+  "183": {
+    "id": "183",
+    "leagues": [
+      1437
+    ],
+    "names": [
+      "Cagliari"
+    ]
+  },
+  "185": {
+    "id": "185",
+    "leagues": [
+      1437
+    ],
+    "names": [
+      "Bologna"
     ]
   },
   "187": {
@@ -344,7 +490,8 @@
   "202": {
     "id": "202",
     "leagues": [
-      13014
+      13014,
+      1112
     ],
     "names": [
       "Lens"
@@ -411,6 +558,15 @@
     ],
     "names": [
       "Toulouse"
+    ]
+  },
+  "2204": {
+    "id": "2204",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Nassr"
     ]
   },
   "2205": {
@@ -494,6 +650,15 @@
       "NEC Nijmegen"
     ]
   },
+  "24": {
+    "id": "24",
+    "leagues": [
+      1639
+    ],
+    "names": [
+      "Chelsea"
+    ]
+  },
   "247": {
     "id": "247",
     "leagues": [
@@ -506,7 +671,8 @@
   "25": {
     "id": "25",
     "leagues": [
-      13014
+      13014,
+      1639
     ],
     "names": [
       "Liverpool"
@@ -566,6 +732,33 @@
       "FC Kairat Almaty"
     ]
   },
+  "259": {
+    "id": "259",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Nice"
+    ]
+  },
+  "26": {
+    "id": "26",
+    "leagues": [
+      1639
+    ],
+    "names": [
+      "Manchester City"
+    ]
+  },
+  "260": {
+    "id": "260",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Strasbourg"
+    ]
+  },
   "266": {
     "id": "266",
     "leagues": [
@@ -573,6 +766,33 @@
     ],
     "names": [
       "Lille"
+    ]
+  },
+  "271": {
+    "id": "271",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Paris Saint Germain (PSG)"
+    ]
+  },
+  "28": {
+    "id": "28",
+    "leagues": [
+      1639
+    ],
+    "names": [
+      "Newcastle United"
+    ]
+  },
+  "29": {
+    "id": "29",
+    "leagues": [
+      1639
+    ],
+    "names": [
+      "Fulham"
     ]
   },
   "2900": {
@@ -584,6 +804,33 @@
       "Adelaide United"
     ]
   },
+  "2901": {
+    "id": "2901",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Melbourne Victory"
+    ]
+  },
+  "2909": {
+    "id": "2909",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Sydney FC"
+    ]
+  },
+  "2910": {
+    "id": "2910",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Central Coast Mariners"
+    ]
+  },
   "2913": {
     "id": "2913",
     "leagues": [
@@ -591,6 +838,51 @@
     ],
     "names": [
       "Perth Glory"
+    ]
+  },
+  "2914": {
+    "id": "2914",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Brisbane Roar"
+    ]
+  },
+  "2915": {
+    "id": "2915",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Newcastle Jets"
+    ]
+  },
+  "2960": {
+    "id": "2960",
+    "leagues": [
+      1437
+    ],
+    "names": [
+      "Sassuolo"
+    ]
+  },
+  "304": {
+    "id": "304",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Angers"
+    ]
+  },
+  "306": {
+    "id": "306",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Stade Brestois"
     ]
   },
   "3159": {
@@ -602,6 +894,33 @@
       "Jagiellonia Bialystok"
     ]
   },
+  "328": {
+    "id": "328",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Le Mans"
+    ]
+  },
+  "335": {
+    "id": "335",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Le Havre"
+    ]
+  },
+  "3404": {
+    "id": "3404",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Ettifaq"
+    ]
+  },
   "3405": {
     "id": "3405",
     "leagues": [
@@ -609,6 +928,15 @@
     ],
     "names": [
       "Abha"
+    ]
+  },
+  "3406": {
+    "id": "3406",
+    "leagues": [
+      12923
+    ],
+    "names": [
+      "Al-Hazm"
     ]
   },
   "34203": {
@@ -647,6 +975,24 @@
       "Al Kholood"
     ]
   },
+  "365": {
+    "id": "365",
+    "leagues": [
+      1639
+    ],
+    "names": [
+      "Brentford"
+    ]
+  },
+  "366": {
+    "id": "366",
+    "leagues": [
+      1112
+    ],
+    "names": [
+      "Troyes"
+    ]
+  },
   "3719": {
     "id": "3719",
     "leagues": [
@@ -663,6 +1009,15 @@
     ],
     "names": [
       "Egnatia"
+    ]
+  },
+  "423": {
+    "id": "423",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "Eintracht Frankfurt"
     ]
   },
   "430": {
@@ -737,6 +1092,15 @@
       "Bodo Glimt"
     ]
   },
+  "490": {
+    "id": "490",
+    "leagues": [
+      188
+    ],
+    "names": [
+      "FC Koln"
+    ]
+  },
   "498": {
     "id": "498",
     "leagues": [
@@ -789,6 +1153,24 @@
     ],
     "names": [
       "Fenerbahce"
+    ]
+  },
+  "557": {
+    "id": "557",
+    "leagues": [
+      1437
+    ],
+    "names": [
+      "Venezia"
+    ]
+  },
+  "56": {
+    "id": "56",
+    "leagues": [
+      1639
+    ],
+    "names": [
+      "Leeds United"
     ]
   },
   "566": {
@@ -890,6 +1272,15 @@
       "AC Sparta Prague"
     ]
   },
+  "68": {
+    "id": "68",
+    "leagues": [
+      1639
+    ],
+    "names": [
+      "Ipswich Town"
+    ]
+  },
   "696": {
     "id": "696",
     "leagues": [
@@ -915,6 +1306,15 @@
     ],
     "names": [
       "Celtic FC"
+    ]
+  },
+  "70866": {
+    "id": "70866",
+    "leagues": [
+      13722
+    ],
+    "names": [
+      "Auckland FC"
     ]
   },
   "7087": {
@@ -1025,6 +1425,15 @@
       "Real Madrid"
     ]
   },
+  "84": {
+    "id": "84",
+    "leagues": [
+      1134
+    ],
+    "names": [
+      "FC Barcelona"
+    ]
+  },
   "86": {
     "id": "86",
     "leagues": [
@@ -1082,7 +1491,8 @@
   "96": {
     "id": "96",
     "leagues": [
-      13014
+      13014,
+      1134
     ],
     "names": [
       "Real Betis"
@@ -1100,7 +1510,8 @@
   "99": {
     "id": "99",
     "leagues": [
-      13014
+      13014,
+      188
     ],
     "names": [
       "Borussia Dortmund"
