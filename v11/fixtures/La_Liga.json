@@ -4694,19 +4694,19 @@
   {
     "id": 1336489476,
     "round": "Regular Season - 16",
-    "date": "2026-12-13T16:00:00.000Z",
+    "date": "2026-12-12T15:15:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 23,
       "score": {
-        "current": null,
+        "current": "1 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "First half"
     },
     "awayTeam": {
       "id": 620312,
@@ -4796,7 +4796,7 @@
   {
     "id": 1336486923,
     "round": "Regular Season - 16",
-    "date": "2026-12-13T16:00:00.000Z",
+    "date": "2026-12-12T17:30:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
@@ -4830,19 +4830,19 @@
   {
     "id": 1336486072,
     "round": "Regular Season - 16",
-    "date": "2026-12-13T16:00:00.000Z",
+    "date": "2026-12-12T13:00:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "3 - 3",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 462026,
@@ -4905,12 +4905,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "0 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 456920,
@@ -4966,7 +4966,7 @@
   {
     "id": 1336482668,
     "round": "Regular Season - 16",
-    "date": "2026-12-13T16:00:00.000Z",
+    "date": "2026-12-12T20:00:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
