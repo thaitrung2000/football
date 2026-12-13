@@ -1,3 +1,4 @@
+import time
 import os
 import requests
 import sqlite3
@@ -42,7 +43,14 @@ for _, m in d.iterrows():
 
     kickoff = pd.to_datetime(m["kickoff"], utc=True)
 
-    if kickoff <= now:
+    if pd.isna(kickoff) or kickoff <= pd.Timestamp.now(tz="UTC"):
+        continue
+
+    if str(m["league"]).strip().lower().replace("_", " ") in (
+        "champions league", "europa league", "conference league",
+        "uefa champions league", "uefa europa league",
+        "uefa conference league", "uefa europa conference league"
+    ):
         continue
 
     if m["win_probability"] < 0.60 or m["ev"] <= 0:
@@ -80,11 +88,32 @@ for _, m in d.iterrows():
     if not SEND:
         continue
 
-    r = requests.post(
-        f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-        data={"chat_id": CHAT_ID, "text": message},
-        timeout=30
-    )
+    r = None
+
+    for attempt in range(1, 4):
+        if kickoff <= pd.Timestamp.now(tz="UTC"):
+            break
+
+        try:
+            r = requests.post(
+                f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+                data={"chat_id": CHAT_ID, "text": message},
+                timeout=(15, 30)
+            )
+            break
+
+        except requests.exceptions.ConnectTimeout:
+            print("TELEGRAM CONNECT TIMEOUT:", attempt)
+            if attempt < 3:
+                time.sleep(10 * attempt)
+
+        except requests.exceptions.RequestException as exc:
+            print("TELEGRAM CONNECTION ERROR:", type(exc).__name__)
+            break
+
+    if r is None:
+        print("TELEGRAM DELIVERY UNCONFIRMED:", mid)
+        continue
 
     if r.status_code != 200 or not r.json().get("ok"):
         print("TELEGRAM ERROR:", r.status_code)
