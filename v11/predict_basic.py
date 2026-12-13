@@ -211,6 +211,11 @@ c.close()
 
 out = test.merge(names, on="match_id")
 
+# Exclude UEFA club competitions from upcoming predictions
+out = out[~out["league_id"].isin(
+    [2486, 3337, 722432]
+)].copy()
+
 out = out[[
     "match_id", "league_id", "league",
     "kickoff", "home", "away", "home_id", "away_id",
