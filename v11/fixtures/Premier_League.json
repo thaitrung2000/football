@@ -5211,12 +5211,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 28,
       "score": {
-        "current": null,
+        "current": "1 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "First half"
     },
     "awayTeam": {
       "id": 56099,
@@ -5245,12 +5245,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 28,
       "score": {
-        "current": null,
+        "current": "1 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "First half"
     },
     "awayTeam": {
       "id": 39079,
@@ -5279,12 +5279,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 28,
       "score": {
-        "current": null,
+        "current": "1 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "First half"
     },
     "awayTeam": {
       "id": 30569,
@@ -5313,12 +5313,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "3 - 3",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 42483,
@@ -5347,12 +5347,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": 38,
+      "clock": 90,
       "score": {
         "current": "0 - 0",
         "penalties": null
       },
-      "description": "First half"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 54397,
@@ -5381,12 +5381,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": 38,
+      "clock": 90,
       "score": {
         "current": "0 - 3",
         "penalties": null
       },
-      "description": "First half"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 29718,
@@ -5415,12 +5415,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": 37,
+      "clock": 90,
       "score": {
         "current": "0 - 2",
         "penalties": null
       },
-      "description": "First half"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 47589,
@@ -5449,12 +5449,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 36526,
@@ -5483,12 +5483,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "0 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 635630,
@@ -5517,12 +5517,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "2 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 31420,

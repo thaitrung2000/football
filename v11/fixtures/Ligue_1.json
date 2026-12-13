@@ -3749,12 +3749,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/FR.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 28,
       "score": {
-        "current": null,
+        "current": "0 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "First half"
     },
     "awayTeam": {
       "id": 68013,
@@ -3783,12 +3783,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/FR.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 99500,
@@ -3817,12 +3817,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/FR.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "2 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 1105382,
@@ -3851,12 +3851,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/FR.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "0 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 94394,
@@ -3885,12 +3885,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/FR.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 81629,
@@ -3919,12 +3919,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/FR.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "2 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 97798,
