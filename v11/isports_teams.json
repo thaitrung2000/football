@@ -1191,6 +1191,15 @@
       "Egnatia"
     ]
   },
+  "41163": {
+    "id": "41163",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "Al Bukayriyah"
+    ]
+  },
   "423": {
     "id": "423",
     "leagues": [
@@ -1562,6 +1571,15 @@
       "Al-Taawoun"
     ]
   },
+  "7088": {
+    "id": "7088",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "Al Raed"
+    ]
+  },
   "7089": {
     "id": "7089",
     "leagues": [
@@ -1569,6 +1587,24 @@
     ],
     "names": [
       "Al-Feiha"
+    ]
+  },
+  "7091": {
+    "id": "7091",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "AL-Rbeea Jeddah"
+    ]
+  },
+  "7095": {
+    "id": "7095",
+    "leagues": [
+      15476
+    ],
+    "names": [
+      "Damac FC"
     ]
   },
   "7096": {
