@@ -1369,12 +1369,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 1,
       "score": {
-        "current": null,
+        "current": "0 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "First half"
     },
     "awayTeam": {
       "id": 2520595,
@@ -1403,12 +1403,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 16,
       "score": {
-        "current": null,
+        "current": "2 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "First half"
     },
     "awayTeam": {
       "id": 2518042,
