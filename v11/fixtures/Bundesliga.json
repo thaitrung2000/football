@@ -4599,12 +4599,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "0 - 3",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 143752,
@@ -4633,12 +4633,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "3 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 134391,
@@ -4667,12 +4667,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 4",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 136944,
@@ -4701,12 +4701,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "2 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 144603,
@@ -4735,12 +4735,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 4",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 1413444,
@@ -4769,12 +4769,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "4 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 148007,
@@ -4803,12 +4803,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "2 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 155666,
@@ -4837,12 +4837,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "4 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 145454,
@@ -4871,12 +4871,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/DE.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 3",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 148858,
