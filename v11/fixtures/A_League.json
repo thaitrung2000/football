@@ -2824,7 +2824,7 @@
   {
     "id": 1356259908,
     "round": "Regular Season - 9",
-    "date": "2026-12-20T06:00:00.000Z",
+    "date": "2026-12-20T08:00:00.000Z",
     "country": {
       "code": "AU",
       "name": "Australia",
@@ -2865,12 +2865,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/AU.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "0 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 804128,
@@ -2899,12 +2899,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/AU.svg"
     },
     "state": {
-      "clock": 16,
+      "clock": 90,
       "score": {
-        "current": "0 - 0",
+        "current": "0 - 3",
         "penalties": null
       },
-      "description": "First half"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 799873,
