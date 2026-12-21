@@ -4354,19 +4354,19 @@
   {
     "id": 1336497986,
     "round": "Regular Season - 17",
-    "date": "2026-12-20T16:00:00.000Z",
+    "date": "2026-12-19T15:15:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "0 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 460324,
@@ -4388,19 +4388,19 @@
   {
     "id": 1336497135,
     "round": "Regular Season - 17",
-    "date": "2026-12-20T16:00:00.000Z",
+    "date": "2026-12-19T13:00:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "4 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 3970699,
@@ -4429,12 +4429,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "3 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 456069,
@@ -4456,19 +4456,19 @@
   {
     "id": 1336495433,
     "round": "Regular Season - 17",
-    "date": "2026-12-20T16:00:00.000Z",
+    "date": "2026-12-19T17:30:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 3",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 454367,
@@ -4497,12 +4497,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 459473,
@@ -4531,12 +4531,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "0 - 3",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 461175,
@@ -4565,12 +4565,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "0 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 451814,
@@ -4592,19 +4592,19 @@
   {
     "id": 1336492029,
     "round": "Regular Season - 17",
-    "date": "2026-12-20T16:00:00.000Z",
+    "date": "2026-12-19T20:00:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "3 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 467132,
@@ -4626,7 +4626,7 @@
   {
     "id": 1336491178,
     "round": "Regular Season - 17",
-    "date": "2026-12-20T16:00:00.000Z",
+    "date": "2026-12-21T20:00:00.000Z",
     "country": {
       "code": "ES",
       "name": "Spain",
@@ -4667,12 +4667,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "2 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 679031,
@@ -4871,12 +4871,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 458622,
