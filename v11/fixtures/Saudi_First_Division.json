@@ -1158,19 +1158,19 @@
   {
     "id": 1365091586,
     "round": "Regular Season - 16",
-    "date": "2026-12-21T14:35:00.000Z",
+    "date": "2026-12-21T12:00:00.000Z",
     "country": {
       "code": "SA",
       "name": "Saudi Arabia",
       "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "2 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 2524850,
@@ -1199,12 +1199,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "4 - 1",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 2504426,
@@ -1233,12 +1233,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "2 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 2500171,
