@@ -2729,12 +2729,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/AU.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 16,
       "score": {
-        "current": null,
+        "current": "1 - 0",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "First half"
     },
     "awayTeam": {
       "id": 20942192,
@@ -2763,12 +2763,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/AU.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "4 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 805830,
