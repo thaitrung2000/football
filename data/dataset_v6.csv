@@ -1902,7 +1902,7 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2024-09-14,Ligue 1,2024,Auxerre,Monaco,0,3,football_data,ajauxerre,asmonaco
 2024-09-14,Ligue 1,2024,Paris SG,Brest,3,1,football_data,parissaintgermain,brest
 2024-09-14,La Liga,2024,Espanol,Alaves,3,2,football_data,espanyol,alaves
-2024-09-14,La Liga,2024,Sociedad,Real Madrid,0,2,football_data,realsociedad,realmadrid
+2024-09-14,La Liga,2024,Sevilla,Getafe,1,0,football_data,sevilla,getafe
 2024-09-14,Premier League,2024,Aston Villa,Everton,3,2,football_data,astonvilla,everton
 2024-09-14,Premier League,2024,Man City,Brentford,2,1,football_data,manchestercity,brentford
 2024-09-14,Premier League,2024,Liverpool,Nott'm Forest,0,1,football_data,liverpool,nottinghamforest
@@ -1915,7 +1915,7 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2024-09-14,Premier League,2024,Southampton,Man United,0,3,football_data,southampton,manchesterunited
 2024-09-14,Premier League,2024,Bournemouth,Chelsea,0,1,football_data,afcbournemouth,chelsea
 2024-09-14,La Liga,2024,Mallorca,Villarreal,1,2,football_data,rcdmallorca,villarreal
-2024-09-14,La Liga,2024,Sevilla,Getafe,1,0,football_data,sevilla,getafe
+2024-09-14,La Liga,2024,Sociedad,Real Madrid,0,2,football_data,realsociedad,realmadrid
 2024-09-14,Bundesliga,2024,Hoffenheim,Leverkusen,1,4,football_data,tsghoffenheim,bayerleverkusen
 2024-09-14,Bundesliga,2024,Freiburg,Bochum,2,1,football_data,scfreiburg,vflbochum
 2024-09-14,Bundesliga,2024,M'gladbach,Stuttgart,1,3,football_data,borussiamonchengladbach,vfbstuttgart
@@ -1949,71 +1949,71 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2024-09-20,Serie A,2024,Cagliari,Empoli,0,2,football_data,cagliari,empoli
 2024-09-20,Bundesliga,2024,Augsburg,Mainz,2,3,football_data,fcaugsburg,mainz
 2024-09-20,La Liga,2024,Alaves,Sevilla,2,1,football_data,alaves,sevilla
-2024-09-20,Serie A,2024,Verona,Torino,2,3,football_data,hellasverona,torino
 2024-09-20,Ligue 1,2024,Nice,St Etienne,8,0,football_data,nice,saintetienne
+2024-09-20,Serie A,2024,Verona,Torino,2,3,football_data,hellasverona,torino
 2024-09-21,Bundesliga,2024,Bochum,Holstein Kiel,2,2,football_data,vflbochum,holsteinkiel
-2024-09-21,Serie A,2024,Venezia,Genoa,2,0,football_data,venezia,genoa
-2024-09-21,Serie A,2024,Juventus,Napoli,0,0,football_data,juventus,napoli
-2024-09-21,Premier League,2024,West Ham,Chelsea,0,3,football_data,westhamunited,chelsea
-2024-09-21,Premier League,2024,Aston Villa,Wolves,3,1,football_data,astonvilla,wolverhamptonwanderers
-2024-09-21,Bundesliga,2024,Heidenheim,Freiburg,0,3,football_data,1fcheidenheim,scfreiburg
-2024-09-21,Premier League,2024,Fulham,Newcastle,3,1,football_data,fulham,newcastleunited
-2024-09-21,Serie A,2024,Lecce,Parma,2,2,football_data,lecce,parma
-2024-09-21,Premier League,2024,Liverpool,Bournemouth,3,0,football_data,liverpool,afcbournemouth
-2024-09-21,Premier League,2024,Southampton,Ipswich,1,1,football_data,southampton,ipswichtown
-2024-09-21,Premier League,2024,Tottenham,Brentford,3,1,football_data,tottenhamhotspur,brentford
-2024-09-21,Bundesliga,2024,Ein Frankfurt,M'gladbach,2,0,football_data,eintrachtfrankfurt,borussiamonchengladbach
 2024-09-21,Bundesliga,2024,Union Berlin,Hoffenheim,2,1,football_data,1fcunionberlin,tsghoffenheim
-2024-09-21,Premier League,2024,Leicester,Everton,1,1,football_data,leicestercity,everton
+2024-09-21,Bundesliga,2024,Ein Frankfurt,M'gladbach,2,0,football_data,eintrachtfrankfurt,borussiamonchengladbach
+2024-09-21,Premier League,2024,Tottenham,Brentford,3,1,football_data,tottenhamhotspur,brentford
+2024-09-21,Premier League,2024,Southampton,Ipswich,1,1,football_data,southampton,ipswichtown
+2024-09-21,Premier League,2024,Liverpool,Bournemouth,3,0,football_data,liverpool,afcbournemouth
+2024-09-21,Serie A,2024,Lecce,Parma,2,2,football_data,lecce,parma
+2024-09-21,Premier League,2024,Fulham,Newcastle,3,1,football_data,fulham,newcastleunited
+2024-09-21,Premier League,2024,Aston Villa,Wolves,3,1,football_data,astonvilla,wolverhamptonwanderers
+2024-09-21,Premier League,2024,West Ham,Chelsea,0,3,football_data,westhamunited,chelsea
+2024-09-21,Serie A,2024,Juventus,Napoli,0,0,football_data,juventus,napoli
+2024-09-21,Serie A,2024,Venezia,Genoa,2,0,football_data,venezia,genoa
+2024-09-21,Bundesliga,2024,Heidenheim,Freiburg,0,3,football_data,1fcheidenheim,scfreiburg
 2024-09-21,Premier League,2024,Crystal Palace,Man United,0,0,football_data,crystalpalace,manchesterunited
 2024-09-21,Bundesliga,2024,Werder Bremen,Bayern Munich,0,5,football_data,werderbremen,bayernmunich
 2024-09-21,La Liga,2024,Osasuna,Las Palmas,2,1,football_data,osasuna,laspalmas
-2024-09-21,La Liga,2024,Valencia,Girona,2,0,football_data,valencia,gironafc
-2024-09-21,La Liga,2024,Real Madrid,Espanol,4,1,football_data,realmadrid,espanyol
 2024-09-21,Ligue 1,2024,Lille,Strasbourg,3,3,football_data,lille,strasbourg
 2024-09-21,Ligue 1,2024,Rennes,Lens,1,1,football_data,staderennais,lens
 2024-09-21,La Liga,2024,Valladolid,Sociedad,0,0,football_data,realvalladolid,realsociedad
 2024-09-21,Ligue 1,2024,Reims,Paris SG,1,1,football_data,reims,parissaintgermain
+2024-09-21,Premier League,2024,Leicester,Everton,1,1,football_data,leicestercity,everton
+2024-09-21,La Liga,2024,Valencia,Girona,2,0,football_data,valencia,gironafc
+2024-09-21,La Liga,2024,Real Madrid,Espanol,4,1,football_data,realmadrid,espanyol
+2024-09-22,La Liga,2024,Vallecano,Ath Madrid,1,1,football_data,rayovallecano,atleticomadrid
 2024-09-22,Serie A,2024,Fiorentina,Lazio,2,1,football_data,fiorentina,lazio
 2024-09-22,Serie A,2024,Monza,Bologna,1,2,football_data,monza,bologna
 2024-09-22,Serie A,2024,Roma,Udinese,3,0,football_data,asroma,udinese
 2024-09-22,Serie A,2024,Inter,Milan,1,2,football_data,internazionale,acmilan
 2024-09-22,Ligue 1,2024,Lyon,Marseille,2,3,football_data,lyon,marseille
 2024-09-22,Ligue 1,2024,Montpellier,Auxerre,3,2,football_data,montpellier,ajauxerre
+2024-09-22,La Liga,2024,Villarreal,Barcelona,1,5,football_data,villarreal,barcelona
 2024-09-22,Bundesliga,2024,St Pauli,RB Leipzig,0,0,football_data,fcstpauli,rbleipzig
-2024-09-22,Bundesliga,2024,Leverkusen,Wolfsburg,4,3,football_data,bayerleverkusen,vflwolfsburg
-2024-09-22,Ligue 1,2024,Monaco,Le Havre,3,1,football_data,asmonaco,lehavreac
 2024-09-22,Bundesliga,2024,Stuttgart,Dortmund,5,1,football_data,vfbstuttgart,borussiadortmund
-2024-09-22,Ligue 1,2024,Angers,Nantes,1,1,football_data,angers,fcnantes
 2024-09-22,La Liga,2024,Getafe,Leganes,1,1,football_data,getafe,leganes
 2024-09-22,La Liga,2024,Ath Bilbao,Celta,3,1,football_data,athleticclub,celtavigo
+2024-09-22,Ligue 1,2024,Monaco,Le Havre,3,1,football_data,asmonaco,lehavreac
+2024-09-22,Bundesliga,2024,Leverkusen,Wolfsburg,4,3,football_data,bayerleverkusen,vflwolfsburg
 2024-09-22,Ligue 1,2024,Brest,Toulouse,2,0,football_data,brest,toulouse
 2024-09-22,Premier League,2024,Man City,Arsenal,2,2,football_data,manchestercity,arsenal
 2024-09-22,Premier League,2024,Brighton,Nott'm Forest,2,2,football_data,brightonhovealbion,nottinghamforest
-2024-09-22,La Liga,2024,Villarreal,Barcelona,1,5,football_data,villarreal,barcelona
-2024-09-22,La Liga,2024,Vallecano,Ath Madrid,1,1,football_data,rayovallecano,atleticomadrid
+2024-09-22,Ligue 1,2024,Angers,Nantes,1,1,football_data,angers,fcnantes
 2024-09-23,La Liga,2024,Betis,Mallorca,1,2,football_data,realbetis,rcdmallorca
-2024-09-24,La Liga,2024,Real Madrid,Alaves,3,2,football_data,realmadrid,alaves
-2024-09-24,La Liga,2024,Valencia,Osasuna,0,0,football_data,valencia,osasuna
-2024-09-24,Serie A,2024,Atalanta,Como,2,3,football_data,atalanta,como
 2024-09-24,La Liga,2024,Sevilla,Valladolid,2,1,football_data,sevilla,realvalladolid
+2024-09-24,La Liga,2024,Valencia,Osasuna,0,0,football_data,valencia,osasuna
+2024-09-24,La Liga,2024,Real Madrid,Alaves,3,2,football_data,realmadrid,alaves
+2024-09-24,Serie A,2024,Atalanta,Como,2,3,football_data,atalanta,como
 2024-09-25,La Liga,2024,Barcelona,Getafe,1,0,football_data,barcelona,getafe
 2024-09-25,La Liga,2024,Girona,Vallecano,0,0,football_data,gironafc,rayovallecano
+2024-09-26,La Liga,2024,Celta,Ath Madrid,0,1,football_data,celtavigo,atleticomadrid
 2024-09-26,La Liga,2024,Las Palmas,Betis,1,1,football_data,laspalmas,realbetis
 2024-09-26,La Liga,2024,Espanol,Villarreal,1,2,football_data,espanyol,villarreal
-2024-09-26,La Liga,2024,Celta,Ath Madrid,0,1,football_data,celtavigo,atleticomadrid
-2024-09-27,Serie A,2024,Milan,Lecce,3,0,football_data,acmilan,lecce
-2024-09-27,Ligue 1,2024,Paris SG,Rennes,3,1,football_data,parissaintgermain,staderennais
-2024-09-27,Ligue 1,2024,Auxerre,Brest,3,0,football_data,ajauxerre,brest
 2024-09-27,Bundesliga,2024,Dortmund,Bochum,4,2,football_data,borussiadortmund,vflbochum
 2024-09-27,La Liga,2024,Valladolid,Mallorca,1,2,football_data,realvalladolid,rcdmallorca
-2024-09-28,Premier League,2024,Arsenal,Leicester,4,2,football_data,arsenal,leicestercity
+2024-09-27,Ligue 1,2024,Paris SG,Rennes,3,1,football_data,parissaintgermain,staderennais
+2024-09-27,Ligue 1,2024,Auxerre,Brest,3,0,football_data,ajauxerre,brest
+2024-09-27,Serie A,2024,Milan,Lecce,3,0,football_data,acmilan,lecce
+2024-09-28,Premier League,2024,Brentford,West Ham,1,1,football_data,brentford,westhamunited
+2024-09-28,Premier League,2024,Chelsea,Brighton,4,2,football_data,chelsea,brightonhovealbion
 2024-09-28,Ligue 1,2024,Lens,Nice,0,0,football_data,lens,nice
 2024-09-28,Premier League,2024,Everton,Crystal Palace,2,1,football_data,everton,crystalpalace
 2024-09-28,Premier League,2024,Nott'm Forest,Fulham,0,1,football_data,nottinghamforest,fulham
 2024-09-28,Premier League,2024,Wolves,Liverpool,1,2,football_data,wolverhamptonwanderers,liverpool
-2024-09-28,Premier League,2024,Brentford,West Ham,1,1,football_data,brentford,westhamunited
-2024-09-28,Premier League,2024,Chelsea,Brighton,4,2,football_data,chelsea,brightonhovealbion
+2024-09-28,Premier League,2024,Arsenal,Leicester,4,2,football_data,arsenal,leicestercity
 2024-09-28,Ligue 1,2024,Monaco,Montpellier,2,1,football_data,asmonaco,montpellier
 2024-09-28,Serie A,2024,Genoa,Juventus,0,3,football_data,genoa,juventus
 2024-09-28,La Liga,2024,Osasuna,Barcelona,4,2,football_data,osasuna,barcelona
@@ -4954,11 +4954,11 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2026-04-12,La Liga,2025,Mallorca,Vallecano,3,0,football_data,rcdmallorca,rayovallecano
 2026-04-12,La Liga,2025,Osasuna,Betis,1,1,football_data,osasuna,realbetis
 2026-04-12,La Liga,2025,Ath Bilbao,Villarreal,1,2,football_data,athleticclub,villarreal
-2026-04-12,Premier League,2025,Nott'm Forest,Aston Villa,1,1,football_data,nottinghamforest,astonvilla
+2026-04-12,Premier League,2025,Sunderland,Tottenham,1,0,football_data,sunderland,tottenhamhotspur
 2026-04-12,Ligue 1,2025,Nice,Le Havre,1,1,football_data,nice,lehavreac
 2026-04-12,Ligue 1,2025,Lyon,Lorient,2,0,football_data,lyon,lorient
 2026-04-12,Premier League,2025,Crystal Palace,Newcastle,2,1,football_data,crystalpalace,newcastleunited
-2026-04-12,Premier League,2025,Sunderland,Tottenham,1,0,football_data,sunderland,tottenhamhotspur
+2026-04-12,Premier League,2025,Nott'm Forest,Aston Villa,1,1,football_data,nottinghamforest,astonvilla
 2026-04-12,Premier League,2025,Chelsea,Man City,0,3,football_data,chelsea,manchestercity
 2026-04-12,Ligue 1,2025,Toulouse,Lille,0,4,football_data,toulouse,lille
 2026-04-12,Bundesliga,2025,Mainz,Freiburg,0,1,football_data,mainz,scfreiburg
@@ -5652,7 +5652,7 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2026-10-17,Ligue 1,2026,Troyes,Lens,1,3,api_ninjas,troyes,lens
 2026-10-17,Serie A,2026,Venezia,Napoli,1,0,api_ninjas,venezia,napoli
 2026-10-17,Serie A,2026,AS Roma,Genoa,2,0,api_ninjas,asroma,genoa
-2026-10-17,Bundesliga,2026,1. FC Union Berlin,Borussia Dortmund,0,0,api_ninjas,1fcunionberlin,borussiadortmund
+2026-10-17,Bundesliga,2026,SV Elversberg,FC Augsburg,4,3,api_ninjas,svelversberg,fcaugsburg
 2026-10-17,Bundesliga,2026,Schalke 04,Mainz,0,1,api_ninjas,schalke04,mainz
 2026-10-17,Premier League,2026,Manchester City,Ipswich Town,3,2,api_ninjas,manchestercity,ipswichtown
 2026-10-17,Premier League,2026,Brentford,Liverpool,1,2,api_ninjas,brentford,liverpool
@@ -5663,7 +5663,7 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2026-10-17,Bundesliga,2026,Bayern Munich,RB Leipzig,6,1,api_ninjas,bayernmunich,rbleipzig
 2026-10-17,La Liga,2026,Real Betis,Barcelona,2,5,api_ninjas,realbetis,barcelona
 2026-10-17,La Liga,2026,Valencia,Athletic Club,0,0,api_ninjas,valencia,athleticclub
-2026-10-17,Bundesliga,2026,SV Elversberg,FC Augsburg,4,3,api_ninjas,svelversberg,fcaugsburg
+2026-10-17,Bundesliga,2026,1. FC Union Berlin,Borussia Dortmund,0,0,api_ninjas,1fcunionberlin,borussiadortmund
 2026-10-17,Premier League,2026,Everton,Chelsea,0,2,api_ninjas,everton,chelsea
 2026-10-17,Premier League,2026,Fulham,Hull City,1,0,api_ninjas,fulham,hullcity
 2026-10-17,La Liga,2026,Villarreal,Elche,0,0,api_ninjas,villarreal,elche
@@ -5819,38 +5819,38 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2026-10-31,Bundesliga,2026,Bayern Munich,Borussia Dortmund,2,2,api_ninjas,bayernmunich,borussiadortmund
 2026-10-31,Ligue 1,2026,Troyes,Le Mans,2,0,api_ninjas,troyes,lemans
 2026-10-31,Premier League,2026,Coventry City,Sunderland,3,1,api_ninjas,coventrycity,sunderland
-2026-10-31,Premier League,2026,Brentford,Nottingham Forest,2,0,api_ninjas,brentford,nottinghamforest
 2026-10-31,Bundesliga,2026,Bayer Leverkusen,VfB Stuttgart,2,4,api_ninjas,bayerleverkusen,vfbstuttgart
+2026-10-31,Premier League,2026,Brentford,Nottingham Forest,2,0,api_ninjas,brentford,nottinghamforest
 2026-10-31,Bundesliga,2026,Werder Bremen,TSG Hoffenheim,2,0,api_ninjas,werderbremen,tsghoffenheim
-2026-10-31,Premier League,2026,AFC Bournemouth,Leeds United,2,0,api_ninjas,afcbournemouth,leedsunited
 2026-10-31,Bundesliga,2026,Schalke 04,RB Leipzig,0,2,api_ninjas,schalke04,rbleipzig
+2026-10-31,Premier League,2026,AFC Bournemouth,Leeds United,2,0,api_ninjas,afcbournemouth,leedsunited
 2026-10-31,Premier League,2026,Hull City,Ipswich Town,2,2,api_ninjas,hullcity,ipswichtown
 2026-10-31,Premier League,2026,Manchester City,Brighton & Hove Albion,0,1,api_ninjas,manchestercity,brightonhovealbion
 2026-10-31,Premier League,2026,Chelsea,Manchester United,2,0,api_ninjas,chelsea,manchesterunited
 2026-10-31,Serie A,2026,Udinese,AS Roma,2,5,api_ninjas,udinese,asroma
 2026-10-31,Serie A,2026,AC Milan,Internazionale,3,1,api_ninjas,acmilan,internazionale
 2026-10-31,Serie A,2026,Bologna,Monza,2,1,api_ninjas,bologna,monza
-2026-11-01,La Liga,2026,Athletic Club,Real Sociedad,2,1,api_ninjas,athleticclub,realsociedad
-2026-11-01,Bundesliga,2026,Eintracht Frankfurt,Hamburg SV,3,1,api_ninjas,eintrachtfrankfurt,hamburgsv
+2026-11-01,Serie A,2026,Juventus,Napoli,2,0,api_ninjas,juventus,napoli
 2026-11-01,Serie A,2026,Como,Venezia,1,0,api_ninjas,como,venezia
 2026-11-01,La Liga,2026,Getafe,Sevilla,3,1,api_ninjas,getafe,sevilla
 2026-11-01,Serie A,2026,Lazio,Cagliari,2,1,api_ninjas,lazio,cagliari
-2026-11-01,Ligue 1,2026,Strasbourg,AJ Auxerre,5,1,api_ninjas,strasbourg,ajauxerre
+2026-11-01,Ligue 1,2026,Lyon,Angers,2,0,api_ninjas,lyon,angers
 2026-11-01,Ligue 1,2026,Paris FC,AS Monaco,3,1,api_ninjas,parisfc,asmonaco
 2026-11-01,Ligue 1,2026,Marseille,Toulouse,2,0,api_ninjas,marseille,toulouse
-2026-11-01,Bundesliga,2026,1. FC Union Berlin,FC Cologne,1,1,api_ninjas,1fcunionberlin,fccologne
+2026-11-01,Bundesliga,2026,Eintracht Frankfurt,Hamburg SV,3,1,api_ninjas,eintrachtfrankfurt,hamburgsv
 2026-11-01,Serie A,2026,Frosinone,Torino,2,0,api_ninjas,frosinone,torino
 2026-11-01,La Liga,2026,Racing Santander,Real Madrid,0,3,api_ninjas,racingsantander,realmadrid
 2026-11-01,La Liga,2026,Elche,Valencia,0,1,api_ninjas,elche,valencia
+2026-11-01,La Liga,2026,Athletic Club,Real Sociedad,2,1,api_ninjas,athleticclub,realsociedad
 2026-11-01,Serie A,2026,Lecce,Genoa,1,2,api_ninjas,lecce,genoa
-2026-11-01,Serie A,2026,Juventus,Napoli,2,0,api_ninjas,juventus,napoli
+2026-11-01,Bundesliga,2026,1. FC Union Berlin,FC Cologne,1,1,api_ninjas,1fcunionberlin,fccologne
 2026-11-01,Premier League,2026,Liverpool,Arsenal,0,1,api_ninjas,liverpool,arsenal
-2026-11-01,Ligue 1,2026,Lyon,Angers,2,0,api_ninjas,lyon,angers
+2026-11-01,Ligue 1,2026,Strasbourg,AJ Auxerre,5,1,api_ninjas,strasbourg,ajauxerre
 2026-11-02,Premier League,2026,Newcastle United,Everton,0,1,api_ninjas,newcastleunited,everton
-2026-11-02,Serie A,2026,Atalanta,Parma,0,3,api_ninjas,atalanta,parma
 2026-11-02,Serie A,2026,Sassuolo,Fiorentina,2,4,api_ninjas,sassuolo,fiorentina
 2026-11-02,Ligue 1,2026,Lorient,Brest,0,2,api_ninjas,lorient,brest
 2026-11-02,La Liga,2026,Deportivo,Osasuna,2,1,api_ninjas,deportivo,osasuna
+2026-11-02,Serie A,2026,Atalanta,Parma,0,3,api_ninjas,atalanta,parma
 2026-11-03,Champions League,2026,Manchester United,AS Roma,3,2,api_ninjas,manchesterunited,asroma
 2026-11-03,Champions League,2026,LASK Linz,Slovan Bratislava,4,0,api_ninjas,lasklinz,slovanbratislava
 2026-11-03,Champions League,2026,Atlético Madrid,Bayern Munich,0,2,api_ninjas,atleticomadrid,bayernmunich
@@ -6119,114 +6119,123 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2026-12-04,Bundesliga,2026,Bayern Munich,SC Paderborn 07,1,0,api_ninjas,bayernmunich,scpaderborn07
 2026-12-04,La Liga,2026,Alavés,Espanyol,2,2,api_ninjas,alaves,espanyol
 2026-12-04,Serie A,2026,Bologna,AS Roma,1,0,api_ninjas,bologna,asroma
-2026-12-05,Ligue 1,2026,Lille,AJ Auxerre,1,1,api_ninjas,lille,ajauxerre
+2026-12-05,Ligue 1,2026,AS Monaco,Angers,2,1,api_ninjas,asmonaco,angers
 2026-12-05,Bundesliga,2026,FC Augsburg,FC Cologne,2,0,api_ninjas,fcaugsburg,fccologne
+2026-12-05,Premier League,2026,Nottingham Forest,Brighton & Hove Albion,0,0,api_ninjas,nottinghamforest,brightonhovealbion
+2026-12-05,Premier League,2026,Brentford,Manchester City,1,1,api_ninjas,brentford,manchestercity
+2026-12-05,Bundesliga,2026,1. FC Union Berlin,Hamburg SV,1,2,api_ninjas,1fcunionberlin,hamburgsv
+2026-12-05,Serie A,2026,Frosinone,Internazionale,4,4,api_ninjas,frosinone,internazionale
+2026-12-05,Serie A,2026,Monza,Como,2,0,api_ninjas,monza,como
+2026-12-05,La Liga,2026,Racing Santander,Deportivo,1,2,api_ninjas,racingsantander,deportivo
+2026-12-05,La Liga,2026,Rayo Vallecano,Levante,2,1,api_ninjas,rayovallecano,levante
+2026-12-05,Premier League,2026,Manchester United,Coventry City,3,1,api_ninjas,manchesterunited,coventrycity
+2026-12-05,La Liga,2026,Villarreal,Real Sociedad,3,1,api_ninjas,villarreal,realsociedad
+2026-12-05,Bundesliga,2026,Eintracht Frankfurt,Werder Bremen,2,1,api_ninjas,eintrachtfrankfurt,werderbremen
+2026-12-05,Bundesliga,2026,SC Freiburg,TSG Hoffenheim,1,1,api_ninjas,scfreiburg,tsghoffenheim
+2026-12-05,Bundesliga,2026,RB Leipzig,Mainz,1,3,api_ninjas,rbleipzig,mainz
 2026-12-05,Ligue 1,2026,Paris FC,Le Mans,0,0,api_ninjas,parisfc,lemans
 2026-12-05,Ligue 1,2026,Strasbourg,Lorient,0,2,api_ninjas,strasbourg,lorient
 2026-12-05,Ligue 1,2026,Lens,Le Havre AC,0,1,api_ninjas,lens,lehavreac
-2026-12-05,Ligue 1,2026,AS Monaco,Angers,2,1,api_ninjas,asmonaco,angers
+2026-12-05,Ligue 1,2026,Lille,AJ Auxerre,1,1,api_ninjas,lille,ajauxerre
+2026-12-05,La Liga,2026,Barcelona,Celta Vigo,4,1,api_ninjas,barcelona,celtavigo
+2026-12-05,Premier League,2026,Leeds United,Ipswich Town,2,1,api_ninjas,leedsunited,ipswichtown
 2026-12-05,Bundesliga,2026,Bayer Leverkusen,Borussia Mönchengladbach,3,1,api_ninjas,bayerleverkusen,borussiamonchengladbach
-2026-12-05,Bundesliga,2026,1. FC Union Berlin,Hamburg SV,1,2,api_ninjas,1fcunionberlin,hamburgsv
-2026-12-05,Bundesliga,2026,RB Leipzig,Mainz,1,3,api_ninjas,rbleipzig,mainz
-2026-12-05,Bundesliga,2026,SC Freiburg,TSG Hoffenheim,1,1,api_ninjas,scfreiburg,tsghoffenheim
-2026-12-05,Bundesliga,2026,Eintracht Frankfurt,Werder Bremen,2,1,api_ninjas,eintrachtfrankfurt,werderbremen
-2026-12-05,Premier League,2026,Brentford,Manchester City,1,1,api_ninjas,brentford,manchestercity
-2026-12-05,Premier League,2026,Nottingham Forest,Brighton & Hove Albion,0,0,api_ninjas,nottinghamforest,brightonhovealbion
-2026-12-05,Premier League,2026,Manchester United,Coventry City,3,1,api_ninjas,manchesterunited,coventrycity
-2026-12-05,Premier League,2026,AFC Bournemouth,Hull City,0,2,api_ninjas,afcbournemouth,hullcity
 2026-12-05,Premier League,2026,Aston Villa,Crystal Palace,3,3,api_ninjas,astonvilla,crystalpalace
 2026-12-05,Premier League,2026,Chelsea,Liverpool,3,0,api_ninjas,chelsea,liverpool
-2026-12-05,Premier League,2026,Leeds United,Ipswich Town,2,1,api_ninjas,leedsunited,ipswichtown
-2026-12-05,Serie A,2026,Frosinone,Internazionale,4,4,api_ninjas,frosinone,internazionale
-2026-12-05,La Liga,2026,Barcelona,Celta Vigo,4,1,api_ninjas,barcelona,celtavigo
 2026-12-05,Serie A,2026,Napoli,Lecce,0,1,api_ninjas,napoli,lecce
-2026-12-05,La Liga,2026,Villarreal,Real Sociedad,3,1,api_ninjas,villarreal,realsociedad
-2026-12-05,La Liga,2026,Rayo Vallecano,Levante,2,1,api_ninjas,rayovallecano,levante
-2026-12-05,La Liga,2026,Racing Santander,Deportivo,1,2,api_ninjas,racingsantander,deportivo
-2026-12-05,Serie A,2026,Monza,Como,2,0,api_ninjas,monza,como
+2026-12-05,Premier League,2026,AFC Bournemouth,Hull City,0,2,api_ninjas,afcbournemouth,hullcity
+2026-12-06,Serie A,2026,AC Milan,Parma,1,0,api_ninjas,acmilan,parma
+2026-12-06,Serie A,2026,Juventus,Udinese,4,0,api_ninjas,juventus,udinese
 2026-12-06,Ligue 1,2026,Troyes,Lyon,1,2,api_ninjas,troyes,lyon
-2026-12-06,La Liga,2026,Getafe,Valencia,0,3,api_ninjas,getafe,valencia
-2026-12-06,La Liga,2026,Athletic Club,Real Madrid,1,1,api_ninjas,athleticclub,realmadrid
-2026-12-06,La Liga,2026,Osasuna,Elche,2,0,api_ninjas,osasuna,elche
-2026-12-06,La Liga,2026,Atlético Madrid,Real Betis,5,6,api_ninjas,atleticomadrid,realbetis
+2026-12-06,Ligue 1,2026,Stade Rennais,Brest,4,3,api_ninjas,staderennais,brest
 2026-12-06,Ligue 1,2026,Marseille,Nice,1,0,api_ninjas,marseille,nice
+2026-12-06,Serie A,2026,Lazio,Atalanta,2,2,api_ninjas,lazio,atalanta
+2026-12-06,Serie A,2026,Genoa,Torino,2,2,api_ninjas,genoa,torino
 2026-12-06,Bundesliga,2026,Schalke 04,Borussia Dortmund,0,1,api_ninjas,schalke04,borussiadortmund
 2026-12-06,Bundesliga,2026,SV Elversberg,VfB Stuttgart,5,2,api_ninjas,svelversberg,vfbstuttgart
-2026-12-06,Premier League,2026,Tottenham Hotspur,Arsenal,1,1,api_ninjas,tottenhamhotspur,arsenal
-2026-12-06,Premier League,2026,Newcastle United,Sunderland,0,1,api_ninjas,newcastleunited,sunderland
+2026-12-06,La Liga,2026,Getafe,Valencia,0,3,api_ninjas,getafe,valencia
+2026-12-06,La Liga,2026,Atlético Madrid,Real Betis,5,6,api_ninjas,atleticomadrid,realbetis
+2026-12-06,La Liga,2026,Osasuna,Elche,2,0,api_ninjas,osasuna,elche
 2026-12-06,Premier League,2026,Everton,Fulham,2,2,api_ninjas,everton,fulham
-2026-12-06,Serie A,2026,Genoa,Torino,2,2,api_ninjas,genoa,torino
-2026-12-06,Serie A,2026,Lazio,Atalanta,2,2,api_ninjas,lazio,atalanta
-2026-12-06,Ligue 1,2026,Stade Rennais,Brest,4,3,api_ninjas,staderennais,brest
-2026-12-06,Serie A,2026,Juventus,Udinese,4,0,api_ninjas,juventus,udinese
-2026-12-06,Serie A,2026,AC Milan,Parma,1,0,api_ninjas,acmilan,parma
-2026-12-07,Serie A,2026,Fiorentina,Cagliari,3,1,api_ninjas,fiorentina,cagliari
-2026-12-07,Serie A,2026,Venezia,Sassuolo,2,1,api_ninjas,venezia,sassuolo
+2026-12-06,Premier League,2026,Newcastle United,Sunderland,0,1,api_ninjas,newcastleunited,sunderland
+2026-12-06,La Liga,2026,Athletic Club,Real Madrid,1,1,api_ninjas,athleticclub,realmadrid
+2026-12-06,Premier League,2026,Tottenham Hotspur,Arsenal,1,1,api_ninjas,tottenhamhotspur,arsenal
 2026-12-07,La Liga,2026,Sevilla,Málaga,6,1,api_ninjas,sevilla,malaga
-2026-12-08,Champions League,2026,AS Roma,Sporting CP,0,0,api_ninjas,asroma,sportingcp
-2026-12-08,Champions League,2026,Viking FK,Feyenoord Rotterdam,3,2,api_ninjas,vikingfk,feyenoordrotterdam
-2026-12-08,Champions League,2026,Villarreal,Sabah FK,4,2,api_ninjas,villarreal,sabahfk
-2026-12-08,Champions League,2026,Napoli,Club Brugge,2,1,api_ninjas,napoli,clubbrugge
-2026-12-08,Champions League,2026,AEK Athens,Galatasaray,3,3,api_ninjas,aekathens,galatasaray
-2026-12-08,Champions League,2026,Barcelona,Manchester City,2,1,api_ninjas,barcelona,manchestercity
-2026-12-08,Champions League,2026,Aston Villa,Paris Saint-Germain,1,1,api_ninjas,astonvilla,parissaintgermain
+2026-12-07,Serie A,2026,Venezia,Sassuolo,2,1,api_ninjas,venezia,sassuolo
+2026-12-07,Serie A,2026,Fiorentina,Cagliari,3,1,api_ninjas,fiorentina,cagliari
 2026-12-08,Champions League,2026,Manchester United,RB Leipzig,1,1,api_ninjas,manchesterunited,rbleipzig
+2026-12-08,Champions League,2026,Aston Villa,Paris Saint-Germain,1,1,api_ninjas,astonvilla,parissaintgermain
+2026-12-08,Champions League,2026,Barcelona,Manchester City,2,1,api_ninjas,barcelona,manchestercity
+2026-12-08,Champions League,2026,AEK Athens,Galatasaray,3,3,api_ninjas,aekathens,galatasaray
+2026-12-08,Champions League,2026,Napoli,Club Brugge,2,1,api_ninjas,napoli,clubbrugge
 2026-12-08,Champions League,2026,Bayern Munich,Slavia Prague,3,5,api_ninjas,bayernmunich,slaviaprague
-2026-12-09,Champions League,2026,Arsenal,Real Madrid,2,4,api_ninjas,arsenal,realmadrid
-2026-12-09,Champions League,2026,Real Betis,Como,0,0,api_ninjas,realbetis,como
-2026-12-09,Champions League,2026,Slovan Bratislava,Shakhtar Donetsk,0,3,api_ninjas,slovanbratislava,shakhtardonetsk
+2026-12-08,Champions League,2026,Villarreal,Sabah FK,4,2,api_ninjas,villarreal,sabahfk
+2026-12-08,Champions League,2026,Viking FK,Feyenoord Rotterdam,3,2,api_ninjas,vikingfk,feyenoordrotterdam
+2026-12-08,Champions League,2026,AS Roma,Sporting CP,0,0,api_ninjas,asroma,sportingcp
 2026-12-09,La Liga,2026,Rayo Vallecano,Athletic Club,0,5,api_ninjas,rayovallecano,athleticclub
-2026-12-09,Champions League,2026,PSV Eindhoven,Atlético Madrid,1,1,api_ninjas,psveindhoven,atleticomadrid
-2026-12-09,Champions League,2026,Lens,Bodo/Glimt,4,0,api_ninjas,lens,bodoglimt
+2026-12-09,Champions League,2026,Arsenal,Real Madrid,2,4,api_ninjas,arsenal,realmadrid
 2026-12-09,Champions League,2026,VfB Stuttgart,Lille,0,1,api_ninjas,vfbstuttgart,lille
-2026-12-09,Champions League,2026,LASK Linz,Fenerbahce,2,2,api_ninjas,lasklinz,fenerbahce
+2026-12-09,Champions League,2026,Real Betis,Como,0,0,api_ninjas,realbetis,como
 2026-12-09,Champions League,2026,Borussia Dortmund,Internazionale,2,1,api_ninjas,borussiadortmund,internazionale
+2026-12-09,Champions League,2026,LASK Linz,Fenerbahce,2,2,api_ninjas,lasklinz,fenerbahce
 2026-12-09,Champions League,2026,Liverpool,FC Porto,1,2,api_ninjas,liverpool,fcporto
-2026-12-10,Conference League,2026,Getafe,Inter D'Escaldes,4,1,api_ninjas,getafe,interdescaldes
+2026-12-09,Champions League,2026,Lens,Bodo/Glimt,4,0,api_ninjas,lens,bodoglimt
+2026-12-09,Champions League,2026,Slovan Bratislava,Shakhtar Donetsk,0,3,api_ninjas,slovanbratislava,shakhtardonetsk
+2026-12-09,Champions League,2026,PSV Eindhoven,Atlético Madrid,1,1,api_ninjas,psveindhoven,atleticomadrid
+2026-12-10,Conference League,2026,AGF,FC Twente,1,0,api_ninjas,agf,fctwente
+2026-12-10,Conference League,2026,Brighton & Hove Albion,AS Monaco,2,2,api_ninjas,brightonhovealbion,asmonaco
+2026-12-10,Conference League,2026,Mjällby AIF,Pafos,0,1,api_ninjas,mjallbyaif,pafos
+2026-12-10,Conference League,2026,Kairat Almaty,CSU Craiova,0,3,api_ninjas,kairatalmaty,csucraiova
+2026-12-10,Conference League,2026,Egnatia,Kauno Zalgiris,3,1,api_ninjas,egnatia,kaunozalgiris
 2026-12-10,Europa League,2026,Marseille,Celta Vigo,1,1,api_ninjas,marseille,celtavigo
-2026-12-10,Europa League,2026,Omonia Nicosia,Celtic,2,3,api_ninjas,omonianicosia,celtic
 2026-12-10,Europa League,2026,Jagiellonia Bialystok,Crystal Palace,2,2,api_ninjas,jagielloniabialystok,crystalpalace
+2026-12-10,Conference League,2026,FC Thun,KAA Gent,2,3,api_ninjas,fcthun,kaagent
 2026-12-10,Europa League,2026,Stade Rennais,Dinamo Zagreb,2,1,api_ninjas,staderennais,dinamozagreb
 2026-12-10,Europa League,2026,Hapoel Be'er,Juventus,1,5,api_ninjas,hapoelbeer,juventus
 2026-12-10,Europa League,2026,Ararat-Armenia,NEC Nijmegen,2,3,api_ninjas,araratarmenia,necnijmegen
-2026-12-10,Conference League,2026,KuPS Kuopio,CSKA Sofia,0,1,api_ninjas,kupskuopio,cskasofia
-2026-12-10,Europa League,2026,Anderlecht,TSG Hoffenheim,1,4,api_ninjas,anderlecht,tsghoffenheim
-2026-12-10,Europa League,2026,Bayer Leverkusen,Besiktas,4,0,api_ninjas,bayerleverkusen,besiktas
-2026-12-10,Europa League,2026,Lech Poznan,Ferencvaros,2,1,api_ninjas,lechpoznan,ferencvaros
-2026-12-10,Europa League,2026,Levski Sofia,Lillestrom,3,3,api_ninjas,levskisofia,lillestrom
-2026-12-10,Europa League,2026,Benfica,OFI Crete,6,1,api_ninjas,benfica,oficrete
-2026-12-10,Europa League,2026,AFC Bournemouth,Viktoria Plzen,2,3,api_ninjas,afcbournemouth,viktoriaplzen
-2026-12-10,Europa League,2026,RB Salzburg,Sparta Prague,1,0,api_ninjas,rbsalzburg,spartaprague
-2026-12-10,Europa League,2026,AC Milan,Sunderland,3,0,api_ninjas,acmilan,sunderland
-2026-12-10,Europa League,2026,AZ Alkmaar,SK Sturm Graz,1,0,api_ninjas,azalkmaar,sksturmgraz
 2026-12-10,Europa League,2026,NK Celje,Olympiacos,1,1,api_ninjas,nkcelje,olympiacos
-2026-12-10,Europa League,2026,Lyon,Union St.-Gilloise,2,2,api_ninjas,lyon,unionstgilloise
-2026-12-10,Conference League,2026,Heart of Midlothian,Borac Banja Luka,1,0,api_ninjas,heartofmidlothian,boracbanjaluka
+2026-12-10,Europa League,2026,AZ Alkmaar,SK Sturm Graz,1,0,api_ninjas,azalkmaar,sksturmgraz
+2026-12-10,Europa League,2026,Anderlecht,TSG Hoffenheim,1,4,api_ninjas,anderlecht,tsghoffenheim
+2026-12-10,Europa League,2026,Omonia Nicosia,Celtic,2,3,api_ninjas,omonianicosia,celtic
+2026-12-10,Conference League,2026,Hajduk Split,FC Nordsjælland,0,4,api_ninjas,hajduksplit,fcnordsjlland
+2026-12-10,Conference League,2026,Sint-Truidense,Ajax Amsterdam,2,0,api_ninjas,sinttruidense,ajaxamsterdam
+2026-12-10,Europa League,2026,Bayer Leverkusen,Besiktas,4,0,api_ninjas,bayerleverkusen,besiktas
+2026-12-10,Conference League,2026,Riga FC,Atalanta,1,6,api_ninjas,rigafc,atalanta
+2026-12-10,Conference League,2026,KuPS Kuopio,CSKA Sofia,0,1,api_ninjas,kupskuopio,cskasofia
+2026-12-10,Conference League,2026,Getafe,Inter D'Escaldes,4,1,api_ninjas,getafe,interdescaldes
+2026-12-10,Conference League,2026,Trabzonspor,Jablonec,2,0,api_ninjas,trabzonspor,jablonec
 2026-12-10,Conference League,2026,F.C. København,FC Lugano,1,1,api_ninjas,fckbenhavn,fclugano
+2026-12-10,Europa League,2026,Lyon,Union St.-Gilloise,2,2,api_ninjas,lyon,unionstgilloise
+2026-12-10,Europa League,2026,Real Sociedad,Torreense,3,2,api_ninjas,realsociedad,torreense
+2026-12-10,Conference League,2026,Heart of Midlothian,Borac Banja Luka,1,0,api_ninjas,heartofmidlothian,boracbanjaluka
+2026-12-10,Europa League,2026,AC Milan,Sunderland,3,0,api_ninjas,acmilan,sunderland
+2026-12-10,Europa League,2026,AFC Bournemouth,Viktoria Plzen,2,3,api_ninjas,afcbournemouth,viktoriaplzen
+2026-12-10,Europa League,2026,Benfica,OFI Crete,6,1,api_ninjas,benfica,oficrete
+2026-12-10,Europa League,2026,Levski Sofia,Lillestrom,3,3,api_ninjas,levskisofia,lillestrom
 2026-12-10,Conference League,2026,Lincoln Red Imps,FC Midtjylland,0,4,api_ninjas,lincolnredimps,fcmidtjylland
 2026-12-10,Conference League,2026,SC Freiburg,Panathinaikos,2,1,api_ninjas,scfreiburg,panathinaikos
-2026-12-10,Conference League,2026,Sint-Truidense,Ajax Amsterdam,2,0,api_ninjas,sinttruidense,ajaxamsterdam
 2026-12-10,Conference League,2026,Iberia 1999,Red Star Belgrade,0,1,api_ninjas,iberia1999,redstarbelgrade
 2026-12-10,Conference League,2026,SK Brann,Braga,1,0,api_ninjas,skbrann,braga
-2026-12-10,Conference League,2026,Trabzonspor,Jablonec,2,0,api_ninjas,trabzonspor,jablonec
-2026-12-10,Europa League,2026,Real Sociedad,Torreense,3,2,api_ninjas,realsociedad,torreense
-2026-12-10,Conference League,2026,Hajduk Split,FC Nordsjælland,0,4,api_ninjas,hajduksplit,fcnordsjlland
-2026-12-10,Conference League,2026,AGF,FC Twente,1,0,api_ninjas,agf,fctwente
-2026-12-10,Conference League,2026,Mjällby AIF,Pafos,0,1,api_ninjas,mjallbyaif,pafos
-2026-12-10,Conference League,2026,Brighton & Hove Albion,AS Monaco,2,2,api_ninjas,brightonhovealbion,asmonaco
-2026-12-10,Conference League,2026,Kairat Almaty,CSU Craiova,0,3,api_ninjas,kairatalmaty,csucraiova
-2026-12-10,Conference League,2026,Riga FC,Atalanta,1,6,api_ninjas,rigafc,atalanta
-2026-12-10,Conference League,2026,FC Thun,KAA Gent,2,3,api_ninjas,fcthun,kaagent
-2026-12-10,Conference League,2026,Egnatia,Kauno Zalgiris,3,1,api_ninjas,egnatia,kaunozalgiris
-2026-12-11,Bundesliga,2026,Hamburg SV,Schalke 04,1,3,api_ninjas,hamburgsv,schalke04
+2026-12-10,Europa League,2026,RB Salzburg,Sparta Prague,1,0,api_ninjas,rbsalzburg,spartaprague
+2026-12-10,Europa League,2026,Lech Poznan,Ferencvaros,2,1,api_ninjas,lechpoznan,ferencvaros
 2026-12-11,Ligue 1,2026,AJ Auxerre,Toulouse,1,1,api_ninjas,ajauxerre,toulouse
+2026-12-11,Bundesliga,2026,Hamburg SV,Schalke 04,1,3,api_ninjas,hamburgsv,schalke04
 2026-12-11,La Liga,2026,Elche,Sevilla,0,0,api_ninjas,elche,sevilla
 2026-12-11,Serie A,2026,Udinese,Frosinone,2,3,api_ninjas,udinese,frosinone
+2026-12-12,La Liga,2026,Levante,Alavés,3,3,api_ninjas,levante,alaves
+2026-12-12,La Liga,2026,Villarreal,Rayo Vallecano,2,0,api_ninjas,villarreal,rayovallecano
+2026-12-12,La Liga,2026,Málaga,Barcelona,0,6,api_ninjas,malaga,barcelona
+2026-12-12,La Liga,2026,Real Betis,Racing Santander,1,1,api_ninjas,realbetis,racingsantander
+2026-12-12,Bundesliga,2026,Borussia Mönchengladbach,Eintracht Frankfurt,2,2,api_ninjas,borussiamonchengladbach,eintrachtfrankfurt
+2026-12-12,Bundesliga,2026,FC Cologne,RB Leipzig,4,1,api_ninjas,fccologne,rbleipzig
+2026-12-12,Bundesliga,2026,VfB Stuttgart,1. FC Union Berlin,2,1,api_ninjas,vfbstuttgart,1fcunionberlin
+2026-12-12,Bundesliga,2026,Borussia Dortmund,FC Augsburg,4,2,api_ninjas,borussiadortmund,fcaugsburg
+2026-12-12,Bundesliga,2026,SC Paderborn 07,SV Elversberg,1,4,api_ninjas,scpaderborn07,svelversberg
 2026-12-12,Serie A,2026,Como,Bologna,2,1,api_ninjas,como,bologna
 2026-12-12,Serie A,2026,Lecce,Sassuolo,0,1,api_ninjas,lecce,sassuolo
 2026-12-12,Serie A,2026,Cagliari,Venezia,0,0,api_ninjas,cagliari,venezia
 2026-12-12,Ligue 1,2026,Paris Saint-Germain,Paris FC,2,0,api_ninjas,parissaintgermain,parisfc
-2026-12-12,La Liga,2026,Villarreal,Rayo Vallecano,2,0,api_ninjas,villarreal,rayovallecano
+2026-12-12,Ligue 1,2026,Le Havre AC,Le Mans,2,0,api_ninjas,lehavreac,lemans
 2026-12-12,Ligue 1,2026,Nice,Lens,1,2,api_ninjas,nice,lens
 2026-12-12,Ligue 1,2026,Angers,Strasbourg,1,0,api_ninjas,angers,strasbourg
 2026-12-12,Ligue 1,2026,Brest,Troyes,0,1,api_ninjas,brest,troyes
@@ -6234,102 +6243,95 @@ date,league,season,home_team,away_team,home_score,away_score,source,home_id,away
 2026-12-12,Premier League,2026,Ipswich Town,Newcastle United,0,3,api_ninjas,ipswichtown,newcastleunited
 2026-12-12,Premier League,2026,Liverpool,Leeds United,0,0,api_ninjas,liverpool,leedsunited
 2026-12-12,Premier League,2026,Fulham,Brentford,0,2,api_ninjas,fulham,brentford
-2026-12-12,Bundesliga,2026,SC Paderborn 07,SV Elversberg,1,4,api_ninjas,scpaderborn07,svelversberg
-2026-12-12,Bundesliga,2026,Borussia Dortmund,FC Augsburg,4,2,api_ninjas,borussiadortmund,fcaugsburg
-2026-12-12,Bundesliga,2026,VfB Stuttgart,1. FC Union Berlin,2,1,api_ninjas,vfbstuttgart,1fcunionberlin
-2026-12-12,Bundesliga,2026,FC Cologne,RB Leipzig,4,1,api_ninjas,fccologne,rbleipzig
-2026-12-12,Bundesliga,2026,Borussia Mönchengladbach,Eintracht Frankfurt,2,2,api_ninjas,borussiamonchengladbach,eintrachtfrankfurt
-2026-12-12,La Liga,2026,Real Betis,Racing Santander,1,1,api_ninjas,realbetis,racingsantander
-2026-12-12,La Liga,2026,Málaga,Barcelona,0,6,api_ninjas,malaga,barcelona
-2026-12-12,Ligue 1,2026,Le Havre AC,Le Mans,2,0,api_ninjas,lehavreac,lemans
-2026-12-12,La Liga,2026,Levante,Alavés,3,3,api_ninjas,levante,alaves
-2026-12-13,Bundesliga,2026,Mainz,SC Freiburg,1,4,api_ninjas,mainz,scfreiburg
-2026-12-13,Bundesliga,2026,TSG Hoffenheim,Bayern Munich,3,1,api_ninjas,tsghoffenheim,bayernmunich
-2026-12-13,Bundesliga,2026,Werder Bremen,Bayer Leverkusen,0,3,api_ninjas,werderbremen,bayerleverkusen
+2026-12-13,Ligue 1,2026,Stade Rennais,AS Monaco,4,2,api_ninjas,staderennais,asmonaco
+2026-12-13,La Liga,2026,Atlético Madrid,Valencia,2,2,api_ninjas,atleticomadrid,valencia
 2026-12-13,La Liga,2026,Real Madrid,Osasuna,5,0,api_ninjas,realmadrid,osasuna
 2026-12-13,La Liga,2026,Real Sociedad,Getafe,2,0,api_ninjas,realsociedad,getafe
+2026-12-13,Ligue 1,2026,Lyon,Marseille,1,2,api_ninjas,lyon,marseille
+2026-12-13,Ligue 1,2026,Lorient,Lille,2,0,api_ninjas,lorient,lille
+2026-12-13,Bundesliga,2026,Mainz,SC Freiburg,1,4,api_ninjas,mainz,scfreiburg
+2026-12-13,Bundesliga,2026,TSG Hoffenheim,Bayern Munich,3,1,api_ninjas,tsghoffenheim,bayernmunich
 2026-12-13,La Liga,2026,Deportivo,Athletic Club,1,1,api_ninjas,deportivo,athleticclub
-2026-12-13,La Liga,2026,Atlético Madrid,Valencia,2,2,api_ninjas,atleticomadrid,valencia
+2026-12-13,Bundesliga,2026,Werder Bremen,Bayer Leverkusen,0,3,api_ninjas,werderbremen,bayerleverkusen
+2026-12-13,Premier League,2026,Crystal Palace,Manchester United,2,1,api_ninjas,crystalpalace,manchesterunited
+2026-12-13,Premier League,2026,Sunderland,Nottingham Forest,2,2,api_ninjas,sunderland,nottinghamforest
+2026-12-13,Premier League,2026,Brighton & Hove Albion,Everton,2,1,api_ninjas,brightonhovealbion,everton
+2026-12-13,Premier League,2026,Arsenal,AFC Bournemouth,4,1,api_ninjas,arsenal,afcbournemouth
 2026-12-13,Serie A,2026,Lazio,AS Roma,2,1,api_ninjas,lazio,asroma
 2026-12-13,Serie A,2026,Internazionale,Torino,3,3,api_ninjas,internazionale,torino
-2026-12-13,Premier League,2026,Arsenal,AFC Bournemouth,4,1,api_ninjas,arsenal,afcbournemouth
-2026-12-13,Premier League,2026,Brighton & Hove Albion,Everton,2,1,api_ninjas,brightonhovealbion,everton
-2026-12-13,Premier League,2026,Sunderland,Nottingham Forest,2,2,api_ninjas,sunderland,nottinghamforest
-2026-12-13,Premier League,2026,Coventry City,Aston Villa,0,6,api_ninjas,coventrycity,astonvilla
-2026-12-13,Ligue 1,2026,Lyon,Marseille,1,2,api_ninjas,lyon,marseille
-2026-12-13,Premier League,2026,Crystal Palace,Manchester United,2,1,api_ninjas,crystalpalace,manchesterunited
-2026-12-13,Ligue 1,2026,Lorient,Lille,2,0,api_ninjas,lorient,lille
-2026-12-13,Serie A,2026,Napoli,AC Milan,1,1,api_ninjas,napoli,acmilan
 2026-12-13,Serie A,2026,Parma,Fiorentina,1,0,api_ninjas,parma,fiorentina
-2026-12-13,Ligue 1,2026,Stade Rennais,AS Monaco,4,2,api_ninjas,staderennais,asmonaco
-2026-12-14,La Liga,2026,Espanyol,Celta Vigo,1,1,api_ninjas,espanyol,celtavigo
-2026-12-14,Serie A,2026,Juventus,Monza,1,2,api_ninjas,juventus,monza
-2026-12-14,Serie A,2026,Atalanta,Genoa,3,0,api_ninjas,atalanta,genoa
+2026-12-13,Serie A,2026,Napoli,AC Milan,1,1,api_ninjas,napoli,acmilan
+2026-12-13,Premier League,2026,Coventry City,Aston Villa,0,6,api_ninjas,coventrycity,astonvilla
 2026-12-14,Premier League,2026,Hull City,Tottenham Hotspur,2,0,api_ninjas,hullcity,tottenhamhotspur
-2026-12-17,Conference League,2026,Panathinaikos,Brighton & Hove Albion,1,1,api_ninjas,panathinaikos,brightonhovealbion
-2026-12-17,Conference League,2026,Inter D'Escaldes,AGF,0,0,api_ninjas,interdescaldes,agf
-2026-12-17,Conference League,2026,Braga,Egnatia,4,2,api_ninjas,braga,egnatia
-2026-12-17,Conference League,2026,Jablonec,Iberia 1999,1,0,api_ninjas,jablonec,iberia1999
+2026-12-14,Serie A,2026,Atalanta,Genoa,3,0,api_ninjas,atalanta,genoa
+2026-12-14,Serie A,2026,Juventus,Monza,1,2,api_ninjas,juventus,monza
+2026-12-14,La Liga,2026,Espanyol,Celta Vigo,1,1,api_ninjas,espanyol,celtavigo
 2026-12-17,Conference League,2026,FC Midtjylland,Hajduk Split,0,0,api_ninjas,fcmidtjylland,hajduksplit
-2026-12-17,Conference League,2026,Pafos,Heart of Midlothian,0,2,api_ninjas,pafos,heartofmidlothian
-2026-12-17,Conference League,2026,FC Twente,Kairat Almaty,1,0,api_ninjas,fctwente,kairatalmaty
+2026-12-17,Conference League,2026,Ajax Amsterdam,Getafe,1,2,api_ninjas,ajaxamsterdam,getafe
 2026-12-17,Conference League,2026,CSU Craiova,F.C. København,0,3,api_ninjas,csucraiova,fckbenhavn
 2026-12-17,Conference League,2026,FC Nordsjælland,KuPS Kuopio,5,1,api_ninjas,fcnordsjlland,kupskuopio
 2026-12-17,Conference League,2026,AS Monaco,Lincoln Red Imps,6,0,api_ninjas,asmonaco,lincolnredimps
-2026-12-17,Conference League,2026,Atalanta,Mjällby AIF,4,0,api_ninjas,atalanta,mjallbyaif
-2026-12-17,Conference League,2026,Borac Banja Luka,Riga FC,0,6,api_ninjas,boracbanjaluka,rigafc
-2026-12-17,Conference League,2026,Kauno Zalgiris,SC Freiburg,0,3,api_ninjas,kaunozalgiris,scfreiburg
-2026-12-17,Conference League,2026,KAA Gent,SK Brann,2,0,api_ninjas,kaagent,skbrann
+2026-12-17,Conference League,2026,Braga,Egnatia,4,2,api_ninjas,braga,egnatia
+2026-12-17,Conference League,2026,Panathinaikos,Brighton & Hove Albion,1,1,api_ninjas,panathinaikos,brightonhovealbion
+2026-12-17,Conference League,2026,Inter D'Escaldes,AGF,0,0,api_ninjas,interdescaldes,agf
+2026-12-17,Conference League,2026,Pafos,Heart of Midlothian,0,2,api_ninjas,pafos,heartofmidlothian
+2026-12-17,Conference League,2026,Jablonec,Iberia 1999,1,0,api_ninjas,jablonec,iberia1999
+2026-12-17,Conference League,2026,FC Twente,Kairat Almaty,1,0,api_ninjas,fctwente,kairatalmaty
 2026-12-17,Conference League,2026,FC Lugano,Sint-Truidense,2,0,api_ninjas,fclugano,sinttruidense
-2026-12-17,Conference League,2026,Ajax Amsterdam,Getafe,1,2,api_ninjas,ajaxamsterdam,getafe
-2026-12-17,Conference League,2026,CSKA Sofia,FC Thun,4,1,api_ninjas,cskasofia,fcthun
 2026-12-17,Conference League,2026,Red Star Belgrade,Trabzonspor,2,1,api_ninjas,redstarbelgrade,trabzonspor
-2026-12-18,Bundesliga,2026,Bayern Munich,Werder Bremen,2,0,api_ninjas,bayernmunich,werderbremen
+2026-12-17,Conference League,2026,CSKA Sofia,FC Thun,4,1,api_ninjas,cskasofia,fcthun
+2026-12-17,Conference League,2026,Atalanta,Mjällby AIF,4,0,api_ninjas,atalanta,mjallbyaif
+2026-12-17,Conference League,2026,KAA Gent,SK Brann,2,0,api_ninjas,kaagent,skbrann
+2026-12-17,Conference League,2026,Kauno Zalgiris,SC Freiburg,0,3,api_ninjas,kaunozalgiris,scfreiburg
+2026-12-17,Conference League,2026,Borac Banja Luka,Riga FC,0,6,api_ninjas,boracbanjaluka,rigafc
 2026-12-18,Serie A,2026,Frosinone,Lazio,2,6,api_ninjas,frosinone,lazio
+2026-12-18,Bundesliga,2026,Bayern Munich,Werder Bremen,2,0,api_ninjas,bayernmunich,werderbremen
 2026-12-18,Serie A,2026,Lecce,Internazionale,1,5,api_ninjas,lecce,internazionale
-2026-12-19,Bundesliga,2026,SV Elversberg,Hamburg SV,1,1,api_ninjas,svelversberg,hamburgsv
+2026-12-19,La Liga,2026,Osasuna,Villarreal,1,3,api_ninjas,osasuna,villarreal
+2026-12-19,La Liga,2026,Valencia,Espanyol,0,2,api_ninjas,valencia,espanyol
+2026-12-19,La Liga,2026,Sevilla,Racing Santander,4,0,api_ninjas,sevilla,racingsantander
 2026-12-19,Bundesliga,2026,Bayer Leverkusen,Eintracht Frankfurt,4,1,api_ninjas,bayerleverkusen,eintrachtfrankfurt
 2026-12-19,Serie A,2026,AS Roma,Juventus,0,3,api_ninjas,asroma,juventus
-2026-12-19,Bundesliga,2026,RB Leipzig,Borussia Dortmund,2,0,api_ninjas,rbleipzig,borussiadortmund
-2026-12-19,Premier League,2026,Brentford,Newcastle United,1,4,api_ninjas,brentford,newcastleunited
+2026-12-19,Serie A,2026,AC Milan,Como,1,1,api_ninjas,acmilan,como
+2026-12-19,Serie A,2026,Sassuolo,Parma,4,1,api_ninjas,sassuolo,parma
+2026-12-19,La Liga,2026,Barcelona,Real Sociedad,3,0,api_ninjas,barcelona,realsociedad
+2026-12-19,Bundesliga,2026,FC Augsburg,SC Paderborn 07,3,2,api_ninjas,fcaugsburg,scpaderborn07
+2026-12-19,Bundesliga,2026,Mainz,FC Cologne,2,2,api_ninjas,mainz,fccologne
+2026-12-19,Bundesliga,2026,SV Elversberg,Hamburg SV,1,1,api_ninjas,svelversberg,hamburgsv
 2026-12-19,Premier League,2026,AFC Bournemouth,Coventry City,1,1,api_ninjas,afcbournemouth,coventrycity
 2026-12-19,Premier League,2026,Leeds United,Fulham,3,0,api_ninjas,leedsunited,fulham
 2026-12-19,Premier League,2026,Manchester City,Hull City,2,1,api_ninjas,manchestercity,hullcity
 2026-12-19,Premier League,2026,Liverpool,Tottenham Hotspur,2,1,api_ninjas,liverpool,tottenhamhotspur
-2026-12-19,Bundesliga,2026,Mainz,FC Cologne,2,2,api_ninjas,mainz,fccologne
-2026-12-19,Bundesliga,2026,FC Augsburg,SC Paderborn 07,3,2,api_ninjas,fcaugsburg,scpaderborn07
-2026-12-19,La Liga,2026,Barcelona,Real Sociedad,3,0,api_ninjas,barcelona,realsociedad
-2026-12-19,La Liga,2026,Osasuna,Villarreal,1,3,api_ninjas,osasuna,villarreal
-2026-12-19,La Liga,2026,Valencia,Espanyol,0,2,api_ninjas,valencia,espanyol
-2026-12-19,La Liga,2026,Sevilla,Racing Santander,4,0,api_ninjas,sevilla,racingsantander
-2026-12-19,Serie A,2026,AC Milan,Como,1,1,api_ninjas,acmilan,como
-2026-12-19,Serie A,2026,Sassuolo,Parma,4,1,api_ninjas,sassuolo,parma
-2026-12-20,Bundesliga,2026,Schalke 04,Borussia Mönchengladbach,2,1,api_ninjas,schalke04,borussiamonchengladbach
-2026-12-20,Bundesliga,2026,1. FC Union Berlin,TSG Hoffenheim,1,5,api_ninjas,1fcunionberlin,tsghoffenheim
-2026-12-20,Bundesliga,2026,SC Freiburg,VfB Stuttgart,2,1,api_ninjas,scfreiburg,vfbstuttgart
+2026-12-19,Bundesliga,2026,RB Leipzig,Borussia Dortmund,2,0,api_ninjas,rbleipzig,borussiadortmund
+2026-12-19,Premier League,2026,Brentford,Newcastle United,1,4,api_ninjas,brentford,newcastleunited
 2026-12-20,La Liga,2026,Alavés,Elche,2,0,api_ninjas,alaves,elche
-2026-12-20,La Liga,2026,Celta Vigo,Atlético Madrid,0,2,api_ninjas,celtavigo,atleticomadrid
-2026-12-20,La Liga,2026,Rayo Vallecano,Málaga,3,2,api_ninjas,rayovallecano,malaga
-2026-12-20,La Liga,2026,Getafe,Levante,1,0,api_ninjas,getafe,levante
-2026-12-20,La Liga,2026,Deportivo,Real Madrid,0,3,api_ninjas,deportivo,realmadrid
-2026-12-20,Serie A,2026,Genoa,Udinese,0,2,api_ninjas,genoa,udinese
+2026-12-20,Bundesliga,2026,SC Freiburg,VfB Stuttgart,2,1,api_ninjas,scfreiburg,vfbstuttgart
+2026-12-20,Bundesliga,2026,1. FC Union Berlin,TSG Hoffenheim,1,5,api_ninjas,1fcunionberlin,tsghoffenheim
+2026-12-20,Bundesliga,2026,Schalke 04,Borussia Mönchengladbach,2,1,api_ninjas,schalke04,borussiamonchengladbach
 2026-12-20,Serie A,2026,Fiorentina,Bologna,1,3,api_ninjas,fiorentina,bologna
-2026-12-20,Premier League,2026,Nottingham Forest,Everton,2,1,api_ninjas,nottinghamforest,everton
-2026-12-20,Premier League,2026,Sunderland,Crystal Palace,2,2,api_ninjas,sunderland,crystalpalace
-2026-12-20,Premier League,2026,Brighton & Hove Albion,Ipswich Town,4,0,api_ninjas,brightonhovealbion,ipswichtown
-2026-12-20,Premier League,2026,Arsenal,Manchester United,3,2,api_ninjas,arsenal,manchesterunited
-2026-12-20,Serie A,2026,Atalanta,Napoli,2,2,api_ninjas,atalanta,napoli
-2026-12-20,Serie A,2026,Venezia,Monza,1,2,api_ninjas,venezia,monza
 2026-12-20,Serie A,2026,Torino,Cagliari,1,0,api_ninjas,torino,cagliari
-2026-12-21,La Liga,2026,Athletic Club,Real Betis,2,1,api_ninjas,athleticclub,realbetis
+2026-12-20,Serie A,2026,Venezia,Monza,1,2,api_ninjas,venezia,monza
+2026-12-20,La Liga,2026,Deportivo,Real Madrid,0,3,api_ninjas,deportivo,realmadrid
+2026-12-20,Serie A,2026,Atalanta,Napoli,2,2,api_ninjas,atalanta,napoli
+2026-12-20,La Liga,2026,Getafe,Levante,1,0,api_ninjas,getafe,levante
+2026-12-20,Premier League,2026,Arsenal,Manchester United,3,2,api_ninjas,arsenal,manchesterunited
+2026-12-20,Premier League,2026,Brighton & Hove Albion,Ipswich Town,4,0,api_ninjas,brightonhovealbion,ipswichtown
+2026-12-20,Premier League,2026,Sunderland,Crystal Palace,2,2,api_ninjas,sunderland,crystalpalace
+2026-12-20,Premier League,2026,Nottingham Forest,Everton,2,1,api_ninjas,nottinghamforest,everton
+2026-12-20,La Liga,2026,Celta Vigo,Atlético Madrid,0,2,api_ninjas,celtavigo,atleticomadrid
+2026-12-20,Serie A,2026,Genoa,Udinese,0,2,api_ninjas,genoa,udinese
+2026-12-20,La Liga,2026,Rayo Vallecano,Málaga,3,2,api_ninjas,rayovallecano,malaga
 2026-12-21,Premier League,2026,Chelsea,Aston Villa,0,2,api_ninjas,chelsea,astonvilla
-2026-12-26,Premier League,2026,Newcastle United,Manchester City,1,2,api_ninjas,newcastleunited,manchestercity
-2026-12-26,Premier League,2026,Hull City,Liverpool,1,1,api_ninjas,hullcity,liverpool
-2026-12-26,Premier League,2026,Tottenham Hotspur,AFC Bournemouth,1,0,api_ninjas,tottenhamhotspur,afcbournemouth
-2026-12-26,Premier League,2026,Fulham,Brighton & Hove Albion,0,4,api_ninjas,fulham,brightonhovealbion
-2026-12-26,Premier League,2026,Aston Villa,Leeds United,2,0,api_ninjas,astonvilla,leedsunited
+2026-12-21,La Liga,2026,Athletic Club,Real Betis,2,1,api_ninjas,athleticclub,realbetis
 2026-12-26,Premier League,2026,Ipswich Town,Brentford,0,0,api_ninjas,ipswichtown,brentford
+2026-12-26,Premier League,2026,Fulham,Brighton & Hove Albion,0,4,api_ninjas,fulham,brightonhovealbion
+2026-12-26,Premier League,2026,Tottenham Hotspur,AFC Bournemouth,1,0,api_ninjas,tottenhamhotspur,afcbournemouth
 2026-12-26,Premier League,2026,Everton,Sunderland,0,2,api_ninjas,everton,sunderland
+2026-12-26,Premier League,2026,Hull City,Liverpool,1,1,api_ninjas,hullcity,liverpool
+2026-12-26,Premier League,2026,Newcastle United,Manchester City,1,2,api_ninjas,newcastleunited,manchestercity
+2026-12-26,Premier League,2026,Aston Villa,Leeds United,2,0,api_ninjas,astonvilla,leedsunited
 2026-12-27,Premier League,2026,Coventry City,Chelsea,1,3,api_ninjas,coventrycity,chelsea
 2026-12-27,Premier League,2026,Manchester United,Nottingham Forest,2,0,api_ninjas,manchesterunited,nottinghamforest
 2026-12-27,Premier League,2026,Crystal Palace,Arsenal,1,1,api_ninjas,crystalpalace,arsenal
+2026-12-29,Premier League,2026,Tottenham Hotspur,Brighton & Hove Albion,1,1,api_ninjas,tottenhamhotspur,brightonhovealbion
+2026-12-29,Premier League,2026,Hull City,Leeds United,0,5,api_ninjas,hullcity,leedsunited
