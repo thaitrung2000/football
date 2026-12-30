@@ -2627,12 +2627,12 @@
       "logo": "https://highlightly.net/soccer/images/countries/AU.svg"
     },
     "state": {
-      "clock": null,
+      "clock": 90,
       "score": {
-        "current": null,
+        "current": "1 - 2",
         "penalties": null
       },
-      "description": "Not started"
+      "description": "Finished"
     },
     "awayTeam": {
       "id": 802426,
